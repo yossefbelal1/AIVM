@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "status": "EXTRACTED_FROM_SIGN_AND_SHEETS",
+  "brand_slug": "almohandes_express",
+  "brand_name": "المهندس إكسبريس",
+  "brand_mark": "المهندس إكسبريس",
+  "handle": "@almohandes.express",
+  "geo": "EG",
+  "language": "ar-EG",
+  "subtitle_default": "دمياط الجديدة · شارع القدس · 24 ساعة",
+  "palette": {
+    "primary": "#E83E1E",
+    "dark_bases": ["#121417", "#1C1F24", "#2B2E33"],
+    "accents": ["#E83E1E", "#F59E0B", "#FFFFFF"],
+    "text_primary": "#FFFFFF",
+    "text_soft": "#E5E7EB",
+    "forbidden_colors": [
+      {"rule": "pure_black", "pattern": "#000000\\b"}
+    ]
+  },
+  "constraints": {
+    "forbidden_phrases": [
+      {"rule": "empty_boast", "pattern": "أجمد\\s*مكان|أحسن\\s*محل\\s*قطع\\s*غيار\\s*في\\s*مصر|أفضل\\s*مكان\\s*في\\s*مصر|أرخص\\s*سعر\\s*في\\s*السوق"}
+    ],
+    "require_confirmed_pricing": true,
+    "allowed_dims": [[1080, 1920], [1080, 1350], [1920, 1080]],
+    "loudness_lufs_range": [-16.5, -13.5],
+    "max_true_peak_dbtp": -1.4
+  },
+  "series_styles": {
+    "original_vs_fake": {
+      "eyebrow": "OEM SPEC · المواصفة الأصلية",
+      "accent": "#E83E1E",
+      "scrim": "linear-gradient(180deg, rgba(18,20,23,0.68) 0%, rgba(18,20,23,0.18) 45%, rgba(18,20,23,0.92) 100%)"
+    },
+    "oil_science": {
+      "eyebrow": "OIL SCIENCE · هندسة الزيوت",
+      "accent": "#F59E0B",
+      "scrim": "linear-gradient(180deg, rgba(18,20,23,0.65) 0%, rgba(18,20,23,0.15) 45%, rgba(18,20,23,0.90) 100%)"
+    },
+    "suspension_craft": {
+      "eyebrow": "SUSPENSION & DIAGNOSTICS · فحص وعفشة",
+      "accent": "#E5E7EB",
+      "scrim": "linear-gradient(180deg, rgba(18,20,23,0.66) 0%, rgba(18,20,23,0.16) 45%, rgba(18,20,23,0.90) 100%)"
+    },
+    "opening_offers": {
+      "eyebrow": "GRAND OPENING · هدايا الافتتاح",
+      "accent": "#E83E1E",
+      "scrim": "linear-gradient(180deg, rgba(18,20,23,0.62) 0%, rgba(18,20,23,0.15) 45%, rgba(18,20,23,0.92) 100%)"
+    }
+  }
+}

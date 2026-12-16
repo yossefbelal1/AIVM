@@ -1,0 +1,66 @@
+[
+  {
+    "start": 0.12,
+    "end": 1.50,
+    "text": "حاجة كبيرة بتتجهز في دمياط الجديدة",
+    "highlight": "حاجة كبيرة",
+    "highlight_color": "#FF6B3D"
+  },
+  {
+    "start": 1.62,
+    "end": 2.50,
+    "text": "مركز المهندس إكسبريس",
+    "highlight": "المهندس إكسبريس",
+    "highlight_color": "#FF6B3D"
+  },
+  {
+    "start": 2.62,
+    "end": 3.80,
+    "text": "مش مجرد تغيير زيت تقليدي",
+    "highlight": "مش مجرد",
+    "highlight_color": "#F59E0B"
+  },
+  {
+    "start": 3.92,
+    "end": 4.98,
+    "text": "تجهيزات هندسية بأعلى دقة",
+    "highlight": "هندسية",
+    "highlight_color": "#FF6B3D"
+  },
+  {
+    "start": 5.10,
+    "end": 7.72,
+    "text": "الزيت هنا مواصفة مصنع معتمدة",
+    "highlight": "مواصفة مصنع",
+    "highlight_color": "#F59E0B"
+  },
+  {
+    "start": 7.86,
+    "end": 9.32,
+    "text": "فحص شامل بأحدث الأجهزة",
+    "highlight": "بأحدث الأجهزة",
+    "highlight_color": "#F59E0B",
+    "bottom_px": 655
+  },
+  {
+    "start": 9.46,
+    "end": 10.44,
+    "text": "عناية كاملة بموتور عربيتك",
+    "highlight": "بموتور عربيتك",
+    "highlight_color": "#FF6B3D"
+  },
+  {
+    "start": 10.56,
+    "end": 11.62,
+    "text": "حماية ونظافة لكل تفاصيل المحرك",
+    "highlight": "لكل تفاصيل المحرك",
+    "highlight_color": "#F59E0B"
+  },
+  {
+    "start": 11.74,
+    "end": 12.74,
+    "text": "جهزوا نفسكم لعروض الافتتاح",
+    "highlight": "عروض الافتتاح",
+    "highlight_color": "#FF6B3D"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "status": "CONFIRMED_OPENING_SOON",
+  "launch_status": "قريباً — Coming Soon",
+  "brand_name": "مركز المهندس إكسبريس",
+  "brand_short": "المهندس إكسبريس",
+  "owner_or_engineer": "م. محمد سلامة",
+  "tagline": "الزيت مش مجرد رقم مكتوب على الجركن.. عربيتك تهمنا",
+  "handle": "@almohandes.express (مؤقت لحين إنشاء الحساب)",
+  "city": "دمياط الجديدة",
+  "governorate": "دمياط",
+  "address": "دمياط الجديدة · شارع القدس",
+  "maps_url": "https://maps.app.goo.gl/2dVbr1xw33zNF9cV6",
+  "coordinates": {
+    "lat": 31.4383595,
+    "lon": 31.6439347
+  },
+  "phone": "01010659865",
+  "whatsapp": "01010659865",
+  "working_hours": "24 ساعة",
+  "core_categories": [
+    "كبرى شركات الزيوت العالمية المعتمدة من توكيلاتها",
+    "زيوت وفلاتر (محركات وفتيس)",
+    "كماليات وإضافات العناية بالسيارات",
+    "فحص وصيانة العفشة"
+  ],
+  "verified_oil_brands_in_stock": [
+    "MANNOL (Legend Formula C5 0W-20, Energy Formula JP 5W-30, Molibden Ultra 5W-30, Energy Premium 5W-30, Elite 5W-40, Defender 10W-40, CVT NS-3, Dexron VI, Antifreeze AF12+ / AG13)",
+    "BARDAHL (XTEC 0W-20 FE)",
+    "Mobil (Mobil 1, Mobil Super, Mobil Special)",
+    "Castrol (Magnatec, GTX)",
+    "Total (Quartz)",
+    "Shell (Helix Ultra, HX8, HX5)"
+  ],
+  "target_car_origins": ["كوري", "ياباني", "ألماني", "صيني"],
+  "opening_offers": {
+    "date_on_sheet": "2026-12-09",
+    "status": "Coming Soon — قريباً انتظرونا في عروض الافتتاح",
+    "cash_discounts": [
+      {"tier": "تغيير زيت 10,000 كم", "discount_egp": 100},
+      {"tier": "تغيير زيت 7,000 كم", "discount_egp": 70},
+      {"tier": "تغيير زيت 5,000 كم", "discount_egp": 50}
+    ],
+    "free_opening_services_10": [
+      "تغيير زيت المحرك + فلتر الزيت مجاناً",
+      "غسيل المحرك كيماوي مخصص مجاناً",
+      "تلميع الطبلون بسائل تلميع مخصص (لمعان + مرونة) مجاناً",
+      "رش العفشة (مع التربيط) باسبراي سيليكون مخصص كعازل وحماية الجلب وكاوتش العفشة من التشقق مجاناً",
+      "كشف أعطال بالكمبيوتر مجاناً",
+      "كشف على صلاحية زيت الفتيس بجهاز مخصص (AUTOOL) مجاناً",
+      "كشف على صلاحية زيت الفرامل بالقلم المخصص وتحديد الرطوبة مجاناً",
+      "كشف على علبة البيئة بمنظار كاميرا مخصص بدون فك مجاناً",
+      "كشف على مياه الردياتير (سائل التبريد) وجميع السوائل بالسيارة مجاناً",
+      "ضبط وقياس ضغط هواء الكاوتش بجهاز ديجيتال مجاناً"
+    ]
+  },
+  "pricing": {
+    "opening_discounts_confirmed": true,
+    "oil_10k_discount_egp": 100,
+    "oil_7k_discount_egp": 70,
+    "oil_5k_discount_egp": 50
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "project_id": "AUTO_ComingSoon_15s",
+  "series": "opening_offers",
+  "duration_s": 15.0,
+  "fps": 30,
+  "audio_mode": "trending_afro_house",
+  "storyboard": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 1.567,
+      "clip": "03_Production/_cache_graded/hd_1080x1920/hd_sign_color.mp4",
+      "fx": "Full Color Street-to-Sign Push (Zero B&W)",
+      "caption": "حاجة كبيرة بتتجهز في دمياط الجديدة"
+    },
+    {
+      "shot": 2,
+      "start": 1.567,
+      "end": 2.567,
+      "clip": "03_Production/_cache_graded/hd_1080x1920/hd_sign_car_bay.mp4",
+      "fx": "MATCH CUT #1 (Sign-to-Bay Forward Push) @ Drop #1",
+      "caption": "مركز المهندس إكسبريس"
+    },
+    {
+      "shot": 3,
+      "start": 2.567,
+      "end": 3.867,
+      "clip": "03_Production/_cache_graded/hd_1080x1920/hd_bay_car_enter.mp4",
+      "fx": "Circle Iris Match Cut -> Kia Sportage Entering Clean Bay",
+      "caption": "مش مجرد تغيير زيت تقليدي"
+    },
+    {
+      "shot": 4,
+      "start": 3.867,
+      "end": 5.050,
+      "clip": "03_Production/_cache_graded/hd_1080x1920/hd_car_lift_raise.mp4",
+      "fx": "MATCH CUT #2 (Same Kia Sportage Front -> BRIGHT Lift Raise)",
+      "caption": "تجهيزات هندسية بأعلى دقة"
+    },
+    {
+      "shot": 5,
+      "start": 5.050,
+      "end": 6.000,
+      "clip": "03_Production/_cache_graded/hd_1080x1920/hd_oil_castrol_mobil.mp4",
+      "fx": "Whip Pan -> Global Oil Brands Wall",
+      "caption": "الزيت هنا مواصفة مصنع معتمدة"
+    },
+    {
+      "shot": 6,
+      "start": 6.000,
+      "end": 7.800,
+      "clips": [
+        "03_Production/_cache_graded/hd_1080x1920/hd_oil_pour_macro.mp4",
+        "03_Production/_cache_graded/hd_1080x1920/hd_oil_drain_funnel.mp4"
+      ],
+      "fx": "MATCH CUT #3 (Downward Liquid Flow & Funnel Circle Iris): Golden Pour -> Drain Funnel + Liquid Glass Card",
+      "caption": "الزيت هنا مواصفة مصنع معتمدة"
+    },
+    {
+      "shot": 7,
+      "start": 7.800,
+      "end": 9.400,
+      "clips": [
+        "03_Production/_cache_graded/hd_1080x1920/hd_brake_pen_test.mp4",
+        "03_Production/_cache_graded/hd_1080x1920/hd_atf_tester_closeup.mp4",
+        "03_Production/_cache_graded/hd_1080x1920/hd_tire_air_digital.mp4"
+      ],
+      "fx": "3-Row Horizontal Stack (1080x636 each): Brake Pen / AUTOOL ATF / Digital Tire Air",
+      "caption": "فحص شامل بأحدث الأجهزة"
+    },
+    {
+      "shot": 8,
+      "start": 9.400,
+      "end": 11.700,
+      "clips": [
+        "03_Production/_cache_graded/hd_1080x1920/hd_engine_spray_macro.mp4",
+        "03_Production/_cache_graded/hd_1080x1920/hd_engine_clean_after.mp4"
+      ],
+      "fx": "MATCH CUT #4 (Same GDI Engine Bay): Chemical Spray -> Clean GDI Engine (Zero Wheel Clip)",
+      "captions": ["عناية كاملة بموتور عربيتك", "حماية ونظافة لكل تفاصيل المحرك"]
+    },
+    {
+      "shot": 9,
+      "start": 11.700,
+      "end": 12.800,
+      "clips": [
+        "03_Production/_cache_graded/photos_960x1280/IMG_4009.jpg",
+        "03_Production/_cache_graded/photos_960x1280/IMG_4014.jpg",
+        "03_Production/_cache_graded/photos_960x1280/IMG_4017.jpg"
+      ],
+      "fx": "Photo Beat-Burst Build-Up: Darkened Blurred Backdrop (-1.6 EV + 78% Dark Wash) + Bright Popping Cards (+0.42 EV)",
+      "caption": "جهزوا نفسكم لعروض الافتتاح"
+    },
+    {
+      "shot": 10,
+      "start": 12.800,
+      "end": 15.000,
+      "clip": "03_Production/_cache_graded/hd_1080x1920/hd_ciaz_lift_finale.mp4",
+      "fx": "DROP #3 Dark Finale Brand Lock (2.20s Hold): Logo + Coming Soon + Address + 24h + Phone"
+    }
+  ]
+}

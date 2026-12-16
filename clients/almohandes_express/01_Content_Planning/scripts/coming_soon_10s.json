@@ -1,0 +1,104 @@
+{
+  "project_id": "AUTO_ComingSoon_10s",
+  "series": "opening_offers",
+  "duration_s": 10.0,
+  "fps": 30,
+  "hooks_scored": [
+    {
+      "id": "H1",
+      "text": "الزيت مش مجرد رقم على الجركن.. مواصفة المصنع راجعة لدمياط الجديدة",
+      "score_10": 9.4,
+      "selected": true,
+      "rationale": "مباشر من فلسفة الورقة الرسمية، بدون كليشيهات، يربط الجودة الهندسية بالموقع الجديد"
+    },
+    {
+      "id": "H2",
+      "text": "عربيتك داخلة على رافعة.. بس المرة دي بالكشف الكامل",
+      "score_10": 8.6,
+      "selected": false
+    },
+    {
+      "id": "H3",
+      "text": "أول مركز زيوت بمواصفات التوكيل في شارع القدس",
+      "score_10": 7.9,
+      "selected": false
+    },
+    {
+      "id": "H4",
+      "text": "تغيير زيت.. ومعاه 10 فحوصات مجانية لعربيتك",
+      "score_10": 8.8,
+      "selected": false
+    },
+    {
+      "id": "H5",
+      "text": "دمياط الجديدة · شارع القدس · 24 ساعة في خدمتك",
+      "score_10": 8.2,
+      "selected": false
+    }
+  ],
+  "storyboard": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 0.867,
+      "clip": "03_Production/_cache_graded/hd_1080x1920/hd_sign_noir_hook.mp4",
+      "fx": "Noir Pre-Hook + Breath Zoom -> Color Flash @ 0.867s",
+      "caption": "مواصفة المصنع مش مجرد رقم"
+    },
+    {
+      "shot": 2,
+      "start": 0.867,
+      "end": 1.700,
+      "clip": "03_Production/_cache_graded/hd_1080x1920/hd_sign_color.mp4",
+      "fx": "Exposure Flash Reveal + Corner Emblem",
+      "caption": "مواصفة المصنع مش مجرد رقم"
+    },
+    {
+      "shot": 3,
+      "start": 1.700,
+      "end": 3.000,
+      "clip": "03_Production/_cache_graded/hd_1080x1920/hd_bay_car_enter.mp4",
+      "fx": "Circle Iris Match Cut -> Car Entering Clean Bay",
+      "caption": "مركز متخصص لسيارتك"
+    },
+    {
+      "shot": 4,
+      "start": 3.000,
+      "end": 4.633,
+      "clip": "03_Production/_cache_graded/hd_1080x1920/hd_oil_pour_macro.mp4",
+      "fx": "Drop #1 Whip Pan + Liquid Glass Spec Card",
+      "caption": "زيوت عالمية معتمدة · 24 ساعة"
+    },
+    {
+      "shot": 5,
+      "start": 4.633,
+      "end": 5.600,
+      "clips": [
+        "03_Production/_cache_graded/bento_360x640/bento_brake_pen.mp4",
+        "03_Production/_cache_graded/bento_360x640/bento_atf_tester.mp4",
+        "03_Production/_cache_graded/bento_360x640/bento_tire_gauge.mp4"
+      ],
+      "fx": "3-Column Bento Shutters (360x640 Safe Slots)",
+      "caption": "فحص وتشخيص بأحدث الأجهزة"
+    },
+    {
+      "shot": 6,
+      "start": 5.600,
+      "end": 7.300,
+      "clips": [
+        "03_Production/_cache_graded/hd_1080x1920/hd_engine_spray_macro.mp4",
+        "03_Production/_cache_graded/hd_1080x1920/hd_oil_extractor_glass.mp4"
+      ],
+      "fx": "Rack Focus Blur-In + Chromatic Beat Cut @ 6.45s",
+      "caption": "خصومات وهدايا الافتتاح"
+    },
+    {
+      "shot": 7,
+      "start": 7.300,
+      "end": 10.000,
+      "clip": "03_Production/_cache_graded/hd_1080x1920/hd_ciaz_lift_finale.mp4",
+      "fx": "Drop #2 Dark Finale Brand Lock (2.70s Hold): Logo + Coming Soon + Address + 24h + Phone",
+      "caption": "قريباً · Coming Soon"
+    }
+  ]
+}

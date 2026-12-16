@@ -1,0 +1,37 @@
+[
+  {
+    "start": 0.15,
+    "end": 1.65,
+    "text": "مواصفة المصنع مش مجرد رقم",
+    "highlight": "مواصفة المصنع",
+    "highlight_color": "#FF6B3D"
+  },
+  {
+    "start": 1.75,
+    "end": 2.95,
+    "text": "مركز متخصص لسيارتك",
+    "highlight": "متخصص",
+    "highlight_color": "#F59E0B"
+  },
+  {
+    "start": 3.05,
+    "end": 4.58,
+    "text": "زيوت عالمية معتمدة · 24 ساعة",
+    "highlight": "24 ساعة",
+    "highlight_color": "#F59E0B"
+  },
+  {
+    "start": 4.68,
+    "end": 6.18,
+    "text": "فحص وتشخيص بأحدث الأجهزة",
+    "highlight": "بأحدث الأجهزة",
+    "highlight_color": "#FF6B3D"
+  },
+  {
+    "start": 6.22,
+    "end": 7.25,
+    "text": "خصومات وهدايا الافتتاح",
+    "highlight": "هدايا الافتتاح",
+    "highlight_color": "#F59E0B"
+  }
+]
