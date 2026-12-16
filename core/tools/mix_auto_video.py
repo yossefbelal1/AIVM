@@ -413,23 +413,37 @@ def build_sfx_track(
         delay_ms = int(round(start_s * 1000))
         cmd += ["-i", str(LIB_DIR / rel_lib)]
         hp_filt = f",highpass=f={hp_hz}" if hp_hz > 0 else ""
-        if hp_hz >= 80 and "sfx_pro_transitions" not in rel_lib:
-            # Guard against legacy sub-only swipes (e.g. swipe-fast-firm.wav) losing >6dB under 80Hz HPF
+        norm_peak_dbfs = None
+        if agency_mix or (hp_hz >= 80 and "sfx_pro_transitions" not in rel_lib):
             try:
-                _arr, _ = _read_pcm16_stereo(LIB_DIR / rel_lib)
-                _raw_rms = float(np.sqrt(np.mean(_arr ** 2)) + 1e-9)
-                if _raw_rms > 1e-4:
-                    _chk_wav = out_sfx.with_name(f"_hpfchk_{idx}.wav")
-                    run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(LIB_DIR / rel_lib), "-af", f"highpass=f={hp_hz}", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(_chk_wav)])
-                    _arr_h, _ = _read_pcm16_stereo(_chk_wav)
-                    _chk_wav.unlink(missing_ok=True)
-                    _h_rms = float(np.sqrt(np.mean(_arr_h ** 2)) + 1e-9)
+                _chk_wav = out_sfx.with_name(f"_hpfchk_{idx}.wav")
+                _chk_af = f"highpass=f={hp_hz}" if hp_hz > 0 else "anull"
+                run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(LIB_DIR / rel_lib), "-af", _chk_af, "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(_chk_wav)])
+                _arr_h, _ = _read_pcm16_stereo(_chk_wav)
+                _chk_wav.unlink(missing_ok=True)
+                _h_rms = float(np.sqrt(np.mean(_arr_h ** 2)) + 1e-9)
+                _h_pk = float(np.max(np.abs(_arr_h)) + 1e-9)
+                norm_peak_dbfs = float(20.0 * np.log10(_h_pk))
+                if hp_hz >= 80 and "sfx_pro_transitions" not in rel_lib:
+                    _raw_wav = out_sfx.with_name(f"_rawchk_{idx}.wav")
+                    run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(LIB_DIR / rel_lib), "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(_raw_wav)])
+                    _arr_r, _ = _read_pcm16_stereo(_raw_wav)
+                    _raw_wav.unlink(missing_ok=True)
+                    _raw_rms = float(np.sqrt(np.mean(_arr_r ** 2)) + 1e-9)
                     if 20.0 * np.log10(_raw_rms / _h_rms) > 5.0:
                         hp_filt = ",highpass=f=30"
+                        _chk_wav2 = out_sfx.with_name(f"_hpfchk2_{idx}.wav")
+                        run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(LIB_DIR / rel_lib), "-af", "highpass=f=30", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(_chk_wav2)])
+                        _arr_h2, _ = _read_pcm16_stereo(_chk_wav2)
+                        _chk_wav2.unlink(missing_ok=True)
+                        norm_peak_dbfs = float(20.0 * np.log10(float(np.max(np.abs(_arr_h2)) + 1e-9)))
             except Exception:
                 pass
         if agency_mix:
-            eff_gain = float(10.0 ** (gain_db / 20.0)) if gain_db is not None else float(gain)
+            # Normalize-Before-Gain: reference peak to -1.0 dBFS first so quiet SFX are never double-attenuated
+            target_rel_db = float(gain_db) if gain_db is not None else float(20.0 * np.log10(max(float(gain), 1e-6)))
+            norm_shift_db = (-1.0 - norm_peak_dbfs) if norm_peak_dbfs is not None else 0.0
+            eff_gain = float(10.0 ** ((norm_shift_db + target_rel_db) / 20.0))
             vol_expr = f"volume={eff_gain:.5f}"
         else:
             eff_gain = float(gain) if "anticipation" in str(role).lower() else max(float(gain), 0.90)
@@ -441,6 +455,7 @@ def build_sfx_track(
             "target_s": target_s,
             "start_s": round(start_s, 3),
             "role": role,
+            "raw_peak_dbfs": round(norm_peak_dbfs, 2) if norm_peak_dbfs is not None else None,
             "gain_db": gain_db if gain_db is not None else round(20.0 * np.log10(max(eff_gain, 1e-6)), 2),
             "license": lic,
             "collection_url": url,

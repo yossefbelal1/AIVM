@@ -1232,7 +1232,13 @@ def main() -> int:
     ap.add_argument("--vo", type=Path, default=None)
     ap.add_argument("--auto-approve", action="store_true", help="Proceed through Stage 1 Human Gate automatically")
     ap.add_argument("--resume-approved", action="store_true", help="Resume an approved Stage 1 project through Stage 5")
+    ap.add_argument("--legacy-autonomous-override", action="store_true", help="Explicitly unlock frozen v7.0 autonomous decision maker (bypassed by default in Agency OS)")
     args = ap.parse_args()
+    if not args.legacy_autonomous_override:
+        raise SystemExit(
+            "AGENCY_OS_FREEZE: unified_director.py autonomous decision-making is frozen by Agency OS "
+            "(09_AI_Editor/agency/AGENCY_OS.md). Creative & editorial choices belong exclusively to Employees #1-#6."
+        )
     if not args.project_name and not args.output:
         ap.error("Provide --project-name and/or --output")
     res = produce_autonomous_reel(

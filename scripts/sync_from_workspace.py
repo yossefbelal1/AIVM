@@ -102,6 +102,7 @@ def main() -> int:
     cl_dst = AIVM_ROOT / "clients" / "almohandes_express"
     counts["client_brand"] = _copy_tree_filtered(CLIENT_DIR / "00_Brand", cl_dst / "00_Brand", {".json", ".md"})
     counts["client_planning"] = _copy_tree_filtered(CLIENT_DIR / "01_Content_Planning", cl_dst / "01_Content_Planning", {".md", ".json"})
+    counts["client_projects_md"] = _copy_tree_filtered(CLIENT_DIR / "03_Production" / "projects", cl_dst / "projects", {".md"})
     counts["client_index"] = _copy_tree_filtered(CLIENT_DIR / "01_Assets" / "Media_Catalog" / "00_Index", cl_dst / "01_Assets" / "Media_Catalog" / "00_Index", {".md", ".json"})
 
     # 5. Lightweight visual preview sheet for README

@@ -4,6 +4,17 @@
 
 ---
 
+## `[2026-12-16 — v1.0]` — اكتمال `Agency OS v1.0` (#6 الناقد + إصلاح `--agency-mix` + خطة المشروع الأول `AGENCY_01_FIRST_REEL`)
+- **اكتمال شركة الإنتاج (`agency/`):**
+  - إضافة الموظف #6 ([`06_executive_qc_critic/`](agency/06_executive_qc_critic/ROLE.md)) والدستور التنفيذي الموحد ([`AGENCY_OS.md`](agency/AGENCY_OS.md)) بـ `6` مراحل متكاملة وبوابة الفيتو المستهدف (`Targeted Veto Routing`).
+  - تجميد القرار العشوائي في `unified_director.py` لصالح العقل الإخراجي البشري (`Agency OS`).
+- **إصلاح `Double Attenuation` في `--agency-mix`:**
+  - تحديث [`core/tools/mix_auto_video.py`](core/tools/mix_auto_video.py) لعمل `Peak Normalize` مرجعي (`-1.0 dBFS`) للـ `SFX` الحقيقية قبل خفض المستوى مقارنة بالموسيقى (`Hero Foley -7.5..-10 dB` و`Micro-SFX -10.5..-14 dB`)، ومنع الصمت الميت أطول من `0.2s` في الختام.
+- **إطلاق خطة المشروع الحقيقي الأول (`AGENCY_01_FIRST_REEL`) للمراجعة:**
+  - إضافة ملفات `#1` و`#2` و`#3` وترشيحات الموسيقى الـ `3` من `#4` في [`clients/almohandes_express/projects/AGENCY_01_FIRST_REEL/`](clients/almohandes_express/projects/AGENCY_01_FIRST_REEL/03_director_shotlist.md) متوقفة عند بوابة موافقة العميل قبل الرندر.
+
+---
+
 ## `[2026-12-16]` — Agency OS (المراحل #1–#5) + حزمة البوستات الاستوديو + دمج `--agency-mix`
 - **تأسيس شركة الإنتاج الذكية (`agency/`):**
   - بناء الموظف #1 ([`01_strategist_psychologist/`](agency/01_strategist_psychologist/ROLE.md)) — مع قاعدة `Controlled High-Energy`، وضوح الصامت `Sound-Off Clarity`، ومحفزات المشاركة.

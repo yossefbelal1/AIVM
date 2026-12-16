@@ -18,16 +18,18 @@ AIVM/
 │   ├── reverse_engine/                # محرك التحليل، مطابقة الخامات، والالتزام بالعتاد v5.0
 │   └── skills/
 ├── agency/                            # شركة الإنتاج الذكية (100% Markdown — صفر قوالب JSON جامدة)
+│   ├── AGENCY_OS.md                   # الدستور التنفيذي الكامل لشركة الإنتاج (6 مراحل وبوابات حسم)
 │   ├── AGENCY_LOG.md                  # ذاكرة التنوع لمنع تكرار الأفكار والأغاني والأصول
 │   ├── 01_strategist_psychologist/    # الموظف #1: الاستراتيجي وعالم النفس الإعلاني
 │   ├── 02_creative_director_copywriter/ # الموظف #2: المدير الإبداعي وكاتب السيناريو
 │   ├── 03_film_director/              # الموظف #3: المخرج السينمائي وبوابة [ASSET GAP]
 │   ├── 04_music_sound_designer/       # الموظف #4: مشرف الموسيقى ومهندس الصوت السينمائي
-│   └── 05_lead_editor_finishing/      # الموظف #5: المونتير التنفيذي ومهندس الفينشنج
+│   ├── 05_lead_editor_finishing/      # الموظف #5: المونتير التنفيذي ومهندس الفينشنج
+│   └── 06_executive_qc_critic/        # الموظف #6: الناقد التنفيذي (فحص الجودة والفيتو المستهدف)
 ├── playbooks/                         # الدساتير والقواعد والـ Motion Presets المرجعية
 ├── templates/                         # سكريبتات التجميع والتصدير (Playwright / EffectCraft / RIFE)
 ├── skills/                            # المهارات المتخصصة (مثل rea-video)
-├── clients/                           # إعدادات وكتالوجات العملاء الخفيفة (بدون خامات ثقيلة)
+├── clients/                           # إعدادات وخطط المشاريع الخفيفة للعملاء (Markdown فقط بدون خامات)
 └── scripts/
     └── sync_from_workspace.py         # مزامنة آمنة من بيئة العمل وفحص الأسرار والكود قبل الرفع
 ```
@@ -36,9 +38,9 @@ AIVM/
 
 ## المكونات الرئيسية
 
-1. **نظام شركة الإنتاج (`agency/`) — `5` أدوار متخصصة قيد الاعتماد:**
+1. **نظام شركة الإنتاج (`agency/`) — `Agency OS v1.0` (`6` أدوار متخصصة):**
    - فصل كامل بين التفكير الاستراتيجي/الإبداعي (`Markdown` حر) وبين أدوات التنفيذ.
-   - بوابات نزاهة صارمة مثل `[ASSET GAP]` (منع الترقيع عند نقص اللقطات) و`Client Isolation`.
+   - بوابات نزاهة صارمة مثل `[ASSET GAP]`، `Human Sign-Off Gate` بعد المرحلة #3، `Client Isolation`، وبوابة الفيتو المستهدف في `#6 Executive QC Critic`.
 2. **محرك الرؤية والمونتاج الخفيف (`core/tools/` & `core/reverse_engine/`):**
    - `resource_governor.py`: تشغيل منضبط (`BELOW_NORMAL_PRIORITY_CLASS`، سقف `3` خيوط، ومعالجة `540p Proxy`) لتفادي تجمد النظام والالتزام بميزانية `4GB VRAM`.
    - `visual_fx.py`: عزل الأجسام بالاسم (`YOLOE + BiRefNet-Tiny`), `Object-Anchored Match Cut >= 90% IoU`, `Flash Cutout`, و`RIFE 4x` Velocity.
