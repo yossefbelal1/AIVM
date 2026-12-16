@@ -1,0 +1,66 @@
+# Heavy media, models, caches, and runtime artifacts
+*.mp4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.m4a
+*.aac
+*.onnx
+*.pt
+*.pth
+*.bin
+*.npz
+*.npy
+*.zip
+*.exe
+*.dll
+*.pyd
+*.ttf
+*.otf
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv*/
+venv*/
+dist/
+build/
+*.egg-info/
+
+# Backups, logs, temp, and OS junk
+_backup*/
+*.bak
+*_old.*
+*_backup.*
+*.log
+*.tmp
+*.temp
+*.cache
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets, credentials, and tokens (CRITICAL)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+*credentials*.json
+*cookies*.txt
+*token*
+*.ecproj
+
+# Heavy client raw/production/render directories if ever staged locally
+00_Tools/
+02_Raw_Footage/
+03_Production/
+04_Rendered/
