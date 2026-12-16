@@ -184,7 +184,7 @@ def audit_brand_cmd(ctx: BrandContext | None = None) -> int:
     return 0 if ok else 1
 
 
-def check_media_cmd(video_path: Path, require_audio_log: bool = False, ctx: BrandContext | None = None, agency_mix: bool = False) -> int:
+def check_media_cmd(video_path: Path, require_audio_log: bool = False, ctx: BrandContext | None = None, agency_mix: bool = False, allow_silent: bool = False) -> int:
     if not video_path.exists():
         print(json.dumps({"ok": False, "error": f"Video not found: {video_path}"}))
         return 2
@@ -222,11 +222,28 @@ def check_media_cmd(video_path: Path, require_audio_log: bool = False, ctx: Bran
             if not (29.5 <= fps <= 60.5):
                 findings.append({"rule": "invalid_fps", "value": round(fps, 2)})
 
+    # Pre-read audio_sources.json if present so --allow-silent / sparse-foley rules can be strictly verified without weakening defaults
+    pre_alog = None
+    log_candidates = [
+        video_path.with_name(f"{video_path.stem}_audio_sources.json"),
+        video_path.with_name("audio_sources.json"),
+    ]
+    existing_log = next((c for c in log_candidates if c.exists()), None)
+    if existing_log:
+        try:
+            pre_alog = json.loads(existing_log.read_text(encoding="utf-8-sig"))
+        except Exception:
+            pre_alog = None
+
+    is_declared_silent = bool(allow_silent and pre_alog and pre_alog.get("intentional_silent") is True and pre_alog.get("mode") in {"silent_video", "native_audio_sync"})
+    is_sparse_foley = bool(agency_mix and pre_alog and pre_alog.get("foley_only_sparse") is True and pre_alog.get("mode") == "native_audio_sync")
+
     loudness_lufs = None
     true_peak_dbtp = None
     if not a_stream:
-        findings.append({"rule": "missing_audio_stream"})
-    else:
+        if not is_declared_silent:
+            findings.append({"rule": "missing_audio_stream"})
+    elif not is_declared_silent:
         eb = subprocess.run(
             ["ffmpeg", "-hide_banner", "-i", str(video_path), "-af", "ebur128=peak=true", "-f", "null", "-"],
             capture_output=True, text=True, encoding="utf-8", errors="replace",
@@ -236,9 +253,9 @@ def check_media_cmd(video_path: Path, require_audio_log: bool = False, ctx: Bran
         m_tp = re.findall(r"^\s*Peak:\s*([-\d.]+)\s*dBFS", eb.stderr, flags=re.MULTILINE)
         if m_i:
             loudness_lufs = float(m_i[-1])
-            if not (lufs_rng[0] <= loudness_lufs <= lufs_rng[1]):
+            if not is_sparse_foley and not (lufs_rng[0] <= loudness_lufs <= lufs_rng[1]):
                 findings.append({"rule": "loudness_out_of_range", "value_lufs": loudness_lufs, "target": f"{lufs_rng[0]}..{lufs_rng[1]}"})
-        else:
+        elif not is_sparse_foley:
             findings.append({"rule": "loudness_parse_failed"})
         if m_tp:
             true_peak_dbtp = float(m_tp[-1])
@@ -246,21 +263,16 @@ def check_media_cmd(video_path: Path, require_audio_log: bool = False, ctx: Bran
                 findings.append({"rule": "true_peak_too_high", "value_dbtp": true_peak_dbtp, "max": max_tp})
 
     if require_audio_log:
-        log_candidates = [
-            video_path.with_name(f"{video_path.stem}_audio_sources.json"),
-            video_path.with_name("audio_sources.json"),
-        ]
-        existing_log = next((c for c in log_candidates if c.exists()), None)
         if not existing_log:
             findings.append({"rule": "missing_audio_sources_log"})
         else:
             try:
-                alog = json.loads(existing_log.read_text(encoding="utf-8-sig"))
+                alog = pre_alog if pre_alog is not None else json.loads(existing_log.read_text(encoding="utf-8-sig"))
                 mus = alog.get("music") or {}
                 mus_txt = f"{mus.get('rel_path', '')} {mus.get('title', '')}"
                 if is_primitive_banned(mus_txt):
                     findings.append({"rule": "primitive_audio_banned", "track": mus_txt.strip()})
-                is_agency = bool(agency_mix or alog.get("agency_mix") or alog.get("mode") == "agency_mix")
+                is_agency = bool(agency_mix or alog.get("agency_mix") or alog.get("mode") in {"agency_mix", "native_audio_sync", "silent_video"})
                 for sfx_item in (alog.get("sfx_used") or []):
                     rp = str(sfx_item.get("rel_path", "")).lower().replace("\\", "/")
                     if "sfx_pro_transitions" in rp:
@@ -305,7 +317,8 @@ def main() -> int:
     p_med = sub.add_parser("check-media", parents=[common], help="Verify video/audio resolution, pixel format, EBU R128 loudness & True Peak")
     p_med.add_argument("--video", required=True, type=Path)
     p_med.add_argument("--require-audio-log", action="store_true")
-    p_med.add_argument("--agency-mix", action="store_true", help="Agency OS Cinema Mix gate: allow Bare Beat & quiet Micro-SFX while strictly banning sfx_pro_transitions/")
+    p_med.add_argument("--agency-mix", action="store_true", help="Agency OS Cinema Mix gate: allow 0 SFX / Bare Beat & quiet Micro-SFX while strictly banning sfx_pro_transitions/")
+    p_med.add_argument("--allow-silent", action="store_true", help="Only allow missing/silent audio when verified by intentional_silent=true in *_audio_sources.json")
 
     args = ap.parse_args()
     brand_slug = args.brand or args.top_brand or DEFAULT_BRAND_SLUG
@@ -315,7 +328,7 @@ def main() -> int:
         return check_text_cmd(args.file, args.text, ctx=ctx)
     if args.cmd == "audit-brand":
         return audit_brand_cmd(ctx=ctx)
-    return check_media_cmd(args.video, args.require_audio_log, ctx=ctx, agency_mix=bool(args.agency_mix))
+    return check_media_cmd(args.video, args.require_audio_log, ctx=ctx, agency_mix=bool(args.agency_mix), allow_silent=bool(args.allow_silent))
 
 
 if __name__ == "__main__":

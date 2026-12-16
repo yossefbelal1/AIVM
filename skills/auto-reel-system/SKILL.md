@@ -1,37 +1,34 @@
 ---
 name: auto-reel-system
-description: Official Agency OS v1.0 multi-brand Reel & Story production system (6 Markdown-brain employees #1-#6 + Human Sign-Off Gate + _SharedStudioCore v5.0 Featherweight execution + --agency-mix cinema sound).
+description: Official Agency OS v2.0 Composable Experts production system (AI Creative Director + 6 modular Markdown experts + 2 mandatory gates + _SharedStudioCore Featherweight execution + --agency-mix & --native-audio-sync).
 ---
 
-# Auto Reel System — `Agency OS v1.0`
+# Auto Reel System — `Agency OS v2.0` (`Composable Experts`)
 
-استخدم هذا الدليل عند كل طلب إنتاج فيديو أو ريلز أو ستوري جديد لأي عميل (سيارات، كافيهات، بلايستيشن، عروض، أو شرح 3D).
-الدستور التفصيلي الكامل موجود في: [`09_AI_Editor/agency/AGENCY_OS.md`](../../09_AI_Editor/agency/AGENCY_OS.md).
-
----
-
-## القاعدة المعمارية الحاكمة
-1. **الموظفون `#1–#6` هم أصحاب القرار (`100% Markdown` حُر — صفر قوالب JSON إبداعية).**
-2. **`unified_director.py` مجمّد برمجياً (`AGENCY_OS_FREEZE`):** ممنوع الاعتماد عليه في اختيار اللقطات أو الأغاني أو الانتقالات؛ سكريبتات `08_Templates/` و`_SharedStudioCore` هي عضلات تنفيذية للموظف #5 فقط.
-3. **العزل الصارم للعملاء (`Strict Client Isolation`):** اقرأ ملفات العميل الحالي فقط (`CONSTRAINTS.md`, `00_Brand/brand_config.json`, `store_info.json`).
+استخدم هذا الدليل عند إنتاج أو تعديل أي محتوى مرئي (Reels, Stories, Posts, Carousels, `Native-Audio Sync`) لأي عميل.
+الدستور التفصيلي الكامل في: [`09_AI_Editor/agency/AGENCY_OS.md`](../../09_AI_Editor/agency/AGENCY_OS.md).
 
 ---
 
-## تسلسل التشغيل الإلزامي (`Stages 1 ➔ 6`)
+## 1. المبدأ الحاكم: `Composable Experts`
+1. **الـ `AI Creative Director` يقود القرار الإبداعي** ويستدعي من الخبراء الستة (`#1–#6` داخل `09_AI_Editor/agency/`) من يحتاجهم المشروع بالترتيب الأنسب — **بلا Pipeline قسري، وبلا فرض نمط واحد أو عدد لقطات أو موسيقى إجبارية**.
+2. **الـ Playbooks والمراجع اختيارية وقابلة للدمج:** كل ملفات `library/` تُستشار عند الحاجة دون تقييد الحل الإبداعي.
+3. **`unified_director.py` مجمّد برمجياً (`AGENCY_OS_FREEZE`):** سكريبتات `08_Templates/` و`_SharedStudioCore` عضلات تنفيذية بيد `#5` فقط.
+4. **أدوات البحث المرئية والموسيقية الخفيفة (عند الحاجة فقط):**
+   - **الحركة البصرية (`Eyecannndy`):** استخدم `08_Templates/view_eyecannndy_reference.py` لاستخراج فريمات متسلسلة من ملفات `GIF/WebP/MP4` لمعاينة الحركة فعلياً قبل إخراجها (اختياري، وليس إجبارياً لكل ستوري).
+   - **الترند الموسيقي (`TREND_CACHE.md`):** اقرأ ملف الكاش الأسبوعي بدلاً من السكرابينج الحي قبل كل فيديو، مع فصل واضح بين تراكات `Native-Audio Sync` التجارية وبين المكتبة المجانية المرخّصة — وممنوع الاعتماد الحصري على `Scott Buckley` أو الادعاء بسماع ملف صوتي بدون تحليل قياسي (`Demucs/Audiobox`) وأذن العميل.
 
-1. **Stage 1 — الموظف #1 (`01_strategist_psychologist`):**
-   - يراجع `CONSTRAINTS.md` و`09_AI_Editor/agency/AGENCY_LOG.md` ويصدر `01_strategy_memo.md`.
-2. **Stage 2 — الموظف #2 (`02_creative_director_copywriter`):**
-   - يولّد `3` زوايا مختلفة، يضبط ميزانية الكلام (`2.2–2.6` كلمة/ث)، يحصر الريل في ركيزتين بصريتين بحد أقصى، ويصدر `02_creative_treatment.md`.
-3. **Stage 3 — الموظف #3 (`03_film_director`):**
-   - يفحص `ASSET_INTELLIGENCE.json` و`CREATIVE_MATCH_GRAPH.json`، يطبّق `70/20/10` و`Scale Breathing` وأمان آخر `25%`، يرفع `[ASSET GAP]` بصدق عند نقص أي لقطة، ويصدر `03_director_shotlist.md` منتهيةً ببوابة الـ 6 سطور.
-4. **🛑 Human Sign-Off Gate:**
-   - اعرض بوابة الـ 6 سطور + ترشيحات الأغاني الـ 3 على المستخدم قبل أي رندر/GPU (إلا لو طلب المستخدم صراحةً `نفّذ على طول / auto-approve`).
-5. **Stage 4 — الموظف #4 (`04_music_sound_designer`):**
-   - يفحص `01_Assets/audio_library/APPROVED_REAL_SONGS/` ثم `UNIFIED_AUDIO_CATALOG.json` ومكتبة الـ `491` صوت حقيقية (مع حظر `sfx_pro_transitions/` والـ `Drum Loops`) ويصدر `04_sound_design_sheet.md` (توزيع `Bare Beat` + ذروات `Hero Foley` + تطبيع مرجعي + ختام `<= 0.2s` صمت).
-6. **Stage 5 — الموظف #5 (`05_lead_editor_finishing`):**
-   - ينفّذ `Pre-Flight Check`، يكتب `05_edit_execution_plan.md`، يشغّل `visual_fx.py` / `RIFE` / `EffectCraft` متسلسلاً تحت `resource_governor.py` (`BELOW_NORMAL`, `540p Proxy`, `< 4GB VRAM`)، يدمج الصوت عبر `mix_auto_video.py --agency-mix`, يفحص بـ `check_constraints.py check-media --agency-mix --require-audio-log`, ويخرج `Contact Sheet`.
-7. **Stage 6 — الموظف #6 (`06_executive_qc_critic`):**
-   - يفحص الـ `Contact Sheet` والمكس بالعين والأذن ويصدر `06_executive_qc_report.md`:
-     - **`VETO ➔ [RETURN TO #X]`** لإعادة التعديل الموضعي فقط (بحد أقصى دورتان).
-     - **`APPROVE`** ➔ تحديث `09_AI_Editor/agency/AGENCY_LOG.md` وتسليم العمل نهائياً.
+---
+
+## 2. الثوابت الهندسية (`Hard Invariants`)
+- **عزل العملاء:** اقرأ أصول وهوية العميل الحالي فقط (`CONSTRAINTS.md`, `00_Brand/`, `store_info.json`).
+- **حدود الهاردوير (`4GB VRAM / 16GB RAM`):** `resource_governor.py` (`BELOW_NORMAL`), تشغيل GPU متسلسل، وبروكسي `540p` للعزل قبل `EffectCraft`.
+- **مرونة الصوت وصرامة الفحص:**
+  - `mix_auto_video.py --agency-mix` يدعم **`0 SFX`** (`[]` أو بدون خطة SFX)، و`Voice Only`، و`Music Only`، و`Music + Voice`، و`Music + Voice + SFX`، و**`--native-audio-sync`** (فيديو متقطع على BPM الأغنية الترند + طبقة `VO / Foley` فقط للتركيب داخل TikTok/IG)، و`Silent Video` المعلن صراحةً (`--allow-silent`).
+  - يستمر الحظر المطلق على `sfx_pro_transitions/` والـ `Drum Loops` والبلور النصفي (`Zero Split-Blur`).
+
+---
+
+## 3. البوابتان الإلزاميتان (`Mandatory Gates`)
+1. **🛑 بوابة ما قبل الرندر:** موافقة المستخدم على الخطة قبل استهلاك GPU (تُتجاوز فقط عند طلب **`AUTO`** صراحةً).
+2. **🛡️ بوابة ما بعد الرندر (`#6 Executive QC Critic`):** فحص مستقل بالعين والقياسات يحكم على **هدف المشروع وجودة النتيجة الفعلية** (مش قالب ريلز ثابت) مع صلاحية `VETO ➔ RETURN TO #X` واعتماد `AGENCY_LOG.md` عند `APPROVE` فقط.

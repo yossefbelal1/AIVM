@@ -271,35 +271,51 @@ def post_03_ten_free_gifts(fonts: dict[str, str], logos: dict[str, str], a: dict
 
 
 def post_04_winter_suspension(fonts: dict[str, str], logos: dict[str, str], a: dict[str, str]) -> str:
-    """Ref #8 volumetric studio overhead spotlight on hydraulic lift sedan."""
+    """Volumetric studio overhead spotlight on Kia Seltos + isolated 9963 silicone spray can."""
     body = f"""
 <style>
-  .bg-lift {{ position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 48%; }}
+  .bg-lift {{ position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 44%; }}
   .cone {{
     position: absolute; inset: 0; z-index: 4;
-    background: linear-gradient(180deg, rgba(18,20,23,0.88) 0%, rgba(18,20,23,0.12) 28%, rgba(18,20,23,0.12) 66%, rgba(18,20,23,0.92) 86%, #121417 100%);
+    background: linear-gradient(180deg, rgba(18,20,23,0.92) 0%, rgba(18,20,23,0.48) 22%, rgba(18,20,23,0.04) 40%, rgba(18,20,23,0.06) 66%, rgba(18,20,23,0.90) 84%, #121417 100%);
   }}
-  .top-center {{ position: absolute; top: 136px; left: 56px; right: 56px; text-align: center; z-index: 15; }}
+  .top-center {{ position: absolute; top: 126px; left: 48px; right: 48px; text-align: center; z-index: 15; }}
   .tag-line {{ font-family: 'PlexBold'; font-size: 22px; color: #F59E0B; letter-spacing: 0.5px; margin-bottom: 10px; }}
-  .hero-h {{ font-family: 'Alexandria'; font-weight: 900; font-size: 66px; line-height: 1.08; color: #FFFFFF; text-shadow: 0 8px 30px rgba(18,20,23,0.9); }}
+  .hero-h {{ font-family: 'Alexandria'; font-weight: 900; font-size: 58px; line-height: 1.12; color: #FFFFFF; text-shadow: 0 8px 30px rgba(18,20,23,0.92); }}
   .hero-h span {{ color: #E83E1E; }}
-  .bottom-statement {{ position: absolute; bottom: 114px; left: 56px; right: 56px; text-align: center; z-index: 15; }}
-  .stmt-title {{ font-size: 32px; font-weight: 800; color: #FFFFFF; margin-bottom: 10px; }}
-  .stmt-desc {{ font-family: 'PlexMed'; font-size: 22px; color: #E5E7EB; max-width: 820px; margin: 0 auto; line-height: 1.5; }}
+  .spray-stage {{
+    position: absolute; left: 56px; bottom: 252px; z-index: 14;
+    width: 196px; display: flex; flex-direction: column; align-items: center;
+  }}
+  .spray-can {{
+    width: 186px; height: auto; display: block;
+    filter: drop-shadow(0 18px 26px rgba(0,0,0,0.92)) drop-shadow(0 0 18px rgba(245,158,11,0.18));
+  }}
+  .spray-shadow {{
+    width: 132px; height: 22px; margin-top: -12px;
+    background: radial-gradient(ellipse at center, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0) 72%);
+  }}
+  .bottom-statement {{ position: absolute; bottom: 108px; left: 56px; right: 56px; text-align: center; z-index: 15; }}
+  .stmt-title {{ font-size: 27px; font-weight: 800; color: #FFFFFF; margin-bottom: 10px; }}
+  .stmt-desc {{ font-family: 'PlexMed'; font-size: 21px; color: #E5E7EB; max-width: 860px; margin: 0 auto; line-height: 1.48; }}
 </style>
 <img class="bg-lift" src="data:image/jpeg;base64,{a['s04_lift']}" />
 <div class="cone"></div>
 <div class="topbar">
   <img class="topbar-logo" src="data:image/png;base64,{logos['wide']}" />
-  <div class="eyebrow">WINTER PROTECTION · هدية الافتتاح</div>
+  <div class="eyebrow">SUSPENSION CARE · هدية الافتتاح</div>
 </div>
 <div class="top-center">
-  <div class="tag-line">قريباً · حماية الشتاء لعفشة عربيتك مجاناً</div>
-  <div class="hero-h">تربيط + <span>رش عفشة</span><br/>سيليكون عازل مجاناً</div>
+  <div class="tag-line">قريباً · هدية الافتتاح لعفشة عربيتك</div>
+  <div class="hero-h">تربيط + <span>رش عفشة</span><br/>اسبراي سيليكوني عازل مجاناً</div>
+</div>
+<div class="spray-stage">
+  <img class="spray-can" src="data:image/png;base64,{a['s04_spray']}" />
+  <div class="spray-shadow"></div>
 </div>
 <div class="bottom-statement">
-  <div class="stmt-title">تحمي الجلب وكاوتش العفشة من التشقق والشتاء</div>
-  <div class="stmt-desc">فحص سفلي على الكوريك الهيدروليك + رش باسبراي سيليكون مخصص لحماية كاوتش العفشة — هدية مجانية مع عروض الافتتاح.</div>
+  <div class="stmt-title">عزل وحماية للجلب وكاوتش العفشة من الشتاء وعوامل التشغيل</div>
+  <div class="stmt-desc">معاينة العربية من أسفل على الرافعة والكشف عن أي تسريب + رش باسبراي سيليكوني عازل — هدية مجانية مع عروض الافتتاح.</div>
 </div>
 <div class="footer-strip">
   <span>Coming Soon · دمياط الجديدة · شارع القدس · <span class="num">24</span> ساعة</span>
@@ -779,7 +795,8 @@ def main() -> int:
         "s01_kia": _b64(NANO / "studio_01_kia_hero.jpg"),
         "s02_pour": _b64(NANO / "studio_02_oil_pour.jpg"),
         "s03_eng": _b64(NANO / "studio_03_engineer_bay.jpg"),
-        "s04_lift": _b64(NANO / "studio_04_lift_spotlight.jpg"),
+        "s04_lift": _b64(NANO / "studio_04_seltos_real_bay.jpg"),
+        "s04_spray": _b64(NANO / "studio_04_9963_spray_cutout.png"),
         "s05_autool": _b64(NANO / "studio_05_autool_hero.jpg"),
         "s06_comp": _b64(NANO / "studio_06_catalog_comparison.jpg"),
         "s07_brake": _b64(NANO / "studio_07_brake_pen.jpg"),

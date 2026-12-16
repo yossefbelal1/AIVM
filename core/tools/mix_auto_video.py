@@ -336,16 +336,30 @@ def build_sfx_track(
     sfx_plan: dict | None = None,
     agency_mix: bool = False,
 ) -> list[dict]:
-    wdata = json.loads((WYZOWL_DIR / "sounds.json").read_text(encoding="utf-8"))
-    smap = {s["file"]: s for s in wdata["sounds"]}
-
     if sfx_plan is not None:
         raw_plan_cues = sfx_plan.get("cues") or []
         validate_no_banned_synthetic_sfx(raw_plan_cues)
-        if agency_mix and not raw_plan_cues:
-            # Bare Beat mode: 0 SFX allowed cleanly
+        if not raw_plan_cues:
+            # 0 SFX explicitly allowed (Music Only / Voice Only / Bare Beat) without loading Wyzowl catalog
             run(["ffmpeg", "-y", "-hide_banner", "-f", "lavfi", "-t", f"{dur_s:.6f}", "-i", "anullsrc=r=48000:cl=stereo", "-c:a", "pcm_s16le", str(out_sfx)])
             return []
+    elif agency_mix:
+        # --agency-mix without sfx_plan -> clean 0 SFX (Bare Beat) without loading Wyzowl catalog
+        run(["ffmpeg", "-y", "-hide_banner", "-f", "lavfi", "-t", f"{dur_s:.6f}", "-i", "anullsrc=r=48000:cl=stereo", "-c:a", "pcm_s16le", str(out_sfx)])
+        return []
+
+    smap: dict[str, Any] = {}
+    wyz_json = WYZOWL_DIR / "sounds.json"
+
+    def _get_smap() -> dict[str, Any]:
+        nonlocal smap
+        if not smap and wyz_json.exists():
+            wdata = json.loads(wyz_json.read_text(encoding="utf-8"))
+            smap = {s["file"]: s for s in wdata.get("sounds", [])}
+        return smap
+
+    if sfx_plan is not None:
+        raw_plan_cues = sfx_plan.get("cues") or []
         cues: list[tuple[float, str, float, str, float, str, str, int, float | None]] = []
         for q in raw_plan_cues:
             rel_lib = str(q["rel_path"])
@@ -355,7 +369,7 @@ def build_sfx_track(
             sync_at = float(q.get("sync_at", 0.0))
             if sync_at == 0.0 and rel_lib.startswith("wyzowl-sfx-kit/"):
                 wf_key = rel_lib.split("wyzowl-sfx-kit/", 1)[1]
-                sync_at = float((smap.get(wf_key) or {}).get("sync", {}).get("at", 0.0))
+                sync_at = float((_get_smap().get(wf_key) or {}).get("sync", {}).get("at", 0.0))
             gain_db = float(q["gain_db"]) if q.get("gain_db") is not None else None
             cues.append((
                 float(q["target_s"]),
@@ -368,11 +382,8 @@ def build_sfx_track(
                 int(q.get("highpass_hz") or (80 if any(k in rel_lib.lower() for k in ("whoosh", "swish", "riser", "swipe")) else 0)),
                 gain_db,
             ))
-    elif agency_mix:
-        # --agency-mix without sfx_plan -> clean Bare Beat (0 SFX)
-        run(["ffmpeg", "-y", "-hide_banner", "-f", "lavfi", "-t", f"{dur_s:.6f}", "-i", "anullsrc=r=48000:cl=stereo", "-c:a", "pcm_s16le", str(out_sfx)])
-        return []
     else:
+        _get_smap()
         # Diverse tactile rotation so consecutive cuts never repeat the exact same SFX
         cut_palette = [
             ("sounds/whooshes/whoosh-medium-soft.wav", 0.38),
@@ -617,13 +628,17 @@ def main() -> int:
     ap.add_argument("--mood", default="chill", help="Music mood (chill|cafe|gaming|ambient|energy|urban|cinematic|afro|phonk|arabic)")
     ap.add_argument("--music", default="", help="Optional override music title or path")
     ap.add_argument("--music-start", type=float, default=None, help="Explicit music start cue in seconds (overrides beat-peak offset)")
+    ap.add_argument("--music-bed-db", type=float, default=0.0, help="Optional extra music bed gain offset in dB (e.g. +2.0 for louder music under VO)")
     ap.add_argument("--music-mode", default="free", choices=["free", "trending", "curated"], help="v6.0: free (Autonomous BEAT DJ default), trending, or curated")
     ap.add_argument("--trending-dir", type=Path, default=TRENDING_DIR, help="Folder of trending tracks + trending_sources.json")
     ap.add_argument("--beat-plan", default="", help="Audio-first beat_plan.json from beat_director.py (locks song_window.wav 1:1 with video frame 0)")
     ap.add_argument("--sfx-plan", default="", help="Optional sfx_plan.json from reverse_engine.audio_mapper (cues + lowpass/silence_drop windows)")
-    ap.add_argument("--agency-mix", action="store_true", help="Agency OS Cinema Mix: honor exact dB cues, permit Bare Beat Hard Cuts, disable FAIL_INAUDIBLE_SFX, strictly ban sfx_pro_transitions/")
+    ap.add_argument("--agency-mix", action="store_true", help="Agency OS Cinema Mix: honor exact dB cues, permit 0 SFX / Bare Beat, disable FAIL_INAUDIBLE_SFX, strictly ban sfx_pro_transitions/")
     ap.add_argument("--cc0-only", action="store_true", help="Only choose CC0 music (no CC BY attribution needed)")
-    ap.add_argument("--ig-native-only", action="store_true", help="Output VO + SFX only without music bed for in-app IG audio")
+    ap.add_argument("--ig-native-only", action="store_true", help="Output VO + SFX only without music bed for in-app IG/TikTok audio")
+    ap.add_argument("--native-audio-sync", action="store_true", help="Native-Audio Sync mode: zero music bed in MP4 (VO/Foley only or silent) + export BPM/in-app sync card")
+    ap.add_argument("--silent-video", action="store_true", help="Explicitly export silent video (0 Music, 0 Voice, 0 SFX; -an on MP4)")
+    ap.add_argument("--bpm", type=float, default=None, help="Optional reference BPM for Native-Audio Sync posting card")
     ap.add_argument("--export-sfx-only", action="store_true", help="v4.0 optional: ALSO export *_PLATFORM_READY_SFX_ONLY.mp4 + *_POSTING_SYNC_CARD.txt")
     ap.add_argument("--denoise-voice", action="store_true", help="Run OSS noisereduce speech denoise pre-pass before mixing")
     ap.add_argument("--output", required=True, help="Output MP4 (or MP3/WAV in --audio-only-dur mode)")
@@ -662,9 +677,9 @@ def main() -> int:
         bed_ducked_wav = work / "bed_ducked.wav"
         mix_pre = work / "mix_pre.wav"
 
-        # Determine if speech/VO layer exists
+        # Determine if speech/VO layer exists (unless --silent-video is set)
         has_vo = False
-        if not args.silent_source:
+        if not args.silent_source and not args.silent_video:
             vo_src_wav = work / "vo_r.wav"
             if args.vo:
                 run([
@@ -689,11 +704,30 @@ def main() -> int:
                 else:
                     two_pass_loudnorm(vo_src_wav, vo_wav, target_i=-15.5, target_tp=-2.5)
 
-        sfx_used = build_sfx_track(cuts, dur_s, sfx_wav, sfx_plan=sfx_plan, agency_mix=bool(args.agency_mix))
+        if args.silent_video:
+            run(["ffmpeg", "-y", "-hide_banner", "-f", "lavfi", "-t", f"{dur_s:.6f}", "-i", "anullsrc=r=48000:cl=stereo", "-c:a", "pcm_s16le", str(sfx_wav)])
+            sfx_used = []
+        else:
+            sfx_used = build_sfx_track(cuts, dur_s, sfx_wav, sfx_plan=sfx_plan, agency_mix=bool(args.agency_mix))
         pauses = detect_vo_silences(vo_wav, dur_s) if has_vo else []
 
+        no_music_bed = bool(args.ig_native_only or args.native_audio_sync or args.silent_video)
+        intentional_silent = bool(args.silent_video)
+        foley_only_sparse = False
+        mus_raw_wav = None
         music_meta = None
-        if not args.ig_native_only:
+        ref_sync_meta = None
+        if args.native_audio_sync and (beat_plan or args.music or args.bpm):
+            bp_tr = (beat_plan or {}).get("_trending_meta") or {}
+            ref_sync_meta = {
+                "title": bp_tr.get("title") or (Path(args.music).stem if args.music else "In-App Trending Track"),
+                "artist": bp_tr.get("artist", "Platform Trending Audio"),
+                "url": bp_tr.get("url", ""),
+                "bpm": args.bpm or (beat_plan or {}).get("tempo_bpm"),
+                "viral_window": (beat_plan or {}).get("viral_window") or {"window_start_s": 0.0, "window_end_s": round(dur_s, 3)},
+            }
+
+        if not no_music_bed:
             mus_raw_wav = work / "music_unshaped.wav"
             # v6.0 Autonomous free BEAT DJ mode without explicit --beat-plan
             if args.music_mode == "free" and not beat_plan and not args.music:
@@ -810,27 +844,32 @@ def main() -> int:
                 trans_duck = build_transition_duck_expr(sfx_used, base_vol=0.92, duck_vol=0.55, ramp=0.04)
                 sfx_master_vol = "1.35" if has_vo else "1.45"
             if has_vo:
-                swell = build_pause_swell_expr(pauses, dur_s, speech_gain=0.48, pause_gain=0.80, ramp=0.075)
                 if args.agency_mix:
+                    # Single-stage musical ducking (prevents Double-Ducking burial of music under VO!)
+                    # Keeps music clearly audible at ~-6..-9 dB under speech & swells cleanly in pauses.
+                    swell = build_pause_swell_expr(pauses, dur_s, speech_gain=0.72, pause_gain=0.96, ramp=0.085)
+                    mus_vo_pre_db = mus_pre_db + float(args.music_bed_db or 0.0)
                     fc = (
                         "[0:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,asplit=2[vo_m][vo_sc];"
-                        f"[1:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume={mus_pre_db:+.2f}dB,"
-                        "highpass=f=38,equalizer=f=2100:t=q:w=1.2:g=-2.8,"
+                        f"[1:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume={mus_vo_pre_db:+.2f}dB,"
+                        "highpass=f=38,equalizer=f=2100:t=q:w=1.2:g=-1.8,"
                         f"volume='{swell}':eval=frame,volume='{trans_duck}':eval=frame,"
                         f"afade=t=in:st=0:d=0.14,afade=t=out:st={fade_bed_st:.3f}:d=0.68:curve=qsin[bed_pre];"
-                        "[bed_pre][vo_sc]sidechaincompress=threshold=0.022:ratio=4.2:attack=14:release=140:knee=4:makeup=1,asplit=2[bed_out][bed_m];"
+                        "[bed_pre][vo_sc]sidechaincompress=threshold=0.065:ratio=1.9:attack=22:release=180:knee=6:makeup=1,asplit=2[bed_out][bed_m];"
                         f"[2:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume={sfx_master_vol}[sfx_m];"
                         "[vo_m][bed_m][sfx_m]amix=inputs=3:duration=first:dropout_transition=0:normalize=0,"
                         f"afade=t=out:st={fade_end_st:.3f}:d=0.15,alimiter=limit=0.89125:level=false[mix_out]"
                     )
                 else:
+                    swell = build_pause_swell_expr(pauses, dur_s, speech_gain=0.62, pause_gain=0.90, ramp=0.075)
+                    mus_vo_pre_db = mus_pre_db + float(args.music_bed_db or 0.0)
                     fc = (
                         "[0:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,asplit=2[vo_m][vo_sc];"
-                        f"[1:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume={mus_pre_db:+.2f}dB,"
-                        "highpass=f=38,equalizer=f=2100:t=q:w=1.2:g=-2.8,"
+                        f"[1:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume={mus_vo_pre_db:+.2f}dB,"
+                        "highpass=f=38,equalizer=f=2100:t=q:w=1.2:g=-2.2,"
                         f"volume='{swell}':eval=frame,volume='{trans_duck}':eval=frame,"
                         f"afade=t=in:st=0:d=0.14,afade=t=out:st={fade_bed_st:.3f}:d=0.68:curve=qsin[bed_pre];"
-                        "[bed_pre][vo_sc]sidechaincompress=threshold=0.022:ratio=4.2:attack=14:release=140:knee=4:makeup=1[bed_vo];"
+                        "[bed_pre][vo_sc]sidechaincompress=threshold=0.045:ratio=2.4:attack=18:release=160:knee=5:makeup=1[bed_vo];"
                         "[2:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume=1.35,asplit=2[sfx_m][sfx_sc];"
                         "[bed_vo][sfx_sc]sidechaincompress=threshold=0.015:ratio=4.0:attack=4:release=180:knee=4:makeup=1,asplit=2[bed_out][bed_m];"
                         "[vo_m][bed_m][sfx_m]amix=inputs=3:duration=first:dropout_transition=0:normalize=0,"
@@ -864,17 +903,37 @@ def main() -> int:
                         f"afade=t=out:st={fade_end_st:.3f}:d=0.15,alimiter=limit=0.89125:level=false[mix_out]"
                     )
                 run(["ffmpeg", "-y", "-hide_banner", "-i", str(mus_wav), "-i", str(sfx_wav), "-filter_complex", fc, "-map", "[mix_out]", "-c:a", "pcm_s16le", str(mix_pre)])
+        elif intentional_silent or (args.native_audio_sync and not has_vo and not sfx_used):
+            intentional_silent = True
+            run(["ffmpeg", "-y", "-hide_banner", "-f", "lavfi", "-t", f"{dur_s:.6f}", "-i", "anullsrc=r=48000:cl=stereo", "-c:a", "pcm_s16le", str(mix_pre)])
         else:
-            if not has_vo:
-                raise RuntimeError("--ig-native-only requires VO or source audio.")
+            if not has_vo and not sfx_used:
+                raise RuntimeError("--ig-native-only requires VO or SFX (or pass --native-audio-sync / --silent-video).")
             fade_end_st = max(0.0, dur_s - 0.15)
-            run([
-                "ffmpeg", "-y", "-hide_banner", "-i", str(vo_wav), "-i", str(sfx_wav),
-                "-filter_complex", f"[0:a][1:a]amix=inputs=2:duration=first:normalize=0,afade=t=out:st={fade_end_st:.3f}:d=0.15,alimiter=limit=0.89125:level=false[ig_out]",
-                "-map", "[ig_out]", "-c:a", "pcm_s16le", str(mix_pre)
-            ])
+            if has_vo and sfx_used:
+                run([
+                    "ffmpeg", "-y", "-hide_banner", "-i", str(vo_wav), "-i", str(sfx_wav),
+                    "-filter_complex", f"[0:a][1:a]amix=inputs=2:duration=first:normalize=0,afade=t=out:st={fade_end_st:.3f}:d=0.15,alimiter=limit=0.89125:level=false[ig_out]",
+                    "-map", "[ig_out]", "-c:a", "pcm_s16le", str(mix_pre)
+                ])
+            elif has_vo:
+                run([
+                    "ffmpeg", "-y", "-hide_banner", "-i", str(vo_wav),
+                    "-af", f"afade=t=out:st={fade_end_st:.3f}:d=0.15,alimiter=limit=0.89125:level=false",
+                    "-c:a", "pcm_s16le", str(mix_pre)
+                ])
+            else:
+                foley_only_sparse = True
+                run([
+                    "ffmpeg", "-y", "-hide_banner", "-i", str(sfx_wav),
+                    "-af", f"afade=t=out:st={fade_end_st:.3f}:d=0.15,alimiter=limit=0.7943:level=false",
+                    "-c:a", "pcm_s16le", str(mix_pre)
+                ])
 
-        two_pass_loudnorm(mix_pre, out_wav, target_i=-15.0 if args.agency_mix else -14.8, target_tp=-2.6)
+        if intentional_silent or foley_only_sparse:
+            shutil.copy2(mix_pre, out_wav)
+        else:
+            two_pass_loudnorm(mix_pre, out_wav, target_i=-15.0 if args.agency_mix else -14.8, target_tp=-2.6)
 
         def _write_final_container(src_wav: Path) -> None:
             if vid_in is None:
@@ -882,6 +941,11 @@ def main() -> int:
                     run(["ffmpeg", "-y", "-hide_banner", "-i", str(src_wav), "-c:a", "libmp3lame", "-b:a", "320k", "-ar", "48000", str(out_mp4)])
                 else:
                     shutil.copy2(src_wav, out_mp4)
+            elif intentional_silent:
+                run([
+                    "ffmpeg", "-y", "-hide_banner", "-i", str(vid_in),
+                    "-map", "0:v:0", "-an", "-c:v", "copy", "-movflags", "+faststart", str(out_mp4)
+                ])
             else:
                 run([
                     "ffmpeg", "-y", "-hide_banner", "-i", str(vid_in), "-i", str(src_wav),
@@ -892,46 +956,78 @@ def main() -> int:
 
         _write_final_container(out_wav)
 
-        # Closed-loop exact LUFS [-15.5, -14.2] & True Peak <= -1.5 dBTP
-        ebur = measure_ebur128(out_mp4)
-        for _tp_pass in range(2):
-            cur_lufs = float(ebur.get("integrated_lufs", -99.0))
-            cur_tp = float(ebur.get("true_peak_dbtp", 0.0))
-            if (-15.4 <= cur_lufs <= -14.25) and (cur_tp <= -1.55):
-                break
-            trimmed_wav = work / "out_trimmed.wav"
-            if cur_lufs < -15.4 and cur_tp < -1.75:
-                # Pure linear gain lift using verified True Peak headroom!
-                lift_db = float(np.clip(min((-1.70 - cur_tp), (-14.85 - cur_lufs)), 0.15, 3.0))
-                run(["ffmpeg", "-y", "-hide_banner", "-i", str(out_wav), "-af", f"volume={lift_db:+.2f}dB", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(trimmed_wav)])
-            elif cur_lufs > -14.25 and cur_tp <= -1.55:
-                cut_db = float(np.clip(-14.9 - cur_lufs, -4.0, -0.1))
-                run(["ffmpeg", "-y", "-hide_banner", "-i", str(out_wav), "-af", f"volume={cut_db:+.2f}dB", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(trimmed_wav)])
-            else:
-                tp_headroom = -2.6 if _tp_pass == 0 else min(-3.0, -2.5 - max(0.0, cur_tp + 1.75))
-                run(["ffmpeg", "-y", "-hide_banner", "-i", str(out_wav), "-af", f"loudnorm=I=-14.9:TP={tp_headroom:.2f}:LRA=6:linear=false", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(trimmed_wav)])
-            shutil.move(str(trimmed_wav), str(out_wav))
-            _write_final_container(out_wav)
+        # Closed-loop exact LUFS [-15.5, -14.2] & True Peak <= -1.5 dBTP (skipped for intentional silent / sparse foley-only)
+        if intentional_silent:
+            ebur = {"integrated_lufs": None, "true_peak_dbtp": None, "intentional_silent": True}
+        elif foley_only_sparse:
             ebur = measure_ebur128(out_mp4)
+            if float(ebur.get("true_peak_dbtp", -99.0)) > -1.5:
+                trimmed_wav = work / "out_trimmed.wav"
+                run(["ffmpeg", "-y", "-hide_banner", "-i", str(out_wav), "-af", "alimiter=limit=0.7943:level=false", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(trimmed_wav)])
+                shutil.move(str(trimmed_wav), str(out_wav))
+                _write_final_container(out_wav)
+                ebur = measure_ebur128(out_mp4)
+        else:
+            ebur = measure_ebur128(out_mp4)
+            for _tp_pass in range(2):
+                cur_lufs = float(ebur.get("integrated_lufs", -99.0))
+                cur_tp = float(ebur.get("true_peak_dbtp", 0.0))
+                if (-15.4 <= cur_lufs <= -14.25) and (cur_tp <= -1.55):
+                    break
+                trimmed_wav = work / "out_trimmed.wav"
+                if cur_lufs < -15.4 and cur_tp < -1.75:
+                    # Pure linear gain lift using verified True Peak headroom!
+                    lift_db = float(np.clip(min((-1.70 - cur_tp), (-14.85 - cur_lufs)), 0.15, 3.0))
+                    run(["ffmpeg", "-y", "-hide_banner", "-i", str(out_wav), "-af", f"volume={lift_db:+.2f}dB", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(trimmed_wav)])
+                elif cur_lufs > -14.25 and cur_tp <= -1.55:
+                    cut_db = float(np.clip(-14.9 - cur_lufs, -4.0, -0.1))
+                    run(["ffmpeg", "-y", "-hide_banner", "-i", str(out_wav), "-af", f"volume={cut_db:+.2f}dB", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(trimmed_wav)])
+                else:
+                    tp_headroom = -2.6 if _tp_pass == 0 else min(-3.0, -2.5 - max(0.0, cur_tp + 1.75))
+                    run(["ffmpeg", "-y", "-hide_banner", "-i", str(out_wav), "-af", f"loudnorm=I=-14.9:TP={tp_headroom:.2f}:LRA=6:linear=false", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(trimmed_wav)])
+                shutil.move(str(trimmed_wav), str(out_wav))
+                _write_final_container(out_wav)
+                ebur = measure_ebur128(out_mp4)
 
-        # Mandatory Acoustic SFX Audibility Gate inside workdir (bypassed in --agency-mix telemetry-only mode)
+        # Mandatory Acoustic SFX Audibility Gate inside workdir (bypassed in --agency-mix telemetry-only mode or silent/no-music sync)
         sfx_audit = measure_sfx_audibility_gate(
             out_mp4,
-            None if args.ig_native_only else mus_raw_wav,
+            None if no_music_bed else mus_raw_wav,
             sfx_used,
             dur_s,
             work,
             min_delta_db=1.5,
             has_vo=has_vo,
         )
+        if args.native_audio_sync and not args.agency_mix:
+            sfx_audit["status"] = "PASS_NATIVE_SYNC"
         if args.agency_mix:
             sfx_audit["agency_mix"] = True
             sfx_audit["status"] = "PASS_AGENCY_MIX"
             sfx_audit["failed_cues"] = []
 
+        # Write sync card in --native-audio-sync OR --export-sfx-only
+        sync_card_path = None
+        if args.native_audio_sync:
+            sync_card_path = out_mp4.with_name(f"{out_mp4.stem}_POSTING_SYNC_CARD.txt")
+            rm = ref_sync_meta or {}
+            vw = rm.get("viral_window") or {}
+            sync_lines = [
+                "=== PLATFORM NATIVE-AUDIO SYNC CARD (0% COPYRIGHT BED) ===",
+                f"Exported Video: {out_mp4.name}",
+                f"Intentional Silent: {intentional_silent}",
+                f"Reference Trending Track: {rm.get('title', 'Select In-App Trending Song')}",
+                f"Artist: {rm.get('artist', 'N/A')}",
+                f"Source URL: {rm.get('url', 'N/A')}",
+                f"Target BPM: {rm.get('bpm', args.bpm or 'N/A')}",
+                f"Slice Window: {vw.get('window_start_s', 0.0)}s -> {vw.get('window_end_s', round(dur_s, 3))}s",
+                f"Beat-Locked Cut Timestamps (s): {cuts}",
+            ]
+            sync_card_path.write_text("\n".join(sync_lines) + "\n", encoding="utf-8")
+
         # Optional --export-sfx-only (disabled by default): write muted-music SFX/VO version + posting sync card
         sfx_only_mp4 = None
-        if args.export_sfx_only:
+        if args.export_sfx_only and not no_music_bed:
             sfx_only_mp4 = out_mp4.with_name(f"{out_mp4.stem}_PLATFORM_READY_SFX_ONLY.mp4")
             sfx_only_pre = work / "sfx_only_pre.wav"
             sfx_only_wav = work / "sfx_only.wav"
@@ -964,30 +1060,48 @@ def main() -> int:
             ]
             sync_card.write_text("\n".join(sync_lines) + "\n", encoding="utf-8")
 
-    # Mandatory Audio QA gate on final rendered MP4 (strict [-15.5, -14.2] LUFS & <= -1.5 dBTP)
-    ebur = measure_ebur128(out_mp4)
-    if not ebur or ebur.get("integrated_lufs", -99) < -15.5 or ebur.get("integrated_lufs", 0) > -14.2:
-        raise RuntimeError(f"Audio QA FAIL: integrated LUFS out of target band [-15.5, -14.2] ({ebur})")
-    if ebur.get("true_peak_dbtp", 0.0) > -1.5:
-        raise RuntimeError(f"Audio QA FAIL: clipping/true peak too hot ({ebur})")
+    # Mandatory Audio QA gate on final rendered MP4 (strict [-15.5, -14.2] LUFS & <= -1.5 dBTP when bed/VO exists)
+    if intentional_silent:
+        ebur = {"integrated_lufs": None, "true_peak_dbtp": None, "intentional_silent": True}
+    elif foley_only_sparse:
+        ebur = measure_ebur128(out_mp4)
+        if ebur.get("true_peak_dbtp", 0.0) > -1.5:
+            raise RuntimeError(f"Audio QA FAIL: clipping/true peak too hot ({ebur})")
+    else:
+        ebur = measure_ebur128(out_mp4)
+        if not ebur or ebur.get("integrated_lufs", -99) < -15.5 or ebur.get("integrated_lufs", 0) > -14.2:
+            raise RuntimeError(f"Audio QA FAIL: integrated LUFS out of target band [-15.5, -14.2] ({ebur})")
+        if ebur.get("true_peak_dbtp", 0.0) > -1.5:
+            raise RuntimeError(f"Audio QA FAIL: clipping/true peak too hot ({ebur})")
 
     # Write per-project audio_sources.json + credits.txt
     meta_dir = out_mp4.parent
+    mode_name = (
+        "silent_video" if args.silent_video else
+        "native_audio_sync" if args.native_audio_sync else
+        "agency_mix" if args.agency_mix else
+        "ig_native_only" if args.ig_native_only else
+        "trending" if args.music_mode == "trending" else "full_ducked_master"
+    )
     proj_sources = {
         "output_video": str(out_mp4),
         "agency_mix": bool(args.agency_mix),
-        "mode": "agency_mix" if args.agency_mix else ("ig_native_only" if args.ig_native_only else ("trending" if args.music_mode == "trending" else "full_ducked_master")),
+        "native_audio_sync": bool(args.native_audio_sync),
+        "intentional_silent": bool(intentional_silent),
+        "foley_only_sparse": bool(foley_only_sparse),
+        "mode": mode_name,
         "duration_s": round(dur_s, 3),
         "detected_visual_cuts_s": cuts,
         "detected_vo_pauses_s": pauses,
         "qa_ebur128": ebur,
         "sfx_audibility_audit": sfx_audit,
         "music": music_meta,
+        "reference_trending_audio": ref_sync_meta,
         "sfx_used": sfx_used,
     }
     (meta_dir / f"{out_mp4.stem}_audio_sources.json").write_text(json.dumps(proj_sources, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    if not args.agency_mix and sfx_audit.get("status") == "FAIL_INAUDIBLE_SFX":
+    if not args.agency_mix and not args.native_audio_sync and not intentional_silent and sfx_audit.get("status") == "FAIL_INAUDIBLE_SFX":
         print(json.dumps({"status": "FAIL_INAUDIBLE_SFX", "output_mp4": str(out_mp4), "sfx_audibility_audit": sfx_audit}, indent=2, ensure_ascii=False))
         return 2
 
@@ -1000,17 +1114,24 @@ def main() -> int:
             credits.append(f"URL: {music_meta.get('url')}")
         if music_meta.get("attribution_required") or music_meta.get("artist"):
             credits.append(f"Copy-Paste Caption Credit: Music: {music_meta.get('title')} — {music_meta.get('artist', '')}")
-    credits.append('SFX: "SFX Kit" by Wyzowl (https://github.com/wyzowl/sfx-kit) [CC0-1.0]')
+    elif ref_sync_meta:
+        credits.append(f"In-App Native Audio Sync Reference: {ref_sync_meta.get('title')} (BPM: {ref_sync_meta.get('bpm')}) [Not baked in MP4]")
+    elif intentional_silent:
+        credits.append("Silent Video Master (0 Music, 0 Voice, 0 SFX).")
+    if sfx_used:
+        credits.append('SFX: "SFX Kit" by Wyzowl (https://github.com/wyzowl/sfx-kit) [CC0-1.0]')
     credits_p = meta_dir / f"{out_mp4.stem}_credits.txt"
     credits_p.write_text("\n".join(credits) + "\n", encoding="utf-8")
 
-    if music_meta and not args.ig_native_only:
+    if music_meta and not no_music_bed:
         append_usage_history(music_meta.get("rel_path", ""), out_mp4, args.mood)
 
     print(json.dumps({
         "status": "QA_PASS",
         "output_mp4": str(out_mp4),
+        "mode": mode_name,
         "credits_txt": str(credits_p),
+        "sync_card_txt": str(sync_card_path) if sync_card_path else None,
         "sfx_only_mp4": str(sfx_only_mp4) if sfx_only_mp4 else None,
         "qa_ebur128": ebur,
         "sfx_audibility_audit": sfx_audit,

@@ -4,6 +4,24 @@
 
 ---
 
+## `[2026-12-17 — v2.0]` — `Agency OS v2.0` (`Composable Experts`) + إصلاحات الصوت (`0 SFX` / `Native-Audio Sync` / `Zero Double-Ducking`) + أدوات البحث الذكي + إتمام `AGENCY_01_FIRST_REEL`
+- **ترقية معمارية إلى `Composable Experts` ([`AGENCY_OS.md`](agency/AGENCY_OS.md), [`AGENT_ROLE.md`](playbooks/AGENT_ROLE.md), [`SKILL.md`](skills/auto-reel-system/SKILL.md)):**
+  - `AI Creative Director` يقود القرار الإبداعي ويستدعي من الخبراء الـ `6` من يحتاجه المشروع وبالترتيب المناسب بدون Pipeline قسري أو قوالب مكررة.
+  - الإبقاء الصارم على الثوابت الهندسية (عزل العملاء، `4GB VRAM / 16GB RAM`، تجميد `unified_director.py`، حظر `sfx_pro_transitions/` وبلور نصف الشاشة `Zero Split-Blur`) والبوابتين الإلزاميتين (موافقة العميل قبل الرندر + مراجعة الناقد `#6` المستقلة).
+- **ترقية محرك الصوت وبوابة التحقق ([`core/tools/mix_auto_video.py`](core/tools/mix_auto_video.py), [`core/tools/check_constraints.py`](core/tools/check_constraints.py)):**
+  - دعم **`0 SFX`** (`[]` أو بدون `--sfx-plan`) في `--agency-mix` بدون تحميل `Wyzowl sounds.json`.
+  - إضافة وضع **`--native-audio-sync`** (فيديو متقطع على `BPM` + طبقة `VO/Foley` أو صامت + بطاقة المزامنة `*_POSTING_SYNC_CARD.txt` لصفر حقوق ملكية داخل التطبيق) ووضع **`--silent-video`** مع بوابة `--allow-silent` المقيدة بالسجل.
+  - إصلاح جذري لمشكلة الدفن المزدوج (`Zero Double-Ducking`) للموسيقى تحت الفويس أوفر وإضافة معامل **`--music-bed-db`** وتوثيق القاعدة في [`04_agency_cinema_audio_mix.md`](agency/05_lead_editor_finishing/library/04_agency_cinema_audio_mix.md).
+- **أدوات البحث البصري والموسيقي الخفيفة (`0 VRAM`):**
+  - إضافة [`core/tools/view_eyecannndy_reference.py`](core/tools/view_eyecannndy_reference.py) لاستخراج فريمات متتابعة من مراجع `GIF/WebP/MP4` المتحركة عند الحاجة.
+  - إضافة [`core/tools/update_trend_cache.py`](core/tools/update_trend_cache.py) لتوليد كاش ترندات أسبوعي (`TREND_CACHE.md` — صلاحية `7` أيام من `Kworb Egypt` + فصل تراكات `Native-Audio Sync` عن المكتبة المرخصة بدون احتكار فنان واحد).
+- **إصلاحات المحرك وإتمام المشاريع (`visual_fx.py`, `AGENCY_01_FIRST_REEL`, `build_10_agency_posts.py`):**
+  - إصلاح `visual_fx.py` (`--help` وكتابة مسارات UTF-8 العربية في `cutout_subject`).
+  - إتمام وإضافة تقارير [`AGENCY_01_FIRST_REEL`](clients/almohandes_express/projects/AGENCY_01_FIRST_REEL/06_executive_qc_report.md) (`#4`، `#5`، `#6 QC APPROVE`، وسجل العقبات `FRICTION_LOG.md`) مع تحويل الخاتمة إلى `Full-Frame Rack Focus`.
+  - ترقية `Post_04_WinterSuspension_Spotlight.png` (الكيا سيلتوس `ج ي ل | ٨٢٦٥` داخل صالة المهندس إكسبريس الحقيقية + عبوة `9963 SILICONE SPRAY` + صياغة عربية مصحّحة).
+
+---
+
 ## `[2026-12-16 — v1.0]` — اكتمال `Agency OS v1.0` (#6 الناقد + إصلاح `--agency-mix` + خطة المشروع الأول `AGENCY_01_FIRST_REEL`)
 - **اكتمال شركة الإنتاج (`agency/`):**
   - إضافة الموظف #6 ([`06_executive_qc_critic/`](agency/06_executive_qc_critic/ROLE.md)) والدستور التنفيذي الموحد ([`AGENCY_OS.md`](agency/AGENCY_OS.md)) بـ `6` مراحل متكاملة وبوابة الفيتو المستهدف (`Targeted Veto Routing`).

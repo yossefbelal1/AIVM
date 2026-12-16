@@ -110,7 +110,10 @@ def cutout_subject(input_img: Path, out_png: Path, model: str = "isnet-general-u
         alpha = _run_onnx_salient_matte(bgr, sess, in_name, sz, mean, std)
         rgba = np.dstack([bgr, (np.clip(alpha, 0.0, 1.0) * 255.0).astype(np.uint8)])
         out_png.parent.mkdir(parents=True, exist_ok=True)
-        cv2.imwrite(str(out_png), rgba)
+        ok, buf = cv2.imencode(".png", rgba)
+        if not ok:
+            raise RuntimeError(f"Failed to encode cutout PNG: {out_png}")
+        Path(out_png).write_bytes(buf.tobytes())
         return {"ok": True, "output_png": str(out_png), "model": mp.name, "backend": "onnxruntime_direct", "size": f"{bgr.shape[1]}x{bgr.shape[0]}"}
 
 
@@ -2126,7 +2129,7 @@ def main() -> int:
 
     resource_governor.govern_runtime()
     ap = argparse.ArgumentParser(description="Subject cutout (rembg), moving RVM video-depth, & upscaler (v5.0 Featherweight).")
-    ap.add_argument("--isolated", action="store_true", help="Run inside an ephemeral subprocess so OS reclaims 100% RAM/VRAM on exit")
+    ap.add_argument("--isolated", action="store_true", help="Run inside an ephemeral subprocess so OS reclaims 100%% RAM/VRAM on exit")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     c_img = sub.add_parser("cutout", help="Cut out subject from image into transparent PNG")
@@ -2199,7 +2202,7 @@ def main() -> int:
     dw.add_argument("--output", required=True, type=Path)
     dw.add_argument("--dur", type=float, default=0.36)
 
-    pc = sub.add_parser("prism-chroma", help="Level C: Restrained 25% RGB chromatic split bridge")
+    pc = sub.add_parser("prism-chroma", help="Level C: Restrained 25%% RGB chromatic split bridge")
     pc.add_argument("--clip-a", required=True, type=Path)
     pc.add_argument("--clip-b", required=True, type=Path)
     pc.add_argument("--output", required=True, type=Path)
