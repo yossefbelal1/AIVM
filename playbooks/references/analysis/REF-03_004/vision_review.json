@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "overall_genre_archetype": "Letter-Portal Zoom-Through Tutorial + Optical Burn Light-Leak Intro",
+    "recreation_difficulty": "MEDIUM"
+  },
+  "global_style_dna": {
+    "hook_blueprint": {
+      "first_second_mechanism": "Dark intro fades faded serif title -> oversized letter/glyph TrackMatte Alpha expands to reveal warm amber scene",
+      "pattern_interrupt_every_sec": 4.13,
+      "seamless_loop_used": false,
+      "loop_technique": null
+    },
+    "color_and_texture": {
+      "grading_style": "Rich autumn amber highlights paired with deep charcoal UI & bright white editorial sans/serif",
+      "lighting_signature": "Warm amber red-orange optical light-leak burn overlay on reveal",
+      "overlays_and_textures": ["red_amber_light_leak", "letter_portal_alpha_matte", "ui_walkthrough_pip"]
+    },
+    "typography_system": {
+      "has_text": true,
+      "caption_style": "Two-tier stacked uppercase editorial header ('CAPCUT TUTORIAL / HOW TO GET THAT CINEMATIC INTRO') + interactive UI word pop",
+      "animation_curve": "ease-out-back",
+      "hud_or_ui_elements": ["screen_recording_walkthrough", "keyframe_curve_graph", "progress_cursor"],
+      "screen_zone_usage": "center"
+    }
+  },
+  "shot_overrides": [
+    {
+      "shot_id": 1,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "real_camera_move": "push_in", "subject_and_action": "Oversized letter/glyph matte scales exponentially from darkness to reveal real footage inside letter"},
+      "canonical_effects": ["fx.transition.object_mask_wipe", "fx.transition.zoom_through", "fx.text.kinetic_blur_rise"],
+      "transition_out": {"canonical_effect_id": "fx.transition.zoom_through", "mechanics_exact_explanation": "Letter alpha mask scales >400% to fill full 9:16 screen"}
+    },
+    {
+      "shot_id": 2,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "real_camera_move": "pull_out", "subject_and_action": "Scene settles under warm red-orange film burn overlay + centered editorial headline"},
+      "canonical_effects": ["fx.color.light_leak", "fx.color.halation_glow", "fx.text.word_pop_overshoot"],
+      "transition_out": {"canonical_effect_id": "fx.color.beat_glitch", "mechanics_exact_explanation": "Split-band transition drops into mobile editor UI"}
+    },
+    {
+      "shot_id": 4,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "real_camera_move": "pull_out", "subject_and_action": "3D angled mobile editor UI with red burn transition and live keyboard word typing"},
+      "canonical_effects": ["fx.ui.hud_spec_overlay", "fx.text.word_sync_captions", "fx.color.light_leak"],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_exact_explanation": "Beat cut on keyframe step"}
+    },
+    {
+      "shot_id": 7,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "real_camera_move": "static", "subject_and_action": "Demonstration of exponential easing curve graph for white inverted glyph zoom-through"},
+      "canonical_effects": ["fx.time.speed_ramp", "fx.transition.object_mask_wipe", "fx.ui.hud_spec_overlay"],
+      "transition_out": {"canonical_effect_id": "fx.transition.zoom_through", "mechanics_exact_explanation": "White glyph blows out screen into export settings"}
+    }
+  ],
+  "reusable_effects_catalog": [
+    {
+      "canonical_effect_id": "fx.transition.object_mask_wipe",
+      "execution_path": "AI_CV_REQUIRED",
+      "observed_count": 3,
+      "generic_recreation_recipe": "Giant single bold letter/numeral Alpha Matte scales exponentially (exponential ease-out graph) from 20% to 800% revealing hero footage inside the glyph.",
+      "source_video_id": "REF-03_004"
+    },
+    {
+      "canonical_effect_id": "fx.color.light_leak",
+      "execution_path": "CODE_READY",
+      "observed_count": 4,
+      "generic_recreation_recipe": "Warm red/amber film-burn light-leak overlay screened over scene settle + UI transitions.",
+      "source_video_id": "REF-03_004"
+    },
+    {
+      "canonical_effect_id": "fx.transition.zoom_through",
+      "execution_path": "CODE_READY",
+      "observed_count": 3,
+      "generic_recreation_recipe": "Exponential scale-through push transitioning seamlessly between darkness/glyph and full footage.",
+      "source_video_id": "REF-03_004"
+    },
+    {
+      "canonical_effect_id": "fx.text.kinetic_blur_rise",
+      "execution_path": "CODE_READY",
+      "observed_count": 5,
+      "generic_recreation_recipe": "Directional motion-blur fade-in for stacked editorial intro headlines.",
+      "source_video_id": "REF-03_004"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "video": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_003_50e198c6.mp4",
+  "every": 0.25,
+  "track_format": "t cx cy spread cover",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "shot": 3,
+      "start": 1.6,
+      "end": 2.17,
+      "frames": {
+        "start": "frames/scene_01_start.jpg",
+        "mid": "frames/scene_01_mid.jpg",
+        "end": "frames/scene_01_end.jpg",
+        "layer": "frames/scene_01_layer.png"
+      },
+      "measure": {
+        "ground": "#001413",
+        "glow": {
+          "colour": "#dfdfde",
+          "centre": [
+            0.211,
+            0.278
+          ],
+          "radius": 0.26
+        },
+        "cover": 0.0854,
+        "colours": [
+          {
+            "hex": "#e6e6e5",
+            "share": 0.84
+          },
+          {
+            "hex": "#b0b0b0",
+            "share": 0.1
+          },
+          {
+            "hex": "#666b6d",
+            "share": 0.06
+          }
+        ],
+        "box": [
+          0.015,
+          0.111,
+          0.723,
+          0.491
+        ],
+        "centre": [
+          0.302,
+          0.306
+        ],
+        "pieces": 35,
+        "piece_area": 8.8e-05
+      },
+      "points": "frames/points/scene_01.json",
+      "track": [
+        [
+          1.6,
+          0.316,
+          0.321,
+          0.182,
+          0.1003
+        ],
+        [
+          1.85,
+          0.297,
+          0.295,
+          0.195,
+          0.0834
+        ]
+      ],
+      "motion": {},
+      "enter": "cut"
+    },
+    {
+      "id": "scene_02",
+      "shot": 13,
+      "start": 13.2,
+      "end": 15.27,
+      "frames": {
+        "start": "frames/scene_02_start.jpg",
+        "mid": "frames/scene_02_mid.jpg",
+        "end": "frames/scene_02_end.jpg",
+        "layer": "frames/scene_02_layer.png"
+      },
+      "measure": {
+        "ground": "#ffffff",
+        "glow": {
+          "colour": "#dbdbdb",
+          "centre": [
+            0.225,
+            0.424
+          ],
+          "radius": 0.136
+        },
+        "cover": 0.0185,
+        "colours": [
+          {
+            "hex": "#1a1a1a",
+            "share": 0.57
+          },
+          {
+            "hex": "#b9b8ad",
+            "share": 0.25
+          },
+          {
+            "hex": "#5e5e5e",
+            "share": 0.18
+          }
+        ],
+        "box": [
+          0.119,
+          0.205,
+          0.985,
+          0.761
+        ],
+        "centre": [
+          0.401,
+          0.466
+        ],
+        "pieces": 41,
+        "piece_area": 0.000315
+      },
+      "points": "frames/points/scene_02.json",
+      "track": [
+        [
+          13.2,
+          0.429,
+          0.337,
+          0.286,
+          0.0048
+        ],
+        [
+          13.45,
+          0.426,
+          0.459,
+          0.292,
+          0.0124
+        ],
+        [
+          13.7,
+          0.55,
+          0.425,
+          0.338,
+          0.0174
+        ],
+        [
+          13.95,
+          0.548,
+          0.425,
+          0.344,
+          0.0193
+        ],
+        [
+          14.2,
+          0.394,
+          0.461,
+          0.263,
+          0.0188
+        ],
+        [
+          14.45,
+          0.39,
+          0.462,
+          0.23,
+          0.0205
+        ],
+        [
+          14.7,
+          0.409,
+          0.462,
+          0.234,
+          0.0223
+        ],
+        [
+          14.95,
+          0.422,
+          0.438,
+          0.242,
+          0.023
+        ]
+      ],
+      "motion": {
+        "zoom": 0.0749,
+        "rotate": 0.035,
+        "pan": [
+          -0.0086,
+          -0.024
+        ],
+        "drift": 0.0004
+      },
+      "enter": "cut"
+    }
+  ]
+}

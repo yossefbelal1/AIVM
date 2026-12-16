@@ -1,0 +1,27 @@
+{
+  "text": [],
+  "stickers": [],
+  "sfx": [
+    {
+      "t": 0.12,
+      "type": "whoosh",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "cut",
+        "dt": 0.013,
+        "ref": null
+      }
+    },
+    {
+      "t": 3.9,
+      "type": "whoosh",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    }
+  ]
+}

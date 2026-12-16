@@ -1,0 +1,385 @@
+{
+  "schema_version": "2.0",
+  "updated_at": "2026-12-15T13:36:06Z",
+  "total_unique_effects": 33,
+  "effects": {
+    "fx.camera.physical_dolly": {
+      "canonical_effect_id": "fx.camera.physical_dolly",
+      "category": "CAMERA",
+      "execution_path": "SHOOT_REQUIRED",
+      "generic_recreation_recipe": "Real 3D camera push-in or pull-out recorded on set.",
+      "reference_sources": [
+        "TEST-LOCAL-001",
+        "REF-03_001",
+        "REF-03_003",
+        "REF-03_004",
+        "REF-03_005"
+      ],
+      "occurrence_count": 5
+    },
+    "fx.transition.hard_cut_beat": {
+      "canonical_effect_id": "fx.transition.hard_cut_beat",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Clean frame-accurate cut locked directly onto audio beat/transient.",
+      "reference_sources": [
+        "TEST-LOCAL-001",
+        "REF-03_001",
+        "REF-03_002",
+        "REF-03_003",
+        "REF-03_004",
+        "REF-03_005",
+        "PIN-56KmemqP0"
+      ],
+      "occurrence_count": 7
+    },
+    "fx.camera.breath_push": {
+      "canonical_effect_id": "fx.camera.breath_push",
+      "category": "CAMERA",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Smooth continuous slow digital scale push-in (1.00 -> 1.08) simulating motorized slider.",
+      "reference_sources": [
+        "TEST-LOCAL-001",
+        "REF-03_001",
+        "REF-03_002",
+        "REF-03_003",
+        "REF-03_004",
+        "PIN-56KmemqP0"
+      ],
+      "occurrence_count": 6
+    },
+    "fx.transition.whip_pan_blur": {
+      "canonical_effect_id": "fx.transition.whip_pan_blur",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Directional motion-blur lateral slide bridging two shots.",
+      "reference_sources": [
+        "TEST-LOCAL-001",
+        "REF-03_001",
+        "REF-03_003",
+        "REF-03_002"
+      ],
+      "occurrence_count": 4
+    },
+    "fx.ui.finale_brand_lock": {
+      "canonical_effect_id": "fx.ui.finale_brand_lock",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Clean darkened outro lockup with logo, hairline rule, CTA, and contact details.",
+      "reference_sources": [
+        "TEST-LOCAL-001",
+        "REF-03_001",
+        "REF-03_002",
+        "REF-03_004",
+        "REF-03_005",
+        "PIN-56KmemqP0"
+      ],
+      "occurrence_count": 6
+    },
+    "fx.audio.beat_locked_mix": {
+      "canonical_effect_id": "fx.audio.beat_locked_mix",
+      "category": "SOUND_DESIGN",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "3-layer normalized mix (-15 LUFS, <=-1.5 dBTP) with cuts locked to beat drops.",
+      "reference_sources": [
+        "TEST-LOCAL-001",
+        "REF-03_001",
+        "REF-03_002",
+        "REF-03_003",
+        "REF-03_004",
+        "REF-03_005",
+        "PIN-56KmemqP0"
+      ],
+      "occurrence_count": 7
+    },
+    "fx.hook.flash_reveal": {
+      "canonical_effect_id": "fx.hook.flash_reveal",
+      "category": "HOOK",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "5-6 frame +1.4 EV exposure flash synced to first musical downbeat.",
+      "reference_sources": [
+        "TEST-LOCAL-001",
+        "REF-03_002"
+      ],
+      "occurrence_count": 2
+    },
+    "fx.transition.iris_match": {
+      "canonical_effect_id": "fx.transition.iris_match",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Center-out expanding vector ellipse alpha matte with +0.34s underlying clip overlap.",
+      "reference_sources": [
+        "TEST-LOCAL-001"
+      ],
+      "occurrence_count": 1
+    },
+    "fx.transition.match_cut_shape": {
+      "canonical_effect_id": "fx.transition.match_cut_shape",
+      "category": "MATCH_CUT",
+      "execution_path": "SHOOT_REQUIRED",
+      "generic_recreation_recipe": "Align identical subject silhouette (e.g. front grille or engine cover) across consecutive cuts.",
+      "reference_sources": [
+        "TEST-LOCAL-001"
+      ],
+      "occurrence_count": 1
+    },
+    "fx.ui.glass_card": {
+      "canonical_effect_id": "fx.ui.glass_card",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Rounded Gaussian-blurred frosted badge with specular border and light sweep.",
+      "reference_sources": [
+        "TEST-LOCAL-001"
+      ],
+      "occurrence_count": 1
+    },
+    "fx.transition.match_cut_action": {
+      "canonical_effect_id": "fx.transition.match_cut_action",
+      "category": "MATCH_CUT",
+      "execution_path": "SHOOT_REQUIRED",
+      "generic_recreation_recipe": "Match downward vertical fluid flow into circular receptacle across two setups.",
+      "reference_sources": [
+        "TEST-LOCAL-001"
+      ],
+      "occurrence_count": 1
+    },
+    "fx.ui.split_horizontal": {
+      "canonical_effect_id": "fx.ui.split_horizontal",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "3 full-width horizontal strips (1080x636) wiping alternately with 4px hairline dividers.",
+      "reference_sources": [
+        "TEST-LOCAL-001"
+      ],
+      "occurrence_count": 1
+    },
+    "fx.color.beat_glitch": {
+      "canonical_effect_id": "fx.color.beat_glitch",
+      "category": "COLOR_TEXTURE",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "3-frame digital glitch + +/-18px RGB chromatic aberration hit on major beat drop.",
+      "reference_sources": [
+        "TEST-LOCAL-001"
+      ],
+      "occurrence_count": 1
+    },
+    "fx.ui.photo_beat_burst": {
+      "canonical_effect_id": "fx.ui.photo_beat_burst",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Bright (+0.42 EV) tilted rounded photo cards stacking on beats over -1.6 EV blurred 78% dark wash.",
+      "reference_sources": [
+        "TEST-LOCAL-001",
+        "REF-03_005"
+      ],
+      "occurrence_count": 2
+    },
+    "fx.text.word_sync_captions": {
+      "canonical_effect_id": "fx.text.word_sync_captions",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Box-free RTL PNG dynamic captions with keyword color highlight, zero background pills.",
+      "reference_sources": [
+        "TEST-LOCAL-001",
+        "REF-03_001"
+      ],
+      "occurrence_count": 2
+    },
+    "fx.text.kinetic_blur_rise": {
+      "canonical_effect_id": "fx.text.kinetic_blur_rise",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Word/line glide upward with opacity + ease-out settle.",
+      "reference_sources": [
+        "TEST-LOCAL-001",
+        "REF-03_004"
+      ],
+      "occurrence_count": 2
+    },
+    "fx.color.film_grain": {
+      "canonical_effect_id": "fx.color.film_grain",
+      "category": "COLOR_TEXTURE",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Global 2.5% monochromatic noise adjustment layer preventing H.264 banding.",
+      "reference_sources": [
+        "TEST-LOCAL-001"
+      ],
+      "occurrence_count": 1
+    },
+    "fx.hook.pre_hook_micro_cut": {
+      "canonical_effect_id": "fx.hook.pre_hook_micro_cut",
+      "category": "HOOK",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "0.3-0.7s teaser peak-outcome frame before the main sequence.",
+      "reference_sources": [
+        "REF-03_001",
+        "REF-03_003",
+        "PIN-56KmemqP0"
+      ],
+      "occurrence_count": 3
+    },
+    "fx.audio.silence_drop": {
+      "canonical_effect_id": "fx.audio.silence_drop",
+      "category": "SOUND_DESIGN",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "150-400ms pre-reveal audio mute creating tension before impact.",
+      "reference_sources": [
+        "REF-03_001",
+        "REF-03_003",
+        "REF-03_005"
+      ],
+      "occurrence_count": 3
+    },
+    "fx.camera.handheld_energy": {
+      "canonical_effect_id": "fx.camera.handheld_energy",
+      "category": "CAMERA",
+      "execution_path": "SHOOT_REQUIRED",
+      "generic_recreation_recipe": "Organic handheld micro-movement conveying documentary immediacy.",
+      "reference_sources": [
+        "REF-03_001",
+        "REF-03_004"
+      ],
+      "occurrence_count": 2
+    },
+    "fx.transition.zoom_through": {
+      "canonical_effect_id": "fx.transition.zoom_through",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Aggressive scale-in on Shot N matching scale-out on Shot N+1.",
+      "reference_sources": [
+        "REF-03_003",
+        "REF-03_001",
+        "REF-03_004"
+      ],
+      "occurrence_count": 3
+    },
+    "fx.cv.text_behind_subject": {
+      "canonical_effect_id": "fx.cv.text_behind_subject",
+      "category": "CV_MASKING",
+      "execution_path": "AI_CV_REQUIRED",
+      "generic_recreation_recipe": "High-contrast headline masked behind presenter/product via RVM ONNX depth sandwich at 0-1s hook.",
+      "reference_sources": [
+        "REF-03_001"
+      ],
+      "occurrence_count": 1
+    },
+    "fx.transition.object_mask_wipe": {
+      "canonical_effect_id": "fx.transition.object_mask_wipe",
+      "category": "MATCH_CUT",
+      "execution_path": "AI_CV_REQUIRED",
+      "generic_recreation_recipe": "Oversized bold numeral ('3') used as TrackMatte Alpha portal showing secondary footage inside the glyph.",
+      "reference_sources": [
+        "REF-03_001",
+        "REF-03_003",
+        "REF-03_004"
+      ],
+      "occurrence_count": 3
+    },
+    "fx.color.halation_glow": {
+      "canonical_effect_id": "fx.color.halation_glow",
+      "category": "COLOR_TEXTURE",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Overexposed white highlight bloom + soft radial glow bridging macro emblem shots into presenter wide frames.",
+      "reference_sources": [
+        "REF-03_001",
+        "TEST-LOCAL-001"
+      ],
+      "occurrence_count": 2
+    },
+    "fx.color.light_leak": {
+      "canonical_effect_id": "fx.color.light_leak",
+      "category": "COLOR_TEXTURE",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Warm/white optical flare sweep across lens edge on beat cut.",
+      "reference_sources": [
+        "REF-03_001",
+        "REF-03_004"
+      ],
+      "occurrence_count": 2
+    },
+    "fx.cv.object_callout_track": {
+      "canonical_effect_id": "fx.cv.object_callout_track",
+      "category": "CV_MASKING",
+      "execution_path": "AI_CV_REQUIRED",
+      "generic_recreation_recipe": "Planar 3D-tracked surface typography ('NEW CAR UNLOCKED', '536HP', '400KW / 1520NM', 'CAR SELECTED') locked onto floor/glass/wall planes via homography/RANSAC.",
+      "reference_sources": [
+        "REF-03_002",
+        "REF-03_003"
+      ],
+      "occurrence_count": 2
+    },
+    "fx.ui.hud_spec_overlay": {
+      "canonical_effect_id": "fx.ui.hud_spec_overlay",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Video-game 'Character/Car Unlock' HUD slot-scramble text animation paired with spec badge.",
+      "reference_sources": [
+        "REF-03_002",
+        "REF-03_005"
+      ],
+      "occurrence_count": 2
+    },
+    "fx.time.speed_ramp": {
+      "canonical_effect_id": "fx.time.speed_ramp",
+      "category": "SPEED_VFX",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "ECU taillight pull-out accelerating 2.4x into locked wide framing on downbeat.",
+      "reference_sources": [
+        "REF-03_002",
+        "TEST-LOCAL-001",
+        "PIN-56KmemqP0"
+      ],
+      "occurrence_count": 3
+    },
+    "fx.camera.physical_orbit": {
+      "canonical_effect_id": "fx.camera.physical_orbit",
+      "category": "CAMERA",
+      "execution_path": "SHOOT_REQUIRED",
+      "generic_recreation_recipe": "Smooth semicircular orbit around hero front-quarter and dutch engine bay.",
+      "reference_sources": [
+        "REF-03_002"
+      ],
+      "occurrence_count": 1
+    },
+    "fx.time.posterize_chop": {
+      "canonical_effect_id": "fx.time.posterize_chop",
+      "category": "SPEED_VFX",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Low-fps posterize-time / rapid white-frame strobe chop giving handmade stop-motion tension.",
+      "reference_sources": [
+        "REF-03_003"
+      ],
+      "occurrence_count": 1
+    },
+    "fx.hook.noir_to_color": {
+      "canonical_effect_id": "fx.hook.noir_to_color",
+      "category": "HOOK",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Desaturated/monochrome opening snapping into full color on the first beat.",
+      "reference_sources": [
+        "REF-03_005"
+      ],
+      "occurrence_count": 1
+    },
+    "fx.cv.bg_blur_replace": {
+      "canonical_effect_id": "fx.cv.bg_blur_replace",
+      "category": "CV_MASKING",
+      "execution_path": "AI_CV_REQUIRED",
+      "generic_recreation_recipe": "Rack-focus Gaussian blur applied dynamically to outer Bento cards when the active focus card scales forward.",
+      "reference_sources": [
+        "REF-03_005"
+      ],
+      "occurrence_count": 1
+    },
+    "fx.hook.seamless_loop": {
+      "canonical_effect_id": "fx.hook.seamless_loop",
+      "category": "HOOK",
+      "execution_path": "CODE_READY",
+      "generic_recreation_recipe": "Symmetric spring zoom-in and pull-back curve returning cleanly to initial Bento cluster layout.",
+      "reference_sources": [
+        "REF-03_005"
+      ],
+      "occurrence_count": 1
+    }
+  }
+}

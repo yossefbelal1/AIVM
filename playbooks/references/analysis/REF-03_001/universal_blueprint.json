@@ -1,0 +1,939 @@
+{
+  "schema_version": "2.0",
+  "project_agnostic": true,
+  "meta": {
+    "source_video": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_001_ce66401e.mp4",
+    "duration_sec": 47.53,
+    "aspect_ratio": "9:16",
+    "detected_bpm": 99.4,
+    "avg_shot_duration_sec": 1.76,
+    "overall_genre_archetype": "Editorial Automotive Presenter Walkthrough with Masked Portals & Kinetic Captions",
+    "timing_confidence": "telemetry_locked",
+    "recreation_difficulty": "HIGH"
+  },
+  "global_style_dna": {
+    "hook_blueprint": {
+      "first_shot_duration_ms": 660,
+      "pattern_interrupt_every_sec": 1.76,
+      "seamless_loop_used": false,
+      "first_second_mechanism": "Red giant 'CAR' headline masked behind standing presenter + Range Rover (Text-Behind-Subject) -> pull-out to studio bay",
+      "loop_technique": null
+    },
+    "color_and_texture": {
+      "dominant_hex_palette": [
+        "#0E0E0F",
+        "#303231",
+        "#625E56",
+        "#D9DAD9",
+        "#A09D94"
+      ],
+      "monochrome_opening": false,
+      "grading_style": "Clean glossy showroom charcoal & neutral concrete with red-accent hero typography + bright halation flares",
+      "lighting_signature": "Overhead showroom softboxes + specular bodywork rim lights + intentional light-bloom flashes",
+      "overlays_and_textures": [
+        "halation_bloom",
+        "motion_blur_whips",
+        "portal_text_matte"
+      ]
+    },
+    "audio_engineering": {
+      "loudness_lufs": -13.7,
+      "beat_drops_ms": [
+        70,
+        1788,
+        3297,
+        5155,
+        6664,
+        8429,
+        10310,
+        11865,
+        13444,
+        14954,
+        16602,
+        18274
+      ],
+      "silence_drops_ms": [
+        1579,
+        9334,
+        11471,
+        16138,
+        17415,
+        35155,
+        38383
+      ],
+      "sync_discipline": "anticipatory_2frames",
+      "j_l_cuts_used": true,
+      "eq_filter_tricks": [
+        "pre_reveal_silence_drop"
+      ],
+      "foley_amplification_targets": [
+        "exhaust_note",
+        "hood_latch",
+        "whip_whoosh"
+      ]
+    },
+    "typography_system": {
+      "has_text": true,
+      "caption_style": "Clean italic sans-serif word-by-word lower-third captions (Zero Boxes) + oversized serif red stat numbers",
+      "animation_curve": "ease-out-back",
+      "hud_or_ui_elements": [
+        "text_behind_subject_hero",
+        "video_filled_numeral_matte",
+        "spec_editorial_duo"
+      ],
+      "screen_zone_usage": "behind_subject"
+    }
+  },
+  "shot_by_shot_timeline": [
+    {
+      "shot_id": 1,
+      "start_ms": 0,
+      "end_ms": 660,
+      "camera": {
+        "shot_size": "WS",
+        "angle": "eye_level",
+        "homography_motion_class": "static",
+        "homography_inlier_ratio": 0.975,
+        "fg_motion_energy": 0.76,
+        "subject_and_action": "Presenter next to open-hood Range Rover with massive red 'CAR' masked cleanly behind foreground",
+        "real_camera_move": "static"
+      },
+      "canonical_effects": [
+        "fx.hook.pre_hook_micro_cut",
+        "fx.cv.text_behind_subject",
+        "fx.hook.flash_reveal"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Snap cut to closer presenter talk frame"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 2,
+      "start_ms": 660,
+      "end_ms": 1760,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.758,
+        "fg_motion_energy": 6.76,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.audio.silence_drop"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary aligned with beat drop"
+      },
+      "audio_events_in_shot": [
+        {
+          "timestamp_ms": 1760,
+          "layer": "MUSIC_BEAT",
+          "sound_type": "beat_drop_impact",
+          "mixing_note": "shot_boundary_locked"
+        },
+        {
+          "timestamp_ms": 1579,
+          "layer": "SILENCE",
+          "sound_type": "pre_reveal_silence_drop",
+          "mixing_note": "mute_gap"
+        }
+      ]
+    },
+    {
+      "shot_id": 3,
+      "start_ms": 1760,
+      "end_ms": 2980,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.847,
+        "fg_motion_energy": 14.51,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 4,
+      "start_ms": 2980,
+      "end_ms": 4240,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pan_left",
+        "homography_inlier_ratio": 0.732,
+        "fg_motion_energy": 38.99,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 5,
+      "start_ms": 4240,
+      "end_ms": 5600,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pan_right",
+        "homography_inlier_ratio": 0.915,
+        "fg_motion_energy": 2.91,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 6,
+      "start_ms": 5600,
+      "end_ms": 6720,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.87,
+        "fg_motion_energy": 3.77,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary aligned with beat drop"
+      },
+      "audio_events_in_shot": [
+        {
+          "timestamp_ms": 6720,
+          "layer": "MUSIC_BEAT",
+          "sound_type": "beat_drop_impact",
+          "mixing_note": "shot_boundary_locked"
+        }
+      ]
+    },
+    {
+      "shot_id": 7,
+      "start_ms": 6720,
+      "end_ms": 7420,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static",
+        "homography_inlier_ratio": 0.974,
+        "fg_motion_energy": 0.25,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 8,
+      "start_ms": 7420,
+      "end_ms": 9340,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pan_left",
+        "homography_inlier_ratio": 0.68,
+        "fg_motion_energy": 35.58,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.audio.silence_drop"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": [
+        {
+          "timestamp_ms": 9334,
+          "layer": "SILENCE",
+          "sound_type": "pre_reveal_silence_drop",
+          "mixing_note": "mute_gap"
+        }
+      ]
+    },
+    {
+      "shot_id": 9,
+      "start_ms": 9340,
+      "end_ms": 11540,
+      "camera": {
+        "shot_size": "WS",
+        "angle": "eye_level",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.535,
+        "fg_motion_energy": 16.74,
+        "subject_and_action": "Giant numeral '3' filled via alpha-matte portal with secondary engine video clip while presenter speaks ('3 liter')",
+        "real_camera_move": "static"
+      },
+      "canonical_effects": [
+        "fx.audio.silence_drop",
+        "fx.transition.object_mask_wipe",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Cut straight from portal numeral into engine-bay pan"
+      },
+      "audio_events_in_shot": [
+        {
+          "timestamp_ms": 11471,
+          "layer": "SILENCE",
+          "sound_type": "pre_reveal_silence_drop",
+          "mixing_note": "mute_gap"
+        }
+      ]
+    },
+    {
+      "shot_id": 10,
+      "start_ms": 11540,
+      "end_ms": 12860,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pan_right",
+        "homography_inlier_ratio": 0.907,
+        "fg_motion_energy": 2.98,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 11,
+      "start_ms": 12860,
+      "end_ms": 14300,
+      "camera": {
+        "shot_size": "ECU",
+        "angle": "high_angle",
+        "homography_motion_class": "pan_left",
+        "homography_inlier_ratio": 0.766,
+        "fg_motion_energy": 48.79,
+        "subject_and_action": "Red serif '400' + italic 'horsepower' composite over engine cover badge ending in bright halation bloom",
+        "real_camera_move": "pan_left"
+      },
+      "canonical_effects": [
+        "fx.text.kinetic_blur_rise",
+        "fx.color.halation_glow",
+        "fx.color.beat_glitch"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.hook.flash_reveal",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Overexposed light-leak flash into presenter bay"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 12,
+      "start_ms": 14300,
+      "end_ms": 20240,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.143,
+        "fg_motion_energy": 117.73,
+        "subject_and_action": "Presenter speaking beside engine bay interrupted by intense horizontal directional whip-pan blur",
+        "real_camera_move": "whip_pan"
+      },
+      "canonical_effects": [
+        "fx.audio.silence_drop",
+        "fx.transition.whip_pan_blur",
+        "fx.audio.foley_amplified"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.whip_pan_blur",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Whip motion continuity into exhaust pipe ECU"
+      },
+      "audio_events_in_shot": [
+        {
+          "timestamp_ms": 16138,
+          "layer": "SILENCE",
+          "sound_type": "pre_reveal_silence_drop",
+          "mixing_note": "mute_gap"
+        },
+        {
+          "timestamp_ms": 17415,
+          "layer": "SILENCE",
+          "sound_type": "pre_reveal_silence_drop",
+          "mixing_note": "mute_gap"
+        }
+      ]
+    },
+    {
+      "shot_id": 13,
+      "start_ms": 20240,
+      "end_ms": 21700,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.763,
+        "fg_motion_energy": 14.21,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 14,
+      "start_ms": 21700,
+      "end_ms": 22980,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.446,
+        "fg_motion_energy": 40.03,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 15,
+      "start_ms": 22980,
+      "end_ms": 24440,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.722,
+        "fg_motion_energy": 8.53,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.physical_dolly"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 16,
+      "start_ms": 24440,
+      "end_ms": 25600,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pan_right",
+        "homography_inlier_ratio": 0.909,
+        "fg_motion_energy": 3.01,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.transition.whip_pan_blur"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 17,
+      "start_ms": 25600,
+      "end_ms": 27040,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pan_left",
+        "homography_inlier_ratio": 0.869,
+        "fg_motion_energy": 3.67,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 18,
+      "start_ms": 27040,
+      "end_ms": 28260,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.533,
+        "fg_motion_energy": 17.1,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 19,
+      "start_ms": 28260,
+      "end_ms": 29780,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.652,
+        "fg_motion_energy": 12.37,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.physical_dolly"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 20,
+      "start_ms": 29780,
+      "end_ms": 31280,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.892,
+        "fg_motion_energy": 3.52,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 21,
+      "start_ms": 31280,
+      "end_ms": 32900,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "handheld_shake",
+        "homography_inlier_ratio": 0.639,
+        "fg_motion_energy": 10.49,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.handheld_energy"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 22,
+      "start_ms": 32900,
+      "end_ms": 35180,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.463,
+        "fg_motion_energy": 34.21,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.audio.silence_drop"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": [
+        {
+          "timestamp_ms": 35155,
+          "layer": "SILENCE",
+          "sound_type": "pre_reveal_silence_drop",
+          "mixing_note": "mute_gap"
+        }
+      ]
+    },
+    {
+      "shot_id": 23,
+      "start_ms": 35180,
+      "end_ms": 39440,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.356,
+        "fg_motion_energy": 40.17,
+        "subject_and_action": "Fast speed-ramped motion sweep bridging interior console and exterior bay",
+        "real_camera_move": "push_in"
+      },
+      "canonical_effects": [
+        "fx.audio.silence_drop",
+        "fx.time.speed_ramp",
+        "fx.transition.zoom_through"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.whip_pan_blur",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Directional blur into steering-wheel ECU"
+      },
+      "audio_events_in_shot": [
+        {
+          "timestamp_ms": 38383,
+          "layer": "SILENCE",
+          "sound_type": "pre_reveal_silence_drop",
+          "mixing_note": "mute_gap"
+        }
+      ]
+    },
+    {
+      "shot_id": 24,
+      "start_ms": 39440,
+      "end_ms": 40840,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pan_left",
+        "homography_inlier_ratio": 0.808,
+        "fg_motion_energy": 8.53,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 25,
+      "start_ms": 40840,
+      "end_ms": 42400,
+      "camera": {
+        "shot_size": "ECU",
+        "angle": "eye_level",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.695,
+        "fg_motion_energy": 50.69,
+        "subject_and_action": "Front grille emblem ECU ramping up brightness into white halation bloom wipe",
+        "real_camera_move": "pull_out"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.color.halation_glow",
+        "fx.color.light_leak",
+        "fx.audio.silence_drop"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.hook.flash_reveal",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "White-out bloom resolves into wide presenter finale"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 26,
+      "start_ms": 42400,
+      "end_ms": 45320,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.727,
+        "fg_motion_energy": 9.18,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.physical_dolly"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 27,
+      "start_ms": 45320,
+      "end_ms": 47520,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.536,
+        "fg_motion_energy": 15.38,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.ui.finale_brand_lock"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    }
+  ],
+  "reusable_effects_catalog": [
+    {
+      "canonical_effect_id": "fx.hook.pre_hook_micro_cut",
+      "category": "HOOK",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1
+      ],
+      "generic_recreation_recipe": "0.3-0.7s teaser peak-outcome frame before the main sequence."
+    },
+    {
+      "canonical_effect_id": "fx.transition.hard_cut_beat",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "generic_recreation_recipe": "Clean frame-accurate cut locked directly onto audio beat/transient."
+    },
+    {
+      "canonical_effect_id": "fx.camera.breath_push",
+      "category": "CAMERA",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        2,
+        3,
+        6,
+        13,
+        20,
+        25
+      ],
+      "generic_recreation_recipe": "Smooth continuous slow digital scale push-in (1.00 -> 1.08) simulating motorized slider."
+    },
+    {
+      "canonical_effect_id": "fx.audio.silence_drop",
+      "execution_path": "CODE_READY",
+      "observed_count": 7,
+      "generic_recreation_recipe": "200ms audio mute pockets right before hero spec numbers & portal reveals.",
+      "source_video_id": "REF-03_001"
+    },
+    {
+      "canonical_effect_id": "fx.camera.physical_dolly",
+      "category": "CAMERA",
+      "execution_path": "SHOOT_REQUIRED",
+      "observed_in_shots": [
+        15,
+        19,
+        26
+      ],
+      "generic_recreation_recipe": "Real 3D camera push-in or pull-out recorded on set."
+    },
+    {
+      "canonical_effect_id": "fx.transition.whip_pan_blur",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        16
+      ],
+      "generic_recreation_recipe": "Directional motion-blur lateral slide bridging two shots."
+    },
+    {
+      "canonical_effect_id": "fx.camera.handheld_energy",
+      "category": "CAMERA",
+      "execution_path": "SHOOT_REQUIRED",
+      "observed_in_shots": [
+        21
+      ],
+      "generic_recreation_recipe": "Organic handheld micro-movement conveying documentary immediacy."
+    },
+    {
+      "canonical_effect_id": "fx.ui.finale_brand_lock",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        27
+      ],
+      "generic_recreation_recipe": "Clean darkened outro lockup with logo, hairline rule, CTA, and contact details."
+    },
+    {
+      "canonical_effect_id": "fx.audio.beat_locked_mix",
+      "category": "SOUND_DESIGN",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1
+      ],
+      "generic_recreation_recipe": "3-layer normalized mix (-15 LUFS, <=-1.5 dBTP) with cuts locked to beat drops."
+    },
+    {
+      "canonical_effect_id": "fx.cv.text_behind_subject",
+      "execution_path": "AI_CV_REQUIRED",
+      "observed_count": 2,
+      "generic_recreation_recipe": "High-contrast headline masked behind presenter/product via RVM ONNX depth sandwich at 0-1s hook.",
+      "source_video_id": "REF-03_001"
+    },
+    {
+      "canonical_effect_id": "fx.transition.object_mask_wipe",
+      "execution_path": "AI_CV_REQUIRED",
+      "observed_count": 1,
+      "generic_recreation_recipe": "Oversized bold numeral ('3') used as TrackMatte Alpha portal showing secondary footage inside the glyph.",
+      "source_video_id": "REF-03_001"
+    },
+    {
+      "canonical_effect_id": "fx.color.halation_glow",
+      "execution_path": "CODE_READY",
+      "observed_count": 3,
+      "generic_recreation_recipe": "Overexposed white highlight bloom + soft radial glow bridging macro emblem shots into presenter wide frames.",
+      "source_video_id": "REF-03_001"
+    },
+    {
+      "canonical_effect_id": "fx.color.light_leak",
+      "execution_path": "CODE_READY",
+      "observed_count": 2,
+      "generic_recreation_recipe": "Warm/white optical flare sweep across lens edge on beat cut.",
+      "source_video_id": "REF-03_001"
+    },
+    {
+      "canonical_effect_id": "fx.text.word_sync_captions",
+      "execution_path": "CODE_READY",
+      "observed_count": 20,
+      "generic_recreation_recipe": "Clean italic floating single-word captions in lower-third with zero background box.",
+      "source_video_id": "REF-03_001"
+    },
+    {
+      "canonical_effect_id": "fx.transition.zoom_through",
+      "execution_path": "CODE_READY",
+      "observed_count": 2,
+      "generic_recreation_recipe": "Scale-up optical punch zoom through interior details on beat drops.",
+      "source_video_id": "REF-03_001"
+    }
+  ],
+  "production_requirements": {
+    "code_ready_effects": [
+      "fx.hook.pre_hook_micro_cut",
+      "fx.transition.hard_cut_beat",
+      "fx.camera.breath_push",
+      "fx.audio.silence_drop",
+      "fx.transition.whip_pan_blur",
+      "fx.ui.finale_brand_lock",
+      "fx.audio.beat_locked_mix",
+      "fx.color.halation_glow",
+      "fx.color.light_leak",
+      "fx.text.word_sync_captions",
+      "fx.transition.zoom_through"
+    ],
+    "cv_models_needed": [
+      "fx.cv.text_behind_subject",
+      "fx.transition.object_mask_wipe"
+    ],
+    "physical_shoot_requirements": [
+      "fx.camera.physical_dolly",
+      "fx.camera.handheld_energy"
+    ]
+  },
+  "schema_validation": {
+    "valid": true,
+    "timestamps_locked": true,
+    "rejected_unknown_ids": [],
+    "validated_catalog_count": 15
+  }
+}

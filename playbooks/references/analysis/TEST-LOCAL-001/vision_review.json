@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "overall_genre_archetype": "High-Energy Commercial Teaser / Beat-Synced Match-Cut Montage",
+    "recreation_difficulty": "MEDIUM"
+  },
+  "global_style_dna": {
+    "typography_system": {
+      "has_text": true,
+      "caption_style": "box_free_drop_shadow_rtl_with_keyword_highlight",
+      "animation_curve": "ease-out-back",
+      "hud_or_ui_elements": ["translucent_glass_card", "horizontal_3_row_dividers", "corner_circular_badge"],
+      "screen_zone_usage": "lower_third"
+    },
+    "color_and_texture": {
+      "grading_style": "full_color_high_contrast_neutral_warm_highlights",
+      "lighting_signature": "natural_daylight_front_to_controlled_dark_outro",
+      "overlays_and_textures": ["film_grain", "vignette"]
+    },
+    "audio_engineering": {
+      "music_energy_arc": "high_energy_electronic_beat_with_smooth_tail_fade",
+      "sync_discipline": "strict_on_beat",
+      "j_l_cuts_used": false,
+      "eq_filter_tricks": [],
+      "foley_amplification_targets": ["whoosh_transitions", "beat_impacts"],
+      "sfx_palette_required": ["whoosh_fast", "sub_bass_hit", "ui_tick"]
+    }
+  },
+  "shot_overrides": [
+    {
+      "shot_id": 1,
+      "camera": {"shot_size": "WS", "angle": "low_angle", "subject_and_action": "Exterior building facade push-in toward main storefront sign"},
+      "canonical_effects": ["fx.camera.physical_dolly", "fx.text.word_sync_captions", "fx.color.film_grain", "fx.color.vignette_grade"],
+      "transition_out": {"canonical_effect_id": "fx.hook.flash_reveal", "mechanics_explanation": "Exposure flash into closer exterior bay framing on first beat"}
+    },
+    {
+      "shot_id": 2,
+      "camera": {"shot_size": "WS", "angle": "eye_level", "subject_and_action": "Storefront sign framing vehicle parked inside service bay"},
+      "canonical_effects": ["fx.camera.breath_push", "fx.hook.flash_reveal", "fx.text.word_sync_captions"],
+      "transition_out": {"canonical_effect_id": "fx.transition.iris_match", "mechanics_explanation": "Center circular iris wipe expanding into interior bay entry"}
+    },
+    {
+      "shot_id": 3,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "subject_and_action": "Vehicle driving forward inside glossy service bay toward camera"},
+      "canonical_effects": ["fx.camera.breath_push", "fx.transition.iris_match", "fx.text.word_sync_captions"],
+      "transition_out": {"canonical_effect_id": "fx.transition.match_cut_shape", "mechanics_explanation": "Matches front grille silhouette entering Shot 4 on hydraulic lift"}
+    },
+    {
+      "shot_id": 4,
+      "camera": {"shot_size": "MS", "angle": "low_angle", "subject_and_action": "Same vehicle front raised on dual-post hydraulic lift"},
+      "canonical_effects": ["fx.camera.breath_push", "fx.transition.match_cut_shape", "fx.text.word_sync_captions"],
+      "transition_out": {"canonical_effect_id": "fx.transition.whip_pan_blur", "mechanics_explanation": "Lateral whip-pan blur slide into product shelf wall"}
+    },
+    {
+      "shot_id": 5,
+      "camera": {"shot_size": "MCU", "angle": "eye_level", "subject_and_action": "Panning across stocked product bottles on wall shelves"},
+      "canonical_effects": ["fx.transition.whip_pan_blur", "fx.text.word_sync_captions"],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_explanation": "Beat cut into macro liquid pour"}
+    },
+    {
+      "shot_id": 6,
+      "camera": {"shot_size": "CU", "angle": "eye_level", "subject_and_action": "Pouring golden liquid through funnel with translucent glass spec badge"},
+      "canonical_effects": ["fx.ui.glass_card", "fx.text.word_sync_captions"],
+      "transition_out": {"canonical_effect_id": "fx.transition.iris_match", "mechanics_explanation": "Circular iris + downward liquid flow match into transparent extractor"}
+    },
+    {
+      "shot_id": 7,
+      "camera": {"shot_size": "CU", "angle": "eye_level", "subject_and_action": "Transparent glass fluid extractor chamber filling"},
+      "canonical_effects": ["fx.transition.iris_match", "fx.transition.match_cut_action", "fx.text.word_sync_captions"],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_explanation": "Hard beat cut into 3-row horizontal split"}
+    },
+    {
+      "shot_id": 8,
+      "camera": {"shot_size": "ECU", "angle": "eye_level", "subject_and_action": "3 horizontal full-width strips showing diagnostic tools & digital gauge"},
+      "canonical_effects": ["fx.ui.split_horizontal", "fx.text.word_sync_captions"],
+      "transition_out": {"canonical_effect_id": "fx.transition.whip_pan_blur", "mechanics_explanation": "Whip-pan glitch hit on drop #2 into engine spray"}
+    },
+    {
+      "shot_id": 9,
+      "camera": {"shot_size": "MCU", "angle": "high_angle", "subject_and_action": "Technician spraying chemical cleaner over engine bay"},
+      "canonical_effects": ["fx.transition.whip_pan_blur", "fx.color.beat_glitch", "fx.text.word_sync_captions"],
+      "transition_out": {"canonical_effect_id": "fx.transition.iris_match", "mechanics_explanation": "Circular iris matching exact engine bay geometry"}
+    },
+    {
+      "shot_id": 10,
+      "camera": {"shot_size": "CU", "angle": "high_angle", "subject_and_action": "Same engine bay spotless and clean after service"},
+      "canonical_effects": ["fx.transition.iris_match", "fx.transition.match_cut_shape", "fx.text.word_sync_captions"],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_explanation": "Hard cut into rhythmic photo card stack"}
+    },
+    {
+      "shot_id": 11,
+      "camera": {"shot_size": "CU", "angle": "eye_level", "subject_and_action": "Elevated tilted product photo card #1 over darkened blurred backdrop"},
+      "canonical_effects": ["fx.ui.photo_beat_burst", "fx.text.word_sync_captions"],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_explanation": "Beat-synced card stack"}
+    },
+    {
+      "shot_id": 12,
+      "camera": {"shot_size": "CU", "angle": "eye_level", "subject_and_action": "Elevated tilted product photo cards #2-#3 popping on beats"},
+      "canonical_effects": ["fx.ui.photo_beat_burst", "fx.text.word_sync_captions"],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_explanation": "Drop #3 cut into dark finale brand lock"}
+    },
+    {
+      "shot_id": 13,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "subject_and_action": "Darkened workshop backdrop with centered brand logo, accent hairline, CTA, address & phone"},
+      "canonical_effects": ["fx.camera.breath_push", "fx.ui.finale_brand_lock", "fx.text.kinetic_blur_rise"],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_explanation": "End of clip with smooth audio tail fade"}
+    }
+  ],
+  "reusable_effects_catalog": [
+    {"canonical_effect_id": "fx.camera.physical_dolly", "category": "CAMERA", "execution_path": "SHOOT_REQUIRED", "observed_in_shots": [1], "generic_recreation_recipe": "Walk/gimbal push-in approaching exterior subject."},
+    {"canonical_effect_id": "fx.hook.flash_reveal", "category": "HOOK", "execution_path": "CODE_READY", "observed_in_shots": [1, 2], "generic_recreation_recipe": "5-6 frame +1.4 EV exposure flash synced to first musical downbeat."},
+    {"canonical_effect_id": "fx.camera.breath_push", "category": "CAMERA", "execution_path": "CODE_READY", "observed_in_shots": [2, 3, 4, 13], "generic_recreation_recipe": "Smooth 100% -> 108% continuous scale drift over shot duration."},
+    {"canonical_effect_id": "fx.transition.iris_match", "category": "MATCH_CUT", "execution_path": "CODE_READY", "observed_in_shots": [2, 6, 9], "generic_recreation_recipe": "Center-out expanding vector ellipse alpha matte with +0.34s underlying clip overlap."},
+    {"canonical_effect_id": "fx.transition.match_cut_shape", "category": "MATCH_CUT", "execution_path": "SHOOT_REQUIRED", "observed_in_shots": [3, 4, 10], "generic_recreation_recipe": "Align identical subject silhouette (e.g. front grille or engine cover) across consecutive cuts."},
+    {"canonical_effect_id": "fx.transition.whip_pan_blur", "category": "MATCH_CUT", "execution_path": "CODE_READY", "observed_in_shots": [4, 5, 8, 9], "generic_recreation_recipe": "220ms rapid horizontal slide with 95px directional blur and cubic ease-out."},
+    {"canonical_effect_id": "fx.ui.glass_card", "category": "TYPOGRAPHY_HUD", "execution_path": "CODE_READY", "observed_in_shots": [6], "generic_recreation_recipe": "Rounded Gaussian-blurred frosted badge with specular border and light sweep."},
+    {"canonical_effect_id": "fx.transition.match_cut_action", "category": "MATCH_CUT", "execution_path": "SHOOT_REQUIRED", "observed_in_shots": [6, 7], "generic_recreation_recipe": "Match downward vertical fluid flow into circular receptacle across two setups."},
+    {"canonical_effect_id": "fx.ui.split_horizontal", "category": "TYPOGRAPHY_HUD", "execution_path": "CODE_READY", "observed_in_shots": [8], "generic_recreation_recipe": "3 full-width horizontal strips (1080x636) wiping alternately with 4px hairline dividers."},
+    {"canonical_effect_id": "fx.color.beat_glitch", "category": "COLOR_TEXTURE", "execution_path": "CODE_READY", "observed_in_shots": [9], "generic_recreation_recipe": "3-frame digital glitch + +/-18px RGB chromatic aberration hit on major beat drop."},
+    {"canonical_effect_id": "fx.ui.photo_beat_burst", "category": "TYPOGRAPHY_HUD", "execution_path": "CODE_READY", "observed_in_shots": [11, 12], "generic_recreation_recipe": "Bright (+0.42 EV) tilted rounded photo cards stacking on beats over -1.6 EV blurred 78% dark wash."},
+    {"canonical_effect_id": "fx.text.word_sync_captions", "category": "TYPOGRAPHY_HUD", "execution_path": "CODE_READY", "observed_in_shots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "generic_recreation_recipe": "Box-free RTL PNG dynamic captions with keyword color highlight, zero background pills."},
+    {"canonical_effect_id": "fx.text.kinetic_blur_rise", "category": "TYPOGRAPHY_HUD", "execution_path": "CODE_READY", "observed_in_shots": [13], "generic_recreation_recipe": "Word/line glide upward with opacity + ease-out settle."},
+    {"canonical_effect_id": "fx.ui.finale_brand_lock", "category": "TYPOGRAPHY_HUD", "execution_path": "CODE_READY", "observed_in_shots": [13], "generic_recreation_recipe": "2.2s+ darkened outro wash with centered transparent logo, accent rule, CTA, and contact lines."},
+    {"canonical_effect_id": "fx.color.film_grain", "category": "COLOR_TEXTURE", "execution_path": "CODE_READY", "observed_in_shots": [1], "generic_recreation_recipe": "Global 2.5% monochromatic noise adjustment layer preventing H.264 banding."},
+    {"canonical_effect_id": "fx.audio.beat_locked_mix", "category": "SOUND_DESIGN", "execution_path": "CODE_READY", "observed_in_shots": [1], "generic_recreation_recipe": "Normalized -15 LUFS beat-aligned music + 21 cut-synced SFX cues + 0.68s qsin tail fade."}
+  ]
+}

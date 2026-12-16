@@ -1,0 +1,446 @@
+{
+  "schema_version": "2.0",
+  "project_agnostic": true,
+  "meta": {
+    "source_video": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_004_08ec950b.mp4",
+    "duration_sec": 45.467,
+    "aspect_ratio": "9:16",
+    "detected_bpm": 143.6,
+    "avg_shot_duration_sec": 4.133,
+    "overall_genre_archetype": "Letter-Portal Zoom-Through Tutorial + Optical Burn Light-Leak Intro",
+    "timing_confidence": "telemetry_locked",
+    "recreation_difficulty": "MEDIUM"
+  },
+  "global_style_dna": {
+    "hook_blueprint": {
+      "first_shot_duration_ms": 3533,
+      "pattern_interrupt_every_sec": 4.13,
+      "seamless_loop_used": false,
+      "first_second_mechanism": "Dark intro fades faded serif title -> oversized letter/glyph TrackMatte Alpha expands to reveal warm amber scene",
+      "loop_technique": null
+    },
+    "color_and_texture": {
+      "dominant_hex_palette": [
+        "#0C0B0F",
+        "#282529",
+        "#867F7A",
+        "#624C45",
+        "#EBE9ED"
+      ],
+      "monochrome_opening": false,
+      "grading_style": "Rich autumn amber highlights paired with deep charcoal UI & bright white editorial sans/serif",
+      "lighting_signature": "Warm amber red-orange optical light-leak burn overlay on reveal",
+      "overlays_and_textures": [
+        "red_amber_light_leak",
+        "letter_portal_alpha_matte",
+        "ui_walkthrough_pip"
+      ]
+    },
+    "audio_engineering": {
+      "loudness_lufs": -19.4,
+      "beat_drops_ms": [
+        70,
+        1741,
+        3715,
+        5410,
+        6943,
+        8684,
+        10240,
+        12005,
+        13653,
+        15209,
+        16951,
+        18808
+      ],
+      "silence_drops_ms": []
+    },
+    "typography_system": {
+      "has_text": true,
+      "caption_style": "Two-tier stacked uppercase editorial header ('CAPCUT TUTORIAL / HOW TO GET THAT CINEMATIC INTRO') + interactive UI word pop",
+      "animation_curve": "ease-out-back",
+      "hud_or_ui_elements": [
+        "screen_recording_walkthrough",
+        "keyframe_curve_graph",
+        "progress_cursor"
+      ],
+      "screen_zone_usage": "center"
+    }
+  },
+  "shot_by_shot_timeline": [
+    {
+      "shot_id": 1,
+      "start_ms": 0,
+      "end_ms": 3533,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.643,
+        "fg_motion_energy": 32.16,
+        "subject_and_action": "Oversized letter/glyph matte scales exponentially from darkness to reveal real footage inside letter",
+        "real_camera_move": "push_in"
+      },
+      "canonical_effects": [
+        "fx.camera.physical_dolly",
+        "fx.transition.object_mask_wipe",
+        "fx.transition.zoom_through",
+        "fx.text.kinetic_blur_rise"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.zoom_through",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Letter alpha mask scales >400% to fill full 9:16 screen"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 2,
+      "start_ms": 3533,
+      "end_ms": 6367,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.685,
+        "fg_motion_energy": 31.11,
+        "subject_and_action": "Scene settles under warm red-orange film burn overlay + centered editorial headline",
+        "real_camera_move": "pull_out"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.color.light_leak",
+        "fx.color.halation_glow",
+        "fx.text.word_pop_overshoot"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.color.beat_glitch",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Split-band transition drops into mobile editor UI"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 3,
+      "start_ms": 6367,
+      "end_ms": 6767,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.52,
+        "fg_motion_energy": 110.84,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 4,
+      "start_ms": 6767,
+      "end_ms": 11267,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.631,
+        "fg_motion_energy": 35.45,
+        "subject_and_action": "3D angled mobile editor UI with red burn transition and live keyboard word typing",
+        "real_camera_move": "pull_out"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.ui.hud_spec_overlay",
+        "fx.text.word_sync_captions",
+        "fx.color.light_leak"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Beat cut on keyframe step"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 5,
+      "start_ms": 11267,
+      "end_ms": 12300,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static",
+        "homography_inlier_ratio": 0.692,
+        "fg_motion_energy": 22.3,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 6,
+      "start_ms": 12300,
+      "end_ms": 24267,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.427,
+        "fg_motion_energy": 70.85,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 7,
+      "start_ms": 24267,
+      "end_ms": 30000,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.416,
+        "fg_motion_energy": 67.73,
+        "subject_and_action": "Demonstration of exponential easing curve graph for white inverted glyph zoom-through",
+        "real_camera_move": "static"
+      },
+      "canonical_effects": [
+        "fx.time.speed_ramp",
+        "fx.transition.object_mask_wipe",
+        "fx.ui.hud_spec_overlay"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.zoom_through",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "White glyph blows out screen into export settings"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 8,
+      "start_ms": 30000,
+      "end_ms": 32600,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.624,
+        "fg_motion_energy": 26.63,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 9,
+      "start_ms": 32600,
+      "end_ms": 34333,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "tilt_down",
+        "homography_inlier_ratio": 0.792,
+        "fg_motion_energy": 8.22,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 10,
+      "start_ms": 34333,
+      "end_ms": 41467,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.565,
+        "fg_motion_energy": 75.07,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.physical_dolly"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 11,
+      "start_ms": 41467,
+      "end_ms": 45467,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "handheld_shake",
+        "homography_inlier_ratio": 0.985,
+        "fg_motion_energy": 0.66,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.handheld_energy",
+        "fx.ui.finale_brand_lock"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    }
+  ],
+  "reusable_effects_catalog": [
+    {
+      "canonical_effect_id": "fx.camera.physical_dolly",
+      "category": "CAMERA",
+      "execution_path": "SHOOT_REQUIRED",
+      "observed_in_shots": [
+        1,
+        10
+      ],
+      "generic_recreation_recipe": "Real 3D camera push-in or pull-out recorded on set."
+    },
+    {
+      "canonical_effect_id": "fx.transition.hard_cut_beat",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "generic_recreation_recipe": "Clean frame-accurate cut locked directly onto audio beat/transient."
+    },
+    {
+      "canonical_effect_id": "fx.camera.breath_push",
+      "category": "CAMERA",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        2,
+        4,
+        8
+      ],
+      "generic_recreation_recipe": "Smooth continuous slow digital scale push-in (1.00 -> 1.08) simulating motorized slider."
+    },
+    {
+      "canonical_effect_id": "fx.camera.handheld_energy",
+      "category": "CAMERA",
+      "execution_path": "SHOOT_REQUIRED",
+      "observed_in_shots": [
+        11
+      ],
+      "generic_recreation_recipe": "Organic handheld micro-movement conveying documentary immediacy."
+    },
+    {
+      "canonical_effect_id": "fx.ui.finale_brand_lock",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        11
+      ],
+      "generic_recreation_recipe": "Clean darkened outro lockup with logo, hairline rule, CTA, and contact details."
+    },
+    {
+      "canonical_effect_id": "fx.audio.beat_locked_mix",
+      "category": "SOUND_DESIGN",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1
+      ],
+      "generic_recreation_recipe": "3-layer normalized mix (-15 LUFS, <=-1.5 dBTP) with cuts locked to beat drops."
+    },
+    {
+      "canonical_effect_id": "fx.transition.object_mask_wipe",
+      "execution_path": "AI_CV_REQUIRED",
+      "observed_count": 3,
+      "generic_recreation_recipe": "Giant single bold letter/numeral Alpha Matte scales exponentially (exponential ease-out graph) from 20% to 800% revealing hero footage inside the glyph.",
+      "source_video_id": "REF-03_004"
+    },
+    {
+      "canonical_effect_id": "fx.color.light_leak",
+      "execution_path": "CODE_READY",
+      "observed_count": 4,
+      "generic_recreation_recipe": "Warm red/amber film-burn light-leak overlay screened over scene settle + UI transitions.",
+      "source_video_id": "REF-03_004"
+    },
+    {
+      "canonical_effect_id": "fx.transition.zoom_through",
+      "execution_path": "CODE_READY",
+      "observed_count": 3,
+      "generic_recreation_recipe": "Exponential scale-through push transitioning seamlessly between darkness/glyph and full footage.",
+      "source_video_id": "REF-03_004"
+    },
+    {
+      "canonical_effect_id": "fx.text.kinetic_blur_rise",
+      "execution_path": "CODE_READY",
+      "observed_count": 5,
+      "generic_recreation_recipe": "Directional motion-blur fade-in for stacked editorial intro headlines.",
+      "source_video_id": "REF-03_004"
+    }
+  ],
+  "production_requirements": {
+    "code_ready_effects": [
+      "fx.transition.hard_cut_beat",
+      "fx.camera.breath_push",
+      "fx.ui.finale_brand_lock",
+      "fx.audio.beat_locked_mix",
+      "fx.color.light_leak",
+      "fx.transition.zoom_through",
+      "fx.text.kinetic_blur_rise"
+    ],
+    "cv_models_needed": [
+      "fx.transition.object_mask_wipe"
+    ],
+    "physical_shoot_requirements": [
+      "fx.camera.physical_dolly",
+      "fx.camera.handheld_energy"
+    ]
+  },
+  "schema_validation": {
+    "valid": true,
+    "timestamps_locked": true,
+    "rejected_unknown_ids": [],
+    "validated_catalog_count": 10
+  }
+}

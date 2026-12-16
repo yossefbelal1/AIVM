@@ -1,0 +1,589 @@
+{
+  "schema_version": "2.0",
+  "video_path": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_003_50e198c6.mp4",
+  "timing_source_of_truth": "rea_video",
+  "timing_confidence": "telemetry_locked",
+  "meta": {
+    "duration_sec": 36.166,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "aspect_ratio": "9:16",
+    "has_audio": true,
+    "shot_count": 20,
+    "avg_shot_duration_sec": 1.808,
+    "detected_bpm": 136.0,
+    "loudness_lufs": -14.4
+  },
+  "dominant_hex_palette": [
+    "#0C1111",
+    "#F2F0EE",
+    "#4F3A2D",
+    "#E2BA8D",
+    "#9D7350"
+  ],
+  "audio_telemetry": {
+    "detected_bpm": 136.0,
+    "loudness_lufs": -14.4,
+    "beat_times_ms": [
+      139,
+      557,
+      1045,
+      1509,
+      1997,
+      2461,
+      2949,
+      3413,
+      3901,
+      4365,
+      4783,
+      5201,
+      5642,
+      6107,
+      6548,
+      6989,
+      7430,
+      7848,
+      8266,
+      8707,
+      9172,
+      9590,
+      9985,
+      10403,
+      10844,
+      11355,
+      11796,
+      12214,
+      12632,
+      13073,
+      13514,
+      13955,
+      14420,
+      14861,
+      15302,
+      15743,
+      16208,
+      16718,
+      17160,
+      17647,
+      18065,
+      18506,
+      18947,
+      19389,
+      19807,
+      20225,
+      20712,
+      21200,
+      21664,
+      22105,
+      22570,
+      22988,
+      23406,
+      23824,
+      24311,
+      24729,
+      25194,
+      25588,
+      26006,
+      26517,
+      26982,
+      27446,
+      27910,
+      28328
+    ],
+    "drop_times_ms": [
+      116,
+      1625,
+      3135,
+      4760,
+      6293,
+      7848,
+      9451,
+      11355,
+      12957,
+      14489,
+      16324,
+      17903
+    ],
+    "silence_drops_ms": [
+      1207
+    ],
+    "per_shot_energy": {
+      "1": 0.53,
+      "2": 0.25,
+      "3": 0.339,
+      "4": 0.343,
+      "5": 0.383,
+      "6": 0.505,
+      "7": 0.382,
+      "8": 0.457,
+      "9": 0.453,
+      "10": 0.337,
+      "11": 0.387,
+      "12": 0.465,
+      "13": 0.4,
+      "14": 0.375,
+      "15": 0.243,
+      "16": 0.371,
+      "17": 0.354,
+      "18": 0.445,
+      "19": 0.4,
+      "20": 0.392
+    }
+  },
+  "rea_info": {
+    "rea_exe": "C:\\Users\\NV LAP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\rea-video.EXE",
+    "status": "ok",
+    "returncode": 0,
+    "rea_audio_bpm": null
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "start_ms": 0,
+      "end_ms": 767,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "push_in",
+        "bg_dx_norm": -0.141,
+        "bg_dy_norm": -0.1915,
+        "bg_scale_delta": 0.3016,
+        "homography_inlier_ratio": 0.923,
+        "fg_motion_energy": 2.58,
+        "mean_luma": 54.5,
+        "mean_saturation": 182.4,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 2,
+      "start_ms": 767,
+      "end_ms": 1600,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "pull_out",
+        "bg_dx_norm": 0.4148,
+        "bg_dy_norm": 0.4628,
+        "bg_scale_delta": -0.887,
+        "homography_inlier_ratio": 0.597,
+        "fg_motion_energy": 39.55,
+        "mean_luma": 61.6,
+        "mean_saturation": 200.3,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 3,
+      "start_ms": 1600,
+      "end_ms": 2167,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": 0.3342,
+        "bg_dy_norm": -0.1424,
+        "bg_scale_delta": 1.2078,
+        "homography_inlier_ratio": 0.273,
+        "fg_motion_energy": 109.22,
+        "mean_luma": 46.1,
+        "mean_saturation": 113.6,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 4,
+      "start_ms": 2167,
+      "end_ms": 3333,
+      "rea_label": null,
+      "rea_transition": {
+        "type": "slide",
+        "start": 2.067,
+        "end": 2.233,
+        "duration": 0.167,
+        "direction": "up",
+        "mode": "reveal"
+      },
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": -0.1799,
+        "bg_dy_norm": -0.0275,
+        "bg_scale_delta": 0.6463,
+        "homography_inlier_ratio": 0.465,
+        "fg_motion_energy": 50.31,
+        "mean_luma": 35.0,
+        "mean_saturation": 155.2,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 5,
+      "start_ms": 3333,
+      "end_ms": 4933,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": 0.9525,
+        "bg_dy_norm": 1.1503,
+        "bg_scale_delta": 0.8024,
+        "homography_inlier_ratio": 0.405,
+        "fg_motion_energy": 82.03,
+        "mean_luma": 45.1,
+        "mean_saturation": 95.0,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 6,
+      "start_ms": 4933,
+      "end_ms": 5300,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": 0.0155,
+        "bg_dy_norm": -0.1646,
+        "bg_scale_delta": 0.1736,
+        "homography_inlier_ratio": 0.511,
+        "fg_motion_energy": 55.35,
+        "mean_luma": 177.3,
+        "mean_saturation": 54.5,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 7,
+      "start_ms": 5300,
+      "end_ms": 6300,
+      "rea_label": null,
+      "rea_transition": {
+        "type": "slide",
+        "start": 5.2,
+        "end": 5.433,
+        "duration": 0.233,
+        "direction": "up",
+        "mode": "reveal"
+      },
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": 0.0125,
+        "bg_dy_norm": -0.0567,
+        "bg_scale_delta": -0.5989,
+        "homography_inlier_ratio": 0.51,
+        "fg_motion_energy": 44.49,
+        "mean_luma": 145.8,
+        "mean_saturation": 85.5,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 8,
+      "start_ms": 6300,
+      "end_ms": 7333,
+      "rea_label": null,
+      "rea_transition": {
+        "type": "slide",
+        "start": 6.2,
+        "end": 6.367,
+        "duration": 0.167,
+        "direction": "right",
+        "mode": "push"
+      },
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "push_in",
+        "bg_dx_norm": -0.7315,
+        "bg_dy_norm": -0.5154,
+        "bg_scale_delta": 0.8774,
+        "homography_inlier_ratio": 0.639,
+        "fg_motion_energy": 19.91,
+        "mean_luma": 140.0,
+        "mean_saturation": 75.9,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 9,
+      "start_ms": 7333,
+      "end_ms": 8967,
+      "rea_label": null,
+      "rea_transition": {
+        "type": "whip",
+        "start": 7.267,
+        "end": 7.6,
+        "duration": 0.333,
+        "direction": "left"
+      },
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "pan_left",
+        "bg_dx_norm": 0.1359,
+        "bg_dy_norm": 0.7455,
+        "bg_scale_delta": 0.3634,
+        "homography_inlier_ratio": 0.559,
+        "fg_motion_energy": 219.57,
+        "mean_luma": 155.2,
+        "mean_saturation": 106.1,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 10,
+      "start_ms": 8967,
+      "end_ms": 9833,
+      "rea_label": null,
+      "rea_transition": {
+        "type": "zoom",
+        "start": 8.9,
+        "end": 9.133,
+        "duration": 0.233
+      },
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "pull_out",
+        "bg_dx_norm": -0.0505,
+        "bg_dy_norm": 0.1029,
+        "bg_scale_delta": -0.1345,
+        "homography_inlier_ratio": 0.893,
+        "fg_motion_energy": 9.0,
+        "mean_luma": 155.3,
+        "mean_saturation": 106.2,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 11,
+      "start_ms": 9833,
+      "end_ms": 11267,
+      "rea_label": null,
+      "rea_transition": {
+        "type": "slide",
+        "start": 9.767,
+        "end": 9.933,
+        "duration": 0.167,
+        "direction": "left",
+        "mode": "push"
+      },
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "push_in",
+        "bg_dx_norm": -0.3519,
+        "bg_dy_norm": -0.1005,
+        "bg_scale_delta": 0.3321,
+        "homography_inlier_ratio": 0.689,
+        "fg_motion_energy": 33.15,
+        "mean_luma": 171.6,
+        "mean_saturation": 106.0,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 12,
+      "start_ms": 11267,
+      "end_ms": 13200,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "pan_left",
+        "bg_dx_norm": 0.4686,
+        "bg_dy_norm": 0.0877,
+        "bg_scale_delta": -0.2664,
+        "homography_inlier_ratio": 0.651,
+        "fg_motion_energy": 38.45,
+        "mean_luma": 47.2,
+        "mean_saturation": 57.6,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 13,
+      "start_ms": 13200,
+      "end_ms": 15267,
+      "rea_label": null,
+      "rea_transition": {
+        "type": "fade",
+        "start": 13.067,
+        "end": 13.433,
+        "duration": 0.367,
+        "via": "white"
+      },
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": 0.1411,
+        "bg_dy_norm": -0.1259,
+        "bg_scale_delta": 0.2151,
+        "homography_inlier_ratio": 0.547,
+        "fg_motion_energy": 36.51,
+        "mean_luma": 251.1,
+        "mean_saturation": 0.1,
+        "is_monochrome": true
+      }
+    },
+    {
+      "shot_id": 14,
+      "start_ms": 15267,
+      "end_ms": 22767,
+      "rea_label": null,
+      "rea_transition": {
+        "type": "blur",
+        "start": 15.0,
+        "end": 16.233,
+        "duration": 1.233
+      },
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": 0.3154,
+        "bg_dy_norm": 1.7498,
+        "bg_scale_delta": -2.6437,
+        "homography_inlier_ratio": 0.223,
+        "fg_motion_energy": 153.22,
+        "mean_luma": 238.7,
+        "mean_saturation": 0.0,
+        "is_monochrome": true
+      }
+    },
+    {
+      "shot_id": 15,
+      "start_ms": 22767,
+      "end_ms": 23733,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "push_in",
+        "bg_dx_norm": -0.0621,
+        "bg_dy_norm": -0.1606,
+        "bg_scale_delta": 0.1579,
+        "homography_inlier_ratio": 0.83,
+        "fg_motion_energy": 15.81,
+        "mean_luma": 203.5,
+        "mean_saturation": 20.9,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 16,
+      "start_ms": 23733,
+      "end_ms": 25933,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": -0.4373,
+        "bg_dy_norm": 0.6803,
+        "bg_scale_delta": -0.7885,
+        "homography_inlier_ratio": 0.357,
+        "fg_motion_energy": 86.23,
+        "mean_luma": 218.3,
+        "mean_saturation": 24.0,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 17,
+      "start_ms": 25933,
+      "end_ms": 26933,
+      "rea_label": null,
+      "rea_transition": {
+        "type": "blur",
+        "start": 25.933,
+        "end": 26.233,
+        "duration": 0.3
+      },
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "pull_out",
+        "bg_dx_norm": 0.2168,
+        "bg_dy_norm": 0.453,
+        "bg_scale_delta": -0.8405,
+        "homography_inlier_ratio": 0.69,
+        "fg_motion_energy": 19.72,
+        "mean_luma": 252.0,
+        "mean_saturation": 0.0,
+        "is_monochrome": true
+      }
+    },
+    {
+      "shot_id": 18,
+      "start_ms": 26933,
+      "end_ms": 30667,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": -34.5056,
+        "bg_dy_norm": 22.4206,
+        "bg_scale_delta": 98.8527,
+        "homography_inlier_ratio": 0.392,
+        "fg_motion_energy": 280.66,
+        "mean_luma": 58.2,
+        "mean_saturation": 80.3,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 19,
+      "start_ms": 30667,
+      "end_ms": 34600,
+      "rea_label": null,
+      "rea_transition": {
+        "type": "fade",
+        "start": 30.267,
+        "end": 31.1,
+        "duration": 0.833,
+        "via": "black"
+      },
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": 0.0947,
+        "bg_dy_norm": 0.2619,
+        "bg_scale_delta": -0.6503,
+        "homography_inlier_ratio": 0.232,
+        "fg_motion_energy": 139.55,
+        "mean_luma": 70.9,
+        "mean_saturation": 103.1,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 20,
+      "start_ms": 34600,
+      "end_ms": 36166,
+      "rea_label": null,
+      "rea_transition": {
+        "type": "zoom",
+        "start": 34.6,
+        "end": 34.6,
+        "duration": 0.0
+      },
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static",
+        "bg_dx_norm": 0.0198,
+        "bg_dy_norm": -0.0018,
+        "bg_scale_delta": -0.0327,
+        "homography_inlier_ratio": 0.755,
+        "fg_motion_energy": 20.6,
+        "mean_luma": 62.8,
+        "mean_saturation": 99.6,
+        "is_monochrome": false
+      }
+    }
+  ],
+  "dense_shots_sheet": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\analysis\\REF-03_003\\dense_shots_sheet.jpg"
+}

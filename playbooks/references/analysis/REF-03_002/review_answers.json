@@ -1,0 +1,31 @@
+{
+"by":"",
+"shots":[
+  {"id":"shot_001","time":"0.00-3.07","label_probs":{},"image_source":"unknown","evidence":[],"description":"","narrative":{"role":"","point":""},"embedded_assets":[],"ai_edits":[],"same_clip_as":null,"replication":{"image_prompt":"","video_prompt":"","video_prompt_en":"","motion_prompt":"","motion_prompt_en":""},"performance":{"who":"","emotion":"","intensity":"","face":"","body":"","arc":[],"voice":"","key":false,"move":"","movers":0,"full_body":null,"backdrop":"","en":""}},
+  {"id":"shot_002","time":"3.07-6.07","label_probs":{},"image_source":"unknown","evidence":[],"description":"","narrative":{"role":"","point":""},"embedded_assets":[],"ai_edits":[],"same_clip_as":null,"replication":{"image_prompt":"","video_prompt":"","video_prompt_en":"","motion_prompt":"","motion_prompt_en":""},"performance":{"who":"","emotion":"","intensity":"","face":"","body":"","arc":[],"voice":"","key":false,"move":"","movers":0,"full_body":null,"backdrop":"","en":""}},
+  {"id":"shot_003","time":"6.07-8.30","label_probs":{},"image_source":"unknown","evidence":[],"description":"","narrative":{"role":"","point":""},"embedded_assets":[],"ai_edits":[],"same_clip_as":null,"replication":{"image_prompt":"","video_prompt":"","video_prompt_en":"","motion_prompt":"","motion_prompt_en":""},"performance":{"who":"","emotion":"","intensity":"","face":"","body":"","arc":[],"voice":"","key":false,"move":"","movers":0,"full_body":null,"backdrop":"","en":""}},
+  {"id":"shot_004","time":"8.30-12.10","label_probs":{},"image_source":"unknown","evidence":[],"description":"","narrative":{"role":"","point":""},"embedded_assets":[],"ai_edits":[],"same_clip_as":null,"replication":{"image_prompt":"","video_prompt":"","video_prompt_en":"","motion_prompt":"","motion_prompt_en":""},"performance":{"who":"","emotion":"","intensity":"","face":"","body":"","arc":[],"voice":"","key":false,"move":"","movers":0,"full_body":null,"backdrop":"","en":""}},
+  {"id":"shot_005","time":"12.10-15.10","label_probs":{},"image_source":"unknown","evidence":[],"description":"","narrative":{"role":"","point":""},"embedded_assets":[],"ai_edits":[],"same_clip_as":null,"replication":{"image_prompt":"","video_prompt":"","video_prompt_en":"","motion_prompt":"","motion_prompt_en":""},"performance":{"who":"","emotion":"","intensity":"","face":"","body":"","arc":[],"voice":"","key":false,"move":"","movers":0,"full_body":null,"backdrop":"","en":""}}
+],
+"aspects":{"camera":{"setups":"","gear_guess":""},"lighting":{"lighting_overall":""},"grade":{"grade_overall":""},"editing":{"editing":""},"format":{"format":""}},
+"story":{
+ "summary":"",
+ "hook":"",
+ "highlights":[
+  ""
+ ]
+},
+"cast":{
+ "style":"",
+ "characters":[
+  {"id":"A","name":"","kind":"","look":"","role":"","voice":"","shots":[]}
+ ],
+ "scenes":[
+  {"id":"S1","where":"","when":"","look":"","shots":[]}
+ ],
+ "props":[
+  {"name":"","note":"","shots":[]}
+ ]
+},
+"packaging":{"stickers":[],"text":[],"missed":[]}
+}

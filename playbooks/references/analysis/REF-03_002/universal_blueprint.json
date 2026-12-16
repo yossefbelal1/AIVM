@@ -1,0 +1,307 @@
+{
+  "schema_version": "2.0",
+  "project_agnostic": true,
+  "meta": {
+    "source_video": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_002_d900a9fe.mp4",
+    "duration_sec": 15.21,
+    "aspect_ratio": "9:16",
+    "detected_bpm": 99.4,
+    "avg_shot_duration_sec": 3.042,
+    "overall_genre_archetype": "3D Surface-Tracked Automotive Reveal & Gaming HUD Showcase",
+    "timing_confidence": "telemetry_locked",
+    "recreation_difficulty": "HIGH"
+  },
+  "global_style_dna": {
+    "hook_blueprint": {
+      "first_shot_duration_ms": 3067,
+      "pattern_interrupt_every_sec": 3.04,
+      "seamless_loop_used": true,
+      "first_second_mechanism": "Locked-Character Black Silhouette Mask Reveal ('NEW CAR UNLOCKED!') with white emblem + seamless color pop",
+      "loop_technique": "Front-quarter garage orbit in final shot resolves back to opening parking-deck silhouette framing"
+    },
+    "color_and_texture": {
+      "dominant_hex_palette": [
+        "#D9DEE3",
+        "#A2ADBA",
+        "#7E8D9F",
+        "#4D5E74",
+        "#171F30"
+      ],
+      "monochrome_opening": false,
+      "grading_style": "Clean daylight concrete architectural white with deep midnight-navy hero body contrast",
+      "lighting_signature": "Natural overhead parking-deck daylight + specular hood reflections",
+      "overlays_and_textures": [
+        "3d_camera_tracked_typography",
+        "silhouette_mask_reveal"
+      ]
+    },
+    "audio_engineering": {
+      "loudness_lufs": -14.2,
+      "beat_drops_ms": [
+        139,
+        1718,
+        3367,
+        5085,
+        6641,
+        8452,
+        10194,
+        11842,
+        13584
+      ],
+      "silence_drops_ms": []
+    },
+    "typography_system": {
+      "has_text": true,
+      "caption_style": "Perspective-pinned 3D architectural typography + gaming unlock slot-scramble HUD",
+      "animation_curve": "snap",
+      "hud_or_ui_elements": [
+        "floor_perspective_badge",
+        "slot_scramble_header",
+        "glass_spec_callout"
+      ],
+      "screen_zone_usage": "dynamic_tracked"
+    }
+  },
+  "shot_by_shot_timeline": [
+    {
+      "shot_id": 1,
+      "start_ms": 0,
+      "end_ms": 3067,
+      "camera": {
+        "shot_size": "WS",
+        "angle": "eye_level",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.715,
+        "fg_motion_energy": 26.03,
+        "subject_and_action": "Blacked-out silhouette car centered on concrete deck unlocks into real metallic navy bodywork as text scrambles overhead",
+        "real_camera_move": "pull_out"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.hook.flash_reveal",
+        "fx.cv.object_callout_track",
+        "fx.text.word_sync_captions",
+        "fx.color.vignette_grade"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.whip_pan_blur",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Fast dutch-tilt whip into open-hood engine bay detail"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 2,
+      "start_ms": 3067,
+      "end_ms": 6067,
+      "camera": {
+        "shot_size": "MCU",
+        "angle": "dutch",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.471,
+        "fg_motion_energy": 31.67,
+        "subject_and_action": "Open hood exposing orange high-voltage bay components with giant '536HP' pinned inside windscreen/quarter perspective",
+        "real_camera_move": "orbit"
+      },
+      "canonical_effects": [
+        "fx.cv.object_callout_track",
+        "fx.time.speed_ramp",
+        "fx.text.kinetic_blur_rise"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Downbeat cut from overhead dutch angle to lateral pan across concrete pillars"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 3,
+      "start_ms": 6067,
+      "end_ms": 8300,
+      "camera": {
+        "shot_size": "WS",
+        "angle": "eye_level",
+        "homography_motion_class": "pan_right",
+        "homography_inlier_ratio": 0.599,
+        "fg_motion_energy": 18.2,
+        "subject_and_action": "Lateral tracking shot with '400KW PEAK POWER / 1520NM OF TORQUE' planar-tracked onto concrete floor under chassis",
+        "real_camera_move": "pan_right"
+      },
+      "canonical_effects": [
+        "fx.cv.object_callout_track",
+        "fx.ui.hud_spec_overlay",
+        "fx.camera.breath_push"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Cut on beat into rear taillight ECU macro"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 4,
+      "start_ms": 8300,
+      "end_ms": 12100,
+      "camera": {
+        "shot_size": "ECU",
+        "angle": "low_angle",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.427,
+        "fg_motion_energy": 49.31,
+        "subject_and_action": "Starts ECU on triple LED taillight, fast speed-ramp pull-out to full rear 3/4 as wall header scrambles 'CAR SELEK' -> 'CAR SELECTED'",
+        "real_camera_move": "pull_out"
+      },
+      "canonical_effects": [
+        "fx.time.speed_ramp",
+        "fx.cv.object_callout_track",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.whip_pan_blur",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "High-energy motion sweep into front-quarter hero orbit"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 5,
+      "start_ms": 12100,
+      "end_ms": 15100,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "low_angle",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.257,
+        "fg_motion_energy": 73.71,
+        "subject_and_action": "Front-quarter orbit push-in framing stance & watermark seal for seamless loop back to opening parking deck",
+        "real_camera_move": "orbit"
+      },
+      "canonical_effects": [
+        "fx.ui.finale_brand_lock",
+        "fx.camera.physical_orbit",
+        "fx.audio.beat_locked_mix"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Seamless loop point returning to opening garage shot"
+      },
+      "audio_events_in_shot": []
+    }
+  ],
+  "reusable_effects_catalog": [
+    {
+      "canonical_effect_id": "fx.camera.breath_push",
+      "category": "CAMERA",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1
+      ],
+      "generic_recreation_recipe": "Smooth continuous slow digital scale push-in (1.00 -> 1.08) simulating motorized slider."
+    },
+    {
+      "canonical_effect_id": "fx.transition.hard_cut_beat",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "generic_recreation_recipe": "Clean frame-accurate cut locked directly onto audio beat/transient."
+    },
+    {
+      "canonical_effect_id": "fx.ui.finale_brand_lock",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        5
+      ],
+      "generic_recreation_recipe": "Clean darkened outro lockup with logo, hairline rule, CTA, and contact details."
+    },
+    {
+      "canonical_effect_id": "fx.audio.beat_locked_mix",
+      "category": "SOUND_DESIGN",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1
+      ],
+      "generic_recreation_recipe": "3-layer normalized mix (-15 LUFS, <=-1.5 dBTP) with cuts locked to beat drops."
+    },
+    {
+      "canonical_effect_id": "fx.cv.object_callout_track",
+      "execution_path": "AI_CV_REQUIRED",
+      "observed_count": 4,
+      "generic_recreation_recipe": "Planar 3D-tracked surface typography ('NEW CAR UNLOCKED', '536HP', '400KW / 1520NM', 'CAR SELECTED') locked onto floor/glass/wall planes via homography/RANSAC.",
+      "source_video_id": "REF-03_002"
+    },
+    {
+      "canonical_effect_id": "fx.ui.hud_spec_overlay",
+      "execution_path": "CODE_READY",
+      "observed_count": 3,
+      "generic_recreation_recipe": "Video-game 'Character/Car Unlock' HUD slot-scramble text animation paired with spec badge.",
+      "source_video_id": "REF-03_002"
+    },
+    {
+      "canonical_effect_id": "fx.time.speed_ramp",
+      "execution_path": "CODE_READY",
+      "observed_count": 2,
+      "generic_recreation_recipe": "ECU taillight pull-out accelerating 2.4x into locked wide framing on downbeat.",
+      "source_video_id": "REF-03_002"
+    },
+    {
+      "canonical_effect_id": "fx.transition.whip_pan_blur",
+      "execution_path": "CODE_READY",
+      "observed_count": 2,
+      "generic_recreation_recipe": "Directional motion-blur whip sweep bridging exterior deck into engine-bay angle.",
+      "source_video_id": "REF-03_002"
+    },
+    {
+      "canonical_effect_id": "fx.camera.physical_orbit",
+      "execution_path": "SHOOT_REQUIRED",
+      "observed_count": 2,
+      "generic_recreation_recipe": "Smooth semicircular orbit around hero front-quarter and dutch engine bay.",
+      "source_video_id": "REF-03_002"
+    },
+    {
+      "canonical_effect_id": "fx.hook.flash_reveal",
+      "execution_path": "CODE_READY",
+      "observed_count": 1,
+      "generic_recreation_recipe": "Silhouette-mask unlock transition revealing full metallic color and reflections.",
+      "source_video_id": "REF-03_002"
+    }
+  ],
+  "production_requirements": {
+    "code_ready_effects": [
+      "fx.camera.breath_push",
+      "fx.transition.hard_cut_beat",
+      "fx.ui.finale_brand_lock",
+      "fx.audio.beat_locked_mix",
+      "fx.ui.hud_spec_overlay",
+      "fx.time.speed_ramp",
+      "fx.transition.whip_pan_blur",
+      "fx.hook.flash_reveal"
+    ],
+    "cv_models_needed": [
+      "fx.cv.object_callout_track"
+    ],
+    "physical_shoot_requirements": [
+      "fx.camera.physical_orbit"
+    ]
+  },
+  "schema_validation": {
+    "valid": true,
+    "timestamps_locked": true,
+    "rejected_unknown_ids": [],
+    "validated_catalog_count": 10
+  }
+}

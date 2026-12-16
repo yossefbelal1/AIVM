@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "overall_genre_archetype": "Mixed-Media Tactile UI + 3D Collage Motion Graphics Showcase",
+    "recreation_difficulty": "HIGH"
+  },
+  "global_style_dna": {
+    "hook_blueprint": {
+      "first_second_mechanism": "Floating orange collage cards with bold hazard-tape wipe transition + 1207ms pre-drop silence mute",
+      "pattern_interrupt_every_sec": 1.81,
+      "seamless_loop_used": false,
+      "loop_technique": null
+    },
+    "color_and_texture": {
+      "grading_style": "High-contrast obsidian dark UI contrasted with bright paper white & tactical neon-green/hazard-orange signals",
+      "lighting_signature": "Studio dark vignette UI + warm sunlit tabletop shadows in physical B-roll shots",
+      "overlays_and_textures": ["paper_collage_cutouts", "3d_ui_card_tilt", "sunlight_tabletop_shadows", "film_grain"]
+    },
+    "typography_system": {
+      "has_text": true,
+      "caption_style": "Bold kinetic sans-serif typography walls + Apple Notes UI typewriter + tilted 3D UI cards",
+      "animation_curve": "spring",
+      "hud_or_ui_elements": ["tactile_pill_buttons", "social_post_mockup", "notes_ui_popup", "flip_clock_counter"],
+      "screen_zone_usage": "center"
+    }
+  },
+  "shot_overrides": [
+    {
+      "shot_id": 1,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "real_camera_move": "push_in", "subject_and_action": "Layered orange collage cards rising in dark depth space"},
+      "canonical_effects": ["fx.ui.collage_cutout_pop", "fx.audio.silence_drop"],
+      "transition_out": {"canonical_effect_id": "fx.transition.object_mask_wipe", "mechanics_exact_explanation": "Diagonal yellow/black hazard-tape bar wipes across screen into UI reveal"}
+    },
+    {
+      "shot_id": 3,
+      "camera": {"shot_size": "MS", "angle": "dutch", "real_camera_move": "static", "subject_and_action": "Tilted 2.5D UI music/track interface popping forward on beat"},
+      "canonical_effects": ["fx.ui.glass_card", "fx.text.kinetic_blur_rise", "fx.transition.zoom_through"],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_exact_explanation": "Snap transition into staggered icon/pill board"}
+    },
+    {
+      "shot_id": 5,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "real_camera_move": "static", "subject_and_action": "Neon green/orange/white pill buttons and directional arrows snapping sequentially into grid"},
+      "canonical_effects": ["fx.ui.bento_grid_layout", "fx.text.kinetic_stagger_word", "fx.ui.photo_beat_burst"],
+      "transition_out": {"canonical_effect_id": "fx.camera.punch_in_zoom", "mechanics_exact_explanation": "Pull-back/framing into social post UI card"}
+    },
+    {
+      "shot_id": 9,
+      "camera": {"shot_size": "CU", "angle": "high_angle", "real_camera_move": "pan_left", "subject_and_action": "Real smartphone on sunlit desk with animated speech-bubble/notification popups pinned to phone screen"},
+      "canonical_effects": ["fx.cv.object_callout_track", "fx.ui.collage_cutout_pop"],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_exact_explanation": "Hard beat cut to dark retro clock horizon"}
+    },
+    {
+      "shot_id": 14,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "real_camera_move": "push_in", "subject_and_action": "Notes app prompt expanding into full-screen repeated typographic echo matrix with green color accent highlight"},
+      "canonical_effects": ["fx.text.kinetic_stagger_word", "fx.ui.hud_spec_overlay"],
+      "transition_out": {"canonical_effect_id": "fx.hook.flash_reveal", "mechanics_exact_explanation": "Sharp brightness invert flash into hanging cutout objects"}
+    },
+    {
+      "shot_id": 16,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "real_camera_move": "static", "subject_and_action": "Cutout props dangling on dark backdrop interrupted by single-frame white kinetic word strobe"},
+      "canonical_effects": ["fx.ui.collage_cutout_pop", "fx.hook.flash_reveal", "fx.time.posterize_chop"],
+      "transition_out": {"canonical_effect_id": "fx.hook.flash_reveal", "mechanics_exact_explanation": "Strobe impact into white minimalist type screen"}
+    },
+    {
+      "shot_id": 19,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "real_camera_move": "static", "subject_and_action": "Cinema clapperboard + browser window framing rapid Picture-in-Picture footage montage"},
+      "canonical_effects": ["fx.ui.bento_grid_layout", "fx.ui.photo_beat_burst", "fx.ui.finale_brand_lock"],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_exact_explanation": "Locks onto final CTA URL frame"}
+    }
+  ],
+  "reusable_effects_catalog": [
+    {
+      "canonical_effect_id": "fx.ui.collage_cutout_pop",
+      "execution_path": "CODE_READY",
+      "observed_count": 4,
+      "generic_recreation_recipe": "Stacked paper/cardboard/object cutouts with subtle drop shadow popping in with spring overshoot on beat.",
+      "source_video_id": "REF-03_003"
+    },
+    {
+      "canonical_effect_id": "fx.ui.bento_grid_layout",
+      "execution_path": "CODE_READY",
+      "observed_count": 3,
+      "generic_recreation_recipe": "Tactile rounded pills, directional arrows, and framed PiP windows snapping sequentially into modular cards.",
+      "source_video_id": "REF-03_003"
+    },
+    {
+      "canonical_effect_id": "fx.text.kinetic_stagger_word",
+      "execution_path": "CODE_READY",
+      "observed_count": 4,
+      "generic_recreation_recipe": "Repeated full-screen typographic echo wall where key phrase pops in accent hue over muted grid lines.",
+      "source_video_id": "REF-03_003"
+    },
+    {
+      "canonical_effect_id": "fx.time.posterize_chop",
+      "execution_path": "CODE_READY",
+      "observed_count": 2,
+      "generic_recreation_recipe": "Low-fps posterize-time / rapid white-frame strobe chop giving handmade stop-motion tension.",
+      "source_video_id": "REF-03_003"
+    },
+    {
+      "canonical_effect_id": "fx.transition.object_mask_wipe",
+      "execution_path": "AI_CV_REQUIRED",
+      "observed_count": 1,
+      "generic_recreation_recipe": "Diagonal physical hazard-tape / graphic bar sweeping diagonally across frame as reveal wipe.",
+      "source_video_id": "REF-03_003"
+    },
+    {
+      "canonical_effect_id": "fx.cv.object_callout_track",
+      "execution_path": "AI_CV_REQUIRED",
+      "observed_count": 2,
+      "generic_recreation_recipe": "Floating UI bubbles/notifications tracked dynamically to moving smartphone screen.",
+      "source_video_id": "REF-03_003"
+    }
+  ]
+}

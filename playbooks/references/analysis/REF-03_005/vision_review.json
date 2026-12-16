@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "overall_genre_archetype": "Bento Z-Depth UI Collage Showcase with Selective Depth-Blur Focus",
+    "recreation_difficulty": "LOW"
+  },
+  "global_style_dna": {
+    "hook_blueprint": {
+      "first_second_mechanism": "Floating multi-card Bento cluster in deep obsidian black zooms forward onto center spec card while surrounding cards blur out smoothly",
+      "pattern_interrupt_every_sec": 2.25,
+      "seamless_loop_used": true,
+      "loop_technique": "Z-space camera pull-back restores the full Bento collage symmetry at 8.9s"
+    },
+    "color_and_texture": {
+      "grading_style": "Ultra-clean obsidian #000000 showcase shell with warm cream/beige hero media + minimalist Swiss white typography",
+      "lighting_signature": "Soft gallery spotlight vignette + depth-of-field background card defocus",
+      "overlays_and_textures": ["depth_of_field_card_blur", "bento_spatial_grid", "color_swatch_dots"]
+    },
+    "typography_system": {
+      "has_text": true,
+      "caption_style": "Swiss minimal top utility bar + large clean lower display title with superscript index '(09)'",
+      "animation_curve": "spring",
+      "hud_or_ui_elements": ["top_index_bar", "font_specimen_card_Aa", "pill_tag_badge", "color_palette_dots", "footer_index_numeral"],
+      "screen_zone_usage": "center"
+    }
+  },
+  "shot_overrides": [
+    {
+      "shot_id": 1,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "real_camera_move": "push_in", "subject_and_action": "Z-depth Bento collage cards spread out -> center specimen card ('Aa / Inter Space Mono') pushes to front while outer cards blur radially -> pulls back cleanly"},
+      "canonical_effects": [
+        "fx.ui.photo_beat_burst",
+        "fx.cv.bg_blur_replace",
+        "fx.ui.glass_card",
+        "fx.ui.hud_spec_overlay",
+        "fx.text.word_pop_overshoot",
+        "fx.audio.silence_drop",
+        "fx.hook.seamless_loop",
+        "fx.audio.beat_locked_mix"
+      ],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_exact_explanation": "Seamless spatial pull-back matches frame 1 layout"}
+    }
+  ],
+  "reusable_effects_catalog": [
+    {
+      "canonical_effect_id": "fx.ui.photo_beat_burst",
+      "execution_path": "CODE_READY",
+      "observed_count": 6,
+      "generic_recreation_recipe": "Multi-scale Bento cards (hero video + swatch dots + pill badge + Aa typographic card) arranged in clean Z-depth composition over pure dark canvas.",
+      "source_video_id": "REF-03_005"
+    },
+    {
+      "canonical_effect_id": "fx.cv.bg_blur_replace",
+      "execution_path": "AI_CV_REQUIRED",
+      "observed_count": 2,
+      "generic_recreation_recipe": "Rack-focus Gaussian blur applied dynamically to outer Bento cards when the active focus card scales forward.",
+      "source_video_id": "REF-03_005"
+    },
+    {
+      "canonical_effect_id": "fx.ui.hud_spec_overlay",
+      "execution_path": "CODE_READY",
+      "observed_count": 3,
+      "generic_recreation_recipe": "Swiss minimal top metadata header + superscript index footer ('Showcase (09)') + palette swatch dots.",
+      "source_video_id": "REF-03_005"
+    },
+    {
+      "canonical_effect_id": "fx.hook.seamless_loop",
+      "execution_path": "CODE_READY",
+      "observed_count": 1,
+      "generic_recreation_recipe": "Symmetric spring zoom-in and pull-back curve returning cleanly to initial Bento cluster layout.",
+      "source_video_id": "REF-03_005"
+    },
+    {
+      "canonical_effect_id": "fx.audio.silence_drop",
+      "execution_path": "CODE_READY",
+      "observed_count": 1,
+      "generic_recreation_recipe": "4830ms crisp audio pocket highlighting the Z-depth focus transition.",
+      "source_video_id": "REF-03_005"
+    }
+  ]
+}

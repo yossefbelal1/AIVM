@@ -1,0 +1,111 @@
+{
+  "schema_version": "6.0",
+  "recent_style_packs": [
+    "KINETIC_WARP_AMBER",
+    "OPTICAL_FILM_RED",
+    "SPLIT_PRECISION_CLEAN"
+  ],
+  "runs": [
+    {
+      "timestamp": "2026-12-16T00:01:21",
+      "output_mp4": "04_Rendered/reels/AUTO_v60_Video_Run_1.mp4",
+      "song_id": "lib_8b295a0224",
+      "song_rel_path": "catalog_music/06_Upbeat_Promo_Funk/2023-07-15_-_199_-_122_bpm_-_funk_groove_hardcore_scm_c099a3c3.mp3",
+      "song_title": "2023-07-15 - 199 - 122 bpm - funk groove",
+      "pacing_archetype": "COLD_OPEN_DROP",
+      "style_pack": "KINETIC_WARP_AMBER",
+      "opening_hook_id": "vid_IMG_4010",
+      "finale_id": "vid_IMG_3964",
+      "clip_ids": [
+        "vid_IMG_4010",
+        "vid_IMG_3980",
+        "vid_IMG_4050",
+        "vid_IMG_3996_seg2",
+        "vid_IMG_3954",
+        "vid_IMG_4022_seg2",
+        "photo_burst_photo_IMG_4008",
+        "vid_IMG_3964",
+        "photo_IMG_4008",
+        "photo_IMG_4044",
+        "photo_IMG_4009",
+        "photo_IMG_4010"
+      ],
+      "sfx_files": [
+        "wyzowl-sfx-kit/sounds/impacts/impact-heavy-firm.wav",
+        "wyzowl-sfx-kit/sounds/impacts/impact-medium-soft.wav",
+        "wyzowl-sfx-kit/sounds/reverse-whooshes/reverse-whoosh-short-strong.wav",
+        "wyzowl-sfx-kit/sounds/swishes-and-zips/swish-soft.wav",
+        "wyzowl-sfx-kit/sounds/swishes-and-zips/zip-out-soft.wav",
+        "wyzowl-sfx-kit/sounds/writing-and-drawing/writing-chalk-tick.wav"
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T00:02:42",
+      "output_mp4": "04_Rendered/reels/AUTO_v60_Video_Run_2.mp4",
+      "song_id": "lib_ca1ce1661e",
+      "song_rel_path": "music_genres/03_HipHop_Trap_Urban/East_Coast_Drum_Loop_Tempo_90_-_Nova_Sound.mp3",
+      "song_title": "East Coast Drum Loop Tempo 90 - Nova Sound.mp3",
+      "pacing_archetype": "STORY_BUILD_CLIMAX",
+      "style_pack": "OPTICAL_FILM_RED",
+      "opening_hook_id": "vid_IMG_4054",
+      "finale_id": "vid_IMG_3965",
+      "clip_ids": [
+        "vid_IMG_4054",
+        "vid_IMG_3998",
+        "vid_IMG_3974",
+        "vid_IMG_4044",
+        "vid_IMG_4060_seg4",
+        "vid_IMG_3979",
+        "photo_burst_photo_IMG_4011",
+        "vid_IMG_3965",
+        "photo_IMG_4011",
+        "photo_IMG_4015",
+        "photo_IMG_4007",
+        "photo_IMG_4016"
+      ],
+      "sfx_files": [
+        "wyzowl-sfx-kit/sounds/impacts/impact-heavy-hard.wav",
+        "wyzowl-sfx-kit/sounds/reverse-whooshes/reverse-whoosh-short-soft.wav",
+        "wyzowl-sfx-kit/sounds/shimmers/shimmer-short-bright.wav",
+        "wyzowl-sfx-kit/sounds/shimmers/shimmer-short-soft.wav",
+        "wyzowl-sfx-kit/sounds/shimmers/shimmer-short-sparkle.wav"
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T00:49:00",
+      "project_name": "V70_AGENCY_PROOF",
+      "output_mp4": "D:/Dev WORK/المهندس اكسبريس/03_Production/projects/V70_AGENCY_PROOF/04_FINAL_MASTER.mp4",
+      "song_id": "trend_afro_inna_hot_sico_vox",
+      "song_rel_path": "03_Production/audio/trending/afro_inna_hot_sico_vox.mp3",
+      "song_title": "Inna - Hot (Sico Vox Afro House Remix) [2025 rework]",
+      "pacing_archetype": "RAPID_FIRE_MONTAGE",
+      "style_pack": "SPLIT_PRECISION_CLEAN",
+      "opening_hook_id": "vid_IMG_4046",
+      "finale_id": "vid_IMG_3964",
+      "clip_ids": [
+        "vid_IMG_4046",
+        "vid_IMG_3996_seg1",
+        "vid_IMG_4075_seg2",
+        "vid_IMG_3997_seg2",
+        "vid_IMG_4058_seg4",
+        "vid_IMG_3987_seg1",
+        "vid_IMG_3993_seg2",
+        "vid_IMG_4060_seg2",
+        "photo_burst_photo_IMG_4017",
+        "vid_IMG_3964",
+        "photo_IMG_4017",
+        "photo_IMG_4013",
+        "photo_IMG_4014",
+        "photo_IMG_4012"
+      ],
+      "sfx_files": [
+        "sfx_pro_transitions/pro_bass_thump_impact_01.wav",
+        "sfx_pro_transitions/pro_bass_thump_impact_02.wav",
+        "sfx_pro_transitions/pro_fast_whip_whoosh_01.wav",
+        "sfx_pro_transitions/pro_fast_whip_whoosh_03.wav",
+        "sfx_pro_transitions/pro_metallic_swoosh_01.wav",
+        "sfx_pro_transitions/pro_metallic_swoosh_03.wav"
+      ]
+    }
+  ]
+}

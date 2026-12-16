@@ -1,0 +1,179 @@
+{
+  "schema_version": "2.0",
+  "video_path": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_002_d900a9fe.mp4",
+  "timing_source_of_truth": "rea_video",
+  "timing_confidence": "telemetry_locked",
+  "meta": {
+    "duration_sec": 15.21,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "aspect_ratio": "9:16",
+    "has_audio": true,
+    "shot_count": 5,
+    "avg_shot_duration_sec": 3.042,
+    "detected_bpm": 99.4,
+    "loudness_lufs": -14.2
+  },
+  "dominant_hex_palette": [
+    "#D9DEE3",
+    "#A2ADBA",
+    "#7E8D9F",
+    "#4D5E74",
+    "#171F30"
+  ],
+  "audio_telemetry": {
+    "detected_bpm": 99.4,
+    "loudness_lufs": -14.2,
+    "beat_times_ms": [
+      139,
+      697,
+      1300,
+      1881,
+      2485,
+      3088,
+      3738,
+      4412,
+      5085,
+      5735,
+      6339,
+      6920,
+      7500,
+      8081,
+      8684,
+      9311,
+      9892,
+      10495,
+      11076,
+      11680,
+      12283,
+      12887,
+      13468,
+      14071,
+      14652
+    ],
+    "drop_times_ms": [
+      139,
+      1718,
+      3367,
+      5085,
+      6641,
+      8452,
+      10194,
+      11842,
+      13584
+    ],
+    "silence_drops_ms": [],
+    "per_shot_energy": {
+      "1": 0.512,
+      "2": 0.579,
+      "3": 0.552,
+      "4": 0.551,
+      "5": 0.465
+    }
+  },
+  "rea_info": {
+    "rea_exe": "C:\\Users\\NV LAP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\rea-video.EXE",
+    "status": "ok",
+    "returncode": 0,
+    "rea_audio_bpm": null
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "start_ms": 0,
+      "end_ms": 3067,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "pull_out",
+        "bg_dx_norm": 0.2297,
+        "bg_dy_norm": 0.0219,
+        "bg_scale_delta": -0.3205,
+        "homography_inlier_ratio": 0.715,
+        "fg_motion_energy": 26.03,
+        "mean_luma": 176.2,
+        "mean_saturation": 35.0,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 2,
+      "start_ms": 3067,
+      "end_ms": 6067,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": 0.6591,
+        "bg_dy_norm": 0.0189,
+        "bg_scale_delta": 0.1488,
+        "homography_inlier_ratio": 0.471,
+        "fg_motion_energy": 31.67,
+        "mean_luma": 178.6,
+        "mean_saturation": 67.2,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 3,
+      "start_ms": 6067,
+      "end_ms": 8300,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "pan_right",
+        "bg_dx_norm": -0.4991,
+        "bg_dy_norm": -0.1199,
+        "bg_scale_delta": 0.2083,
+        "homography_inlier_ratio": 0.599,
+        "fg_motion_energy": 18.2,
+        "mean_luma": 183.4,
+        "mean_saturation": 33.3,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 4,
+      "start_ms": 8300,
+      "end_ms": 12100,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": 0.6465,
+        "bg_dy_norm": 0.493,
+        "bg_scale_delta": -0.9808,
+        "homography_inlier_ratio": 0.427,
+        "fg_motion_energy": 49.31,
+        "mean_luma": 134.9,
+        "mean_saturation": 43.2,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 5,
+      "start_ms": 12100,
+      "end_ms": 15100,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static_active_subject",
+        "bg_dx_norm": -0.0329,
+        "bg_dy_norm": 0.4695,
+        "bg_scale_delta": -1.1842,
+        "homography_inlier_ratio": 0.257,
+        "fg_motion_energy": 73.71,
+        "mean_luma": 195.4,
+        "mean_saturation": 50.1,
+        "is_monochrome": false
+      }
+    }
+  ],
+  "dense_shots_sheet": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\analysis\\REF-03_002\\dense_shots_sheet.jpg"
+}

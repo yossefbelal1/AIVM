@@ -1,0 +1,27 @@
+{
+  "schema_version": "3.0",
+  "hard_ban_list": [
+    "rpIrisMatchCut", "fx.transition.iris_match", "circle", "circleopen", "CircleCrop",
+    "StarWipe", "heart", "cannabisleaf", "BookFlip", "InvertedPageCurl", "ccpageturn",
+    "BowTieVertical", "BowTieHorizontal", "PolkaDotsCurtain", "chessboard", "cube",
+    "Mosaic", "pinwheel", "Flower", "PuzzleRight", "Clock", "BoxWipe",
+    "DreamyZoom", "ShutterWipe", "WarpSpeed", "ZoomInOut", "DirectionalScaled",
+    "EdgeGlow", "ColorPhase", "HsvFade", "SlitStretch", "SplitSlideInVertical",
+    "MotionDrift", "GlitchDisplace", "LichtenbergBurn", "BurnThrough", "LensFlare"
+  ],
+  "limits": {
+    "max_heavy_transition_ratio": 0.60,
+    "min_hard_cut_ratio": 0.40,
+    "max_white_flash_frames": 3,
+    "max_glitch_intensity": 0.35,
+    "forbid_consecutive_identical_transition": true,
+    "forbid_consecutive_style_pack_across_reels": true
+  },
+  "direction_compatibility": {
+    "pan_right": ["right", "CrossZoom", "FilmBurn", "LightWipe", "rpWarpSlide_right", "rpHardCutClean", "cutout-reveal", "depth-wipe"],
+    "pan_left": ["left", "CrossZoom", "FilmBurn", "LightWipe", "rpWarpSlide_left", "rpHardCutClean", "cutout-reveal", "depth-wipe"],
+    "zoom_in": ["CrossZoom", "SimpleZoom", "rpPullInZoom", "speed-bridge", "Overexposure", "rpHalationBloomWipe", "rpHardCutClean"],
+    "zoom_out": ["SimpleZoomOut", "rpPullOutSnap", "DefocusBlur", "rpLensBlurDissolve", "rpHardCutClean"],
+    "photo_entry": ["rpOpticalLightLeak", "LumaWipe", "FilmDissolve", "Dreamy", "rpLumaFade", "rpBentoZDepthRig", "cutout-reveal", "rpHardCutClean"]
+  }
+}

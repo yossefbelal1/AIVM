@@ -1,0 +1,258 @@
+{
+  "schema_version": "2.5",
+  "dense_shots_sheet": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\analysis\\REF-03_003\\dense_shots_sheet.jpg",
+  "audio_png": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\analysis\\REF-03_003\\audio.png",
+  "meta": {
+    "duration_sec": 36.166,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "aspect_ratio": "9:16",
+    "has_audio": true,
+    "shot_count": 20,
+    "avg_shot_duration_sec": 1.808,
+    "detected_bpm": 136.0,
+    "loudness_lufs": -14.4
+  },
+  "dominant_hex_palette": [
+    "#0C1111",
+    "#F2F0EE",
+    "#4F3A2D",
+    "#E2BA8D",
+    "#9D7350"
+  ],
+  "beat_drops_ms": [
+    116,
+    1625,
+    3135,
+    4760,
+    6293,
+    7848,
+    9451,
+    11355,
+    12957,
+    14489,
+    16324,
+    17903
+  ],
+  "silence_drops_ms": [
+    1207
+  ],
+  "shots": [
+    {
+      "shot_id": 1,
+      "start_ms": 0,
+      "end_ms": 767,
+      "cam_ransac": "push_in",
+      "fg_energy": 2.58,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 2,
+      "start_ms": 767,
+      "end_ms": 1600,
+      "cam_ransac": "pull_out",
+      "fg_energy": 39.55,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 3,
+      "start_ms": 1600,
+      "end_ms": 2167,
+      "cam_ransac": "static_active_subject",
+      "fg_energy": 109.22,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 4,
+      "start_ms": 2167,
+      "end_ms": 3333,
+      "cam_ransac": "static_active_subject",
+      "fg_energy": 50.31,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 5,
+      "start_ms": 3333,
+      "end_ms": 4933,
+      "cam_ransac": "static_active_subject",
+      "fg_energy": 82.03,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 6,
+      "start_ms": 4933,
+      "end_ms": 5300,
+      "cam_ransac": "static_active_subject",
+      "fg_energy": 55.35,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 7,
+      "start_ms": 5300,
+      "end_ms": 6300,
+      "cam_ransac": "static_active_subject",
+      "fg_energy": 44.49,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 8,
+      "start_ms": 6300,
+      "end_ms": 7333,
+      "cam_ransac": "push_in",
+      "fg_energy": 19.91,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 9,
+      "start_ms": 7333,
+      "end_ms": 8967,
+      "cam_ransac": "pan_left",
+      "fg_energy": 219.57,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 10,
+      "start_ms": 8967,
+      "end_ms": 9833,
+      "cam_ransac": "pull_out",
+      "fg_energy": 9.0,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 11,
+      "start_ms": 9833,
+      "end_ms": 11267,
+      "cam_ransac": "push_in",
+      "fg_energy": 33.15,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 12,
+      "start_ms": 11267,
+      "end_ms": 13200,
+      "cam_ransac": "pan_left",
+      "fg_energy": 38.45,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 13,
+      "start_ms": 13200,
+      "end_ms": 15267,
+      "cam_ransac": "static_active_subject",
+      "fg_energy": 36.51,
+      "is_monochrome": true
+    },
+    {
+      "shot_id": 14,
+      "start_ms": 15267,
+      "end_ms": 22767,
+      "cam_ransac": "static_active_subject",
+      "fg_energy": 153.22,
+      "is_monochrome": true
+    },
+    {
+      "shot_id": 15,
+      "start_ms": 22767,
+      "end_ms": 23733,
+      "cam_ransac": "push_in",
+      "fg_energy": 15.81,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 16,
+      "start_ms": 23733,
+      "end_ms": 25933,
+      "cam_ransac": "static_active_subject",
+      "fg_energy": 86.23,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 17,
+      "start_ms": 25933,
+      "end_ms": 26933,
+      "cam_ransac": "pull_out",
+      "fg_energy": 19.72,
+      "is_monochrome": true
+    },
+    {
+      "shot_id": 18,
+      "start_ms": 26933,
+      "end_ms": 30667,
+      "cam_ransac": "static_active_subject",
+      "fg_energy": 280.66,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 19,
+      "start_ms": 30667,
+      "end_ms": 34600,
+      "cam_ransac": "static_active_subject",
+      "fg_energy": 139.55,
+      "is_monochrome": false
+    },
+    {
+      "shot_id": 20,
+      "start_ms": 34600,
+      "end_ms": 36166,
+      "cam_ransac": "static",
+      "fg_energy": 20.6,
+      "is_monochrome": false
+    }
+  ],
+  "allowed_canonical_ids": [
+    "fx.audio.beat_locked_mix",
+    "fx.audio.foley_amplified",
+    "fx.audio.j_l_cut_bridge",
+    "fx.audio.lowpass_riser_drop",
+    "fx.audio.pre_drop_lowpass",
+    "fx.audio.sidechain_duck",
+    "fx.audio.silence_drop",
+    "fx.camera.breath_push",
+    "fx.camera.handheld_energy",
+    "fx.camera.physical_dolly",
+    "fx.camera.physical_orbit",
+    "fx.camera.punch_in_zoom",
+    "fx.camera.rack_focus",
+    "fx.color.beat_glitch",
+    "fx.color.film_grain",
+    "fx.color.halation_glow",
+    "fx.color.light_leak",
+    "fx.color.vignette_grade",
+    "fx.cv.bg_blur_replace",
+    "fx.cv.magnifier_loupe",
+    "fx.cv.neon_outline",
+    "fx.cv.object_callout_track",
+    "fx.cv.selective_color",
+    "fx.cv.subject_outline_glow",
+    "fx.cv.subject_roto",
+    "fx.cv.text_behind_subject",
+    "fx.hook.flash_reveal",
+    "fx.hook.noir_to_color",
+    "fx.hook.pre_hook_micro_cut",
+    "fx.hook.seamless_loop",
+    "fx.text.kinetic_blur_rise",
+    "fx.text.word_pop_overshoot",
+    "fx.text.word_sync_captions",
+    "fx.time.freeze_frame",
+    "fx.time.posterize_chop",
+    "fx.time.reverse_clip",
+    "fx.time.speed_ramp",
+    "fx.transition.hard_cut_beat",
+    "fx.transition.iris_match",
+    "fx.transition.match_cut_action",
+    "fx.transition.match_cut_color",
+    "fx.transition.match_cut_shape",
+    "fx.transition.object_mask_wipe",
+    "fx.transition.whip_pan_blur",
+    "fx.transition.zoom_through",
+    "fx.ui.finale_brand_lock",
+    "fx.ui.glass_card",
+    "fx.ui.hud_spec_overlay",
+    "fx.ui.photo_beat_burst",
+    "fx.ui.split_horizontal",
+    "fx.ui.split_vertical",
+    "fx.vfx.echo_trail",
+    "fx.vfx.impact_shake"
+  ]
+}

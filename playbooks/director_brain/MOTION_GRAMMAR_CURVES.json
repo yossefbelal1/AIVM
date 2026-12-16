@@ -1,0 +1,30 @@
+{
+  "schema_version": "3.0",
+  "curves": {
+    "snap_ease_out": {
+      "cubic_bezier": [0.22, 1.0, 0.36, 1.0],
+      "ec_influence_in": 92,
+      "ec_influence_out": 20,
+      "use_for": ["CrossZoom", "rpPullInZoom", "rpWarpSlide", "rpWhipSpin90"]
+    },
+    "apple_hig_glide": {
+      "cubic_bezier": [0.25, 0.90, 0.30, 1.0],
+      "ec_influence_in": 88,
+      "ec_influence_out": 22,
+      "use_for": ["rpAppleGlide", "rpHudSpecAndScramble", "rpBentoZDepthRig"]
+    },
+    "speed_ramp_velocity": {
+      "phases": [
+        {"name": "burst_in", "rate": 3.2, "pct_of_clip": 0.28},
+        {"name": "hero_hold", "rate": 0.35, "pct_of_clip": 0.48},
+        {"name": "snap_out", "rate": 2.56, "pct_of_clip": 0.24}
+      ],
+      "use_for": ["rpSpeedRampClip", "rpSpeedRampBridge"]
+    },
+    "motionkit_behaviors": {
+      "IN_ELASTIC": {"pre_scale_pct": 86, "overshoot_pct": 105, "settle_sec": 0.30},
+      "LOOP_BREATH": {"scale_min": 100, "scale_max": 106},
+      "OUT_SNAP": {"fade_sec": 0.16}
+    }
+  }
+}

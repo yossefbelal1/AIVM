@@ -1,0 +1,132 @@
+{
+  "schema_version": "2.6",
+  "video_path": "09_AI_Editor\\references\\pin_56KmemqP0\\ref.mp4",
+  "timing_source_of_truth": "rea_video",
+  "timing_confidence": "telemetry_locked",
+  "meta": {
+    "duration_sec": 5.83,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "aspect_ratio": "9:16",
+    "has_audio": true,
+    "shot_count": 2,
+    "avg_shot_duration_sec": 2.915,
+    "detected_bpm": 215.3,
+    "loudness_lufs": -14.0
+  },
+  "dominant_hex_palette": [
+    "#907C64",
+    "#0A0B0D",
+    "#28241D",
+    "#664D30",
+    "#E7C91B"
+  ],
+  "audio_telemetry": {
+    "detected_bpm": 215.3,
+    "loudness_lufs": -14.0,
+    "beat_times_ms": [
+      441,
+      720,
+      975,
+      1254,
+      1509,
+      1788,
+      2067,
+      2345,
+      2624,
+      2902,
+      3181,
+      3437,
+      3692,
+      3947
+    ],
+    "drop_times_ms": [
+      163,
+      1672,
+      3947
+    ],
+    "silence_drops_ms": [],
+    "per_shot_energy": {
+      "1": 0.059,
+      "2": 0.283
+    }
+  },
+  "event_sampling": {
+    "micro_fx_sheet": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\analysis\\PIN-56KmemqP0\\micro_fx_sheet.jpg",
+    "luma_peaks_ms": [],
+    "speed_ramp_shots": [
+      2
+    ]
+  },
+  "rea_info": {
+    "rea_exe": "C:\\Users\\NV LAP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\rea-video.EXE",
+    "status": "ok",
+    "returncode": 0,
+    "rea_audio_bpm": null
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "start_ms": 0,
+      "end_ms": 133,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "static",
+        "bg_dx_norm": -0.0,
+        "bg_dy_norm": -0.0,
+        "bg_scale_delta": 0.0,
+        "homography_inlier_ratio": 1.0,
+        "fg_motion_energy": 0.0,
+        "motion_speed_curve": {
+          "thirds_px_per_frame": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "speed_peak_ratio": 1.0,
+          "has_speed_ramp": false
+        },
+        "luma_spike_ratio": 1.0,
+        "peak_timestamp_ms": 66,
+        "mean_luma": 44.0,
+        "mean_saturation": 125.4,
+        "is_monochrome": false
+      }
+    },
+    {
+      "shot_id": 2,
+      "start_ms": 133,
+      "end_ms": 5800,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "push_in",
+        "bg_dx_norm": 0.0367,
+        "bg_dy_norm": 0.0294,
+        "bg_scale_delta": 0.0676,
+        "homography_inlier_ratio": 0.594,
+        "fg_motion_energy": 38.37,
+        "motion_speed_curve": {
+          "thirds_px_per_frame": [
+            0.94,
+            0.66,
+            5.48
+          ],
+          "speed_peak_ratio": 5.8,
+          "has_speed_ramp": true
+        },
+        "luma_spike_ratio": 1.13,
+        "peak_timestamp_ms": 4733,
+        "mean_luma": 123.9,
+        "mean_saturation": 102.4,
+        "is_monochrome": false
+      }
+    }
+  ],
+  "dense_shots_sheet": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\analysis\\PIN-56KmemqP0\\dense_shots_sheet.jpg",
+  "micro_fx_sheet": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\analysis\\PIN-56KmemqP0\\micro_fx_sheet.jpg"
+}

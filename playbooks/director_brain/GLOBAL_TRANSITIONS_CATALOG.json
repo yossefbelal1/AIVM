@@ -1,0 +1,1612 @@
+{
+  "schema_version": "3.0",
+  "total_transitions": 54,
+  "counts_by_level": {
+    "A_GLSL_SHADER": 34,
+    "B_EC_NATIVE": 14,
+    "C_AI_CV": 6
+  },
+  "style_packs": {
+    "KINETIC_AUTO": "High-momentum zoom, warp slide, and velocity-matched cuts for dynamic hardware & vehicles.",
+    "LUXURY_OPTICAL": "Warm film burns, screen light leaks, lens defocus, and subtle specular halation.",
+    "AI_CUTOUT_PORTAL": "IS-Net foreground isolation, Depth Anything V2 plane wipes, and giant glyph portals.",
+    "EDITORIAL_CLEAN": "Disciplined hard cuts, soft wind/perlin dissolves, Bento Z-depth rigs, and clean holds.",
+    "CYBER_TECH_RESTRAINED": "Controlled <=30% prism chromatic splits, 2F micro-flashes, posterize chop, restrained GlitchMemories.",
+    "VELOCITY_HYPER": "CrossZoom, WhipSpin, EchoSlide, LightStreaks, and Speed Ramp Bridges for beat drops."
+  },
+  "transitions": [
+    {
+      "id": "CrossWarp",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.CrossWarp",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "pan_right",
+        "pan_left",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        200,
+        300
+      ],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "CrossZoom",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.CrossZoom",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "zoom_in",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "zoom_in",
+        "static",
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        220,
+        320
+      ],
+      "style_pack": "VELOCITY_HYPER",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "DefocusBlur",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.DefocusBlur",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "zoom_out",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "static",
+        "any"
+      ],
+      "energy_band": "low",
+      "duration_ms_range": [
+        240,
+        340
+      ],
+      "style_pack": "LUXURY_OPTICAL",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "Directional",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.Directional",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "pan_right",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "pan_right",
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        180,
+        260
+      ],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "DirectionalEased",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.DirectionalEased",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "pan_right",
+        "pan_left",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        180,
+        260
+      ],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "DirectionalWarp",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.DirectionalWarp",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "pan_right",
+        "pan_left",
+        "orbit"
+      ],
+      "supported_entry_motion": [
+        "pan_right",
+        "pan_left",
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        200,
+        300
+      ],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "DisplacementMap",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.DisplacementMap",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        200,
+        300
+      ],
+      "style_pack": "CYBER_TECH_RESTRAINED",
+      "sfx_family": "ui_snap",
+      "visual_audited": true
+    },
+    {
+      "id": "Dreamy",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.Dreamy",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "static",
+        "any"
+      ],
+      "energy_band": "low",
+      "duration_ms_range": [
+        240,
+        340
+      ],
+      "style_pack": "LUXURY_OPTICAL",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "EchoSlide",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.EchoSlide",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "pan_right",
+        "pan_left",
+        "orbit"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        220,
+        320
+      ],
+      "style_pack": "VELOCITY_HYPER",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "FadeColor",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.FadeColor",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "static",
+        "any"
+      ],
+      "energy_band": "low",
+      "duration_ms_range": [
+        180,
+        260
+      ],
+      "style_pack": "EDITORIAL_CLEAN",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "FilmBurn",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.FilmBurn",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "zoom_in",
+        "pan_right",
+        "pan_left",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        240,
+        350
+      ],
+      "style_pack": "LUXURY_OPTICAL",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "FilmDissolve",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.FilmDissolve",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "static",
+        "any"
+      ],
+      "energy_band": "low",
+      "duration_ms_range": [
+        220,
+        320
+      ],
+      "style_pack": "LUXURY_OPTICAL",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "GlitchMemories",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.GlitchMemories",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        180,
+        250
+      ],
+      "style_pack": "CYBER_TECH_RESTRAINED",
+      "sfx_family": "snare_hit",
+      "visual_audited": true
+    },
+    {
+      "id": "LensPush",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.LensPush",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "zoom_in",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "zoom_in",
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        220,
+        320
+      ],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "sub_drop",
+      "visual_audited": true
+    },
+    {
+      "id": "LightRays",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.LightRays",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "zoom_in",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        240,
+        340
+      ],
+      "style_pack": "LUXURY_OPTICAL",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "LightStreaks",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.LightStreaks",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "pan_right",
+        "pan_left",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        200,
+        300
+      ],
+      "style_pack": "VELOCITY_HYPER",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "LightWipe",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.LightWipe",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "pan_right",
+        "pan_left",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        200,
+        300
+      ],
+      "style_pack": "LUXURY_OPTICAL",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "LumaWipe",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.LumaWipe",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "static",
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        220,
+        320
+      ],
+      "style_pack": "LUXURY_OPTICAL",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "Morph",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.Morph",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "orbit"
+      ],
+      "supported_entry_motion": [
+        "static",
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        240,
+        340
+      ],
+      "style_pack": "EDITORIAL_CLEAN",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "Overexposure",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.Overexposure",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "zoom_in",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        180,
+        240
+      ],
+      "style_pack": "LUXURY_OPTICAL",
+      "sfx_family": "sub_drop",
+      "visual_audited": true
+    },
+    {
+      "id": "PerlinDissolve",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.PerlinDissolve",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "static",
+        "any"
+      ],
+      "energy_band": "low",
+      "duration_ms_range": [
+        220,
+        320
+      ],
+      "style_pack": "EDITORIAL_CLEAN",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "PixelStretch",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.PixelStretch",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "pan_right",
+        "pan_left",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        180,
+        280
+      ],
+      "style_pack": "CYBER_TECH_RESTRAINED",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "SimpleZoom",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.SimpleZoom",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "zoom_in",
+        "static"
+      ],
+      "supported_entry_motion": [
+        "zoom_in",
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        200,
+        280
+      ],
+      "style_pack": "VELOCITY_HYPER",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "SimpleZoomOut",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.SimpleZoomOut",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "zoom_out",
+        "static"
+      ],
+      "supported_entry_motion": [
+        "zoom_out",
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        200,
+        280
+      ],
+      "style_pack": "EDITORIAL_CLEAN",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "SlashSplit",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.SlashSplit",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "pan_right",
+        "pan_left",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        180,
+        260
+      ],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "snare_hit",
+      "visual_audited": true
+    },
+    {
+      "id": "SplitDiopter",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.SplitDiopter",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "static",
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        220,
+        300
+      ],
+      "style_pack": "EDITORIAL_CLEAN",
+      "sfx_family": "ui_snap",
+      "visual_audited": true
+    },
+    {
+      "id": "SplitSlideInHorizontal",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.SplitSlideInHorizontal",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        200,
+        280
+      ],
+      "style_pack": "EDITORIAL_CLEAN",
+      "sfx_family": "ui_snap",
+      "visual_audited": true
+    },
+    {
+      "id": "SplitSlideInOutHorizontal",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.SplitSlideInOutHorizontal",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        200,
+        280
+      ],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "SplitSlideOutHorizontal",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.SplitSlideOutHorizontal",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        200,
+        280
+      ],
+      "style_pack": "EDITORIAL_CLEAN",
+      "sfx_family": "ui_snap",
+      "visual_audited": true
+    },
+    {
+      "id": "Squeeze",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.Squeeze",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "pan_right",
+        "pan_left"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        180,
+        260
+      ],
+      "style_pack": "VELOCITY_HYPER",
+      "sfx_family": "snare_hit",
+      "visual_audited": true
+    },
+    {
+      "id": "StretchSlide",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.StretchSlide",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "pan_right",
+        "pan_left",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        200,
+        300
+      ],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "TangentMotionBlur",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.TangentMotionBlur",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "orbit",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        200,
+        300
+      ],
+      "style_pack": "VELOCITY_HYPER",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "WhipSpin",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.WhipSpin",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "orbit",
+        "pan_right",
+        "pan_left",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        200,
+        280
+      ],
+      "style_pack": "VELOCITY_HYPER",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "Wind",
+      "level": "A_GLSL_SHADER",
+      "engine": "gl_shaders",
+      "module": "gl_shader_transitions.Wind",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "pan_right",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "low",
+      "duration_ms_range": [
+        220,
+        320
+      ],
+      "style_pack": "EDITORIAL_CLEAN",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "rpHardCutClean",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpHardCutClean",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        0,
+        0
+      ],
+      "style_pack": "EDITORIAL_CLEAN",
+      "sfx_family": "click",
+      "visual_audited": true
+    },
+    {
+      "id": "rpPullInZoom",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpPullInZoom",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "zoom_in",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "zoom_in",
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        200,
+        300
+      ],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "rpPullOutSnap",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpPullOutSnap",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "zoom_out",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "zoom_out",
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        200,
+        300
+      ],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "rpWarpSlide_right",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpWarpSlide",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "pan_right",
+        "static"
+      ],
+      "supported_entry_motion": [
+        "pan_right",
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        180,
+        260
+      ],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "rpWarpSlide_left",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpWarpSlide",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "pan_left",
+        "static"
+      ],
+      "supported_entry_motion": [
+        "pan_left",
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        180,
+        260
+      ],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "rpWhipSpin90",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpWhipSpin90",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "orbit",
+        "pan_right",
+        "pan_left"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        200,
+        280
+      ],
+      "style_pack": "VELOCITY_HYPER",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "rpOpticalLightLeak",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpOpticalLightLeak",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "pan_right",
+        "pan_left",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        240,
+        350
+      ],
+      "style_pack": "LUXURY_OPTICAL",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "rpHalationBloomWipe",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpHalationBloomWipe",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "zoom_in",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        180,
+        260
+      ],
+      "style_pack": "LUXURY_OPTICAL",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "rpMicroFlash2F",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpMicroFlash2F",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "zoom_in",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        67,
+        80
+      ],
+      "style_pack": "CYBER_TECH_RESTRAINED",
+      "sfx_family": "snare_hit",
+      "visual_audited": true
+    },
+    {
+      "id": "rpLensBlurDissolve",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpLensBlurDissolve",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "zoom_out",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "static",
+        "any"
+      ],
+      "energy_band": "low",
+      "duration_ms_range": [
+        240,
+        340
+      ],
+      "style_pack": "LUXURY_OPTICAL",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "rpLumaFade",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpLumaFade",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "static",
+        "any"
+      ],
+      "energy_band": "low",
+      "duration_ms_range": [
+        220,
+        320
+      ],
+      "style_pack": "EDITORIAL_CLEAN",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "rpBentoZDepthRig",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpBentoZDepthRig",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "static",
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        300,
+        500
+      ],
+      "style_pack": "EDITORIAL_CLEAN",
+      "sfx_family": "ui_snap",
+      "visual_audited": true
+    },
+    {
+      "id": "rpPosterizeChopBeat",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpPosterizeChopBeat",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "handheld",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        200,
+        320
+      ],
+      "style_pack": "CYBER_TECH_RESTRAINED",
+      "sfx_family": "snare_hit",
+      "visual_audited": true
+    },
+    {
+      "id": "rpSeamlessLoopBridge",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "rpSeamlessLoopBridge",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "orbit",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "low",
+      "duration_ms_range": [
+        200,
+        300
+      ],
+      "style_pack": "EDITORIAL_CLEAN",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "cutout-reveal",
+      "level": "C_AI_CV",
+      "engine": "visual_fx",
+      "module": "visual_fx.cutout_foreground_reveal",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "pan_right",
+        "pan_left",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        280,
+        420
+      ],
+      "style_pack": "AI_CUTOUT_PORTAL",
+      "sfx_family": "sub_drop",
+      "visual_audited": true
+    },
+    {
+      "id": "portal-wipe",
+      "level": "C_AI_CV",
+      "engine": "visual_fx",
+      "module": "visual_fx.portal_mask_wipe",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "zoom_in",
+        "static",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        280,
+        400
+      ],
+      "style_pack": "AI_CUTOUT_PORTAL",
+      "sfx_family": "sub_drop",
+      "visual_audited": true
+    },
+    {
+      "id": "depth-wipe",
+      "level": "C_AI_CV",
+      "engine": "visual_fx",
+      "module": "visual_fx.depth_plane_wipe",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "push_in",
+        "static",
+        "pan_right",
+        "pan_left",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "medium",
+      "duration_ms_range": [
+        260,
+        380
+      ],
+      "style_pack": "AI_CUTOUT_PORTAL",
+      "sfx_family": "light_swell",
+      "visual_audited": true
+    },
+    {
+      "id": "prism-chroma",
+      "level": "C_AI_CV",
+      "engine": "visual_fx",
+      "module": "visual_fx.prism_chromatic_transition",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "zoom_in",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        200,
+        300
+      ],
+      "style_pack": "CYBER_TECH_RESTRAINED",
+      "sfx_family": "snare_hit",
+      "visual_audited": true
+    },
+    {
+      "id": "speed-bridge",
+      "level": "C_AI_CV",
+      "engine": "visual_fx",
+      "module": "visual_fx.speed_ramp_bridge",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "zoom_in",
+        "pan_right",
+        "pan_left",
+        "static"
+      ],
+      "supported_entry_motion": [
+        "zoom_in",
+        "static",
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        280,
+        440
+      ],
+      "style_pack": "VELOCITY_HYPER",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "outline-glow-iso",
+      "level": "C_AI_CV",
+      "engine": "visual_fx",
+      "module": "visual_fx.outline_glow_general",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video",
+        "video_to_photo",
+        "photo_to_photo"
+      ],
+      "supported_exit_motion": [
+        "static",
+        "orbit",
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "high",
+      "duration_ms_range": [
+        250,
+        400
+      ],
+      "style_pack": "AI_CUTOUT_PORTAL",
+      "sfx_family": "sub_drop",
+      "visual_audited": true
+    },
+    {
+      "id": "ObjectAnchoredMatchCut",
+      "canonical_id": "fx.transition.object_anchored_match_cut",
+      "level": "C_AI_CV",
+      "engine": "effectcraft",
+      "module": "visual_fx.object_anchored_match_cut",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "requires_shared_object": true,
+      "energy_band": "high",
+      "duration_ms_range": [
+        280,
+        420
+      ],
+      "style_pack": "AI_CUTOUT_PORTAL",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "FlashCutoutTransition",
+      "canonical_id": "fx.transition.flash_cutout_strobe",
+      "level": "C_AI_CV",
+      "engine": "effectcraft",
+      "module": "visual_fx.flash_cutout_transition",
+      "media_compatibility": [
+        "video_to_video",
+        "photo_to_video"
+      ],
+      "supported_exit_motion": [
+        "any"
+      ],
+      "supported_entry_motion": [
+        "any"
+      ],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [
+        450,
+        900
+      ],
+      "style_pack": "VELOCITY_HYPER",
+      "sfx_family": "flash_whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "VelocityBeatPulse",
+      "canonical_id": "fx.time.velocity_beat_pulse",
+      "level": "C_AI_CV",
+      "engine": "effectcraft",
+      "module": "visual_fx.velocity_beat_pulse",
+      "media_compatibility": ["video_to_video"],
+      "supported_exit_motion": ["any"],
+      "supported_entry_motion": ["any"],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [280, 420],
+      "style_pack": "VELOCITY_HYPER",
+      "sfx_family": "whoosh",
+      "visual_audited": true
+    },
+    {
+      "id": "VelocityPumpZoomShake",
+      "canonical_id": "fx.time.velocity_pump_zoom_shake",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "visual_fx.velocity_pump_zoom_shake",
+      "media_compatibility": ["video_to_video", "photo_to_video"],
+      "supported_exit_motion": ["any"],
+      "supported_entry_motion": ["any"],
+      "energy_band": "high",
+      "duration_ms_range": [200, 320],
+      "style_pack": "KINETIC_AUTO",
+      "sfx_family": "sub_drop",
+      "visual_audited": true
+    },
+    {
+      "id": "VelocityGhostFreeze",
+      "canonical_id": "fx.time.velocity_ghost_freeze",
+      "level": "B_EC_NATIVE",
+      "engine": "effectcraft",
+      "module": "visual_fx.velocity_ghost_freeze",
+      "media_compatibility": ["video_to_video"],
+      "supported_exit_motion": ["any"],
+      "supported_entry_motion": ["any"],
+      "energy_band": "high",
+      "duration_ms_range": [220, 360],
+      "style_pack": "CYBER_TECH_RESTRAINED",
+      "sfx_family": "snare_hit",
+      "visual_audited": true
+    },
+    {
+      "id": "VelocityWhipRampChain",
+      "canonical_id": "fx.time.velocity_whip_ramp_chain",
+      "level": "C_AI_CV",
+      "engine": "effectcraft",
+      "module": "visual_fx.velocity_whip_ramp_chain",
+      "media_compatibility": ["video_to_video"],
+      "supported_exit_motion": ["any"],
+      "supported_entry_motion": ["any"],
+      "energy_band": "beat_drop",
+      "duration_ms_range": [320, 480],
+      "style_pack": "VELOCITY_HYPER",
+      "sfx_family": "whoosh",
+      "visual_audited": false
+    }
+  ]
+}

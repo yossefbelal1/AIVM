@@ -1,0 +1,46 @@
+{
+  "done_urls": {
+    "https://pin.it/13QAG5FC3": {
+      "url": "https://pin.it/13QAG5FC3",
+      "status": "ok_video",
+      "file": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_001_ce66401e.mp4",
+      "hash16": "ce66401ec2a402e9",
+      "video_url": "https://v1.pinimg.com/videos/iht/expMp4/6f/b1/b6/6fb1b6831718d990827223fbafec1ab9_720w.mp4"
+    },
+    "https://pin.it/4lQbl0KaK": {
+      "url": "https://pin.it/4lQbl0KaK",
+      "status": "ok_video",
+      "file": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_002_d900a9fe.mp4",
+      "hash16": "d900a9fe6ae5ebbf",
+      "video_url": "https://v1.pinimg.com/videos/iht/720p/5f/44/7c/5f447c35b4720eb077e836771607409c.mp4"
+    },
+    "https://pin.it/4Xd50CWjz": {
+      "url": "https://pin.it/4Xd50CWjz",
+      "status": "ok_video",
+      "file": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_003_50e198c6.mp4",
+      "hash16": "50e198c67c73de07",
+      "video_url": "https://v1.pinimg.com/videos/iht/av1Mp4-control-v4/2b/f8/0e/2bf80e9601413ce1ec266c6b1947c2c7_720w.mp4"
+    },
+    "https://pin.it/7BzKtfSPZ": {
+      "url": "https://pin.it/7BzKtfSPZ",
+      "status": "ok_video",
+      "file": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_004_08ec950b.mp4",
+      "hash16": "08ec950b52dfdbc1",
+      "video_url": "https://v1.pinimg.com/videos/iht/expMp4/c5/45/c8/c545c805df63463bace94badfd93c6a0_720w.mp4"
+    },
+    "https://pin.it/5MppxUGU7": {
+      "url": "https://pin.it/5MppxUGU7",
+      "status": "ok_video",
+      "file": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_005_22a410c9.mp4",
+      "hash16": "22a410c931c0db4c",
+      "video_url": "https://v1.pinimg.com/videos/iht/expMp4/0d/09/08/0d09080111c15d2fff3047cb8fb140ae_720w.mp4"
+    }
+  },
+  "seen_hashes": {
+    "ce66401ec2a402e9": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_001_ce66401e.mp4",
+    "d900a9fe6ae5ebbf": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_002_d900a9fe.mp4",
+    "50e198c67c73de07": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_003_50e198c6.mp4",
+    "08ec950b52dfdbc1": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_004_08ec950b.mp4",
+    "22a410c931c0db4c": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_005_22a410c9.mp4"
+  }
+}

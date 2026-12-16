@@ -1,0 +1,176 @@
+{
+  "schema_version": "2.0",
+  "project_agnostic": true,
+  "meta": {
+    "source_video": "09_AI_Editor\\references\\pin_56KmemqP0\\ref.mp4",
+    "duration_sec": 5.83,
+    "aspect_ratio": "9:16",
+    "detected_bpm": 215.3,
+    "avg_shot_duration_sec": 2.915,
+    "overall_genre_archetype": "Calm Editorial Hold",
+    "timing_confidence": "telemetry_locked"
+  },
+  "global_style_dna": {
+    "hook_blueprint": {
+      "first_shot_duration_ms": 133,
+      "pattern_interrupt_every_sec": 2.915,
+      "seamless_loop_used": false
+    },
+    "color_and_texture": {
+      "dominant_hex_palette": [
+        "#907C64",
+        "#0A0B0D",
+        "#28241D",
+        "#664D30",
+        "#E7C91B"
+      ],
+      "monochrome_opening": false
+    },
+    "audio_engineering": {
+      "loudness_lufs": -14.0,
+      "beat_drops_ms": [
+        163,
+        1672,
+        3947
+      ],
+      "silence_drops_ms": []
+    }
+  },
+  "shot_by_shot_timeline": [
+    {
+      "shot_id": 1,
+      "start_ms": 0,
+      "end_ms": 133,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static",
+        "homography_inlier_ratio": 1.0,
+        "fg_motion_energy": 0.0,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.hook.pre_hook_micro_cut"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary aligned with beat drop"
+      },
+      "audio_events_in_shot": [
+        {
+          "timestamp_ms": 133,
+          "layer": "MUSIC_BEAT",
+          "sound_type": "beat_drop_impact",
+          "mixing_note": "shot_boundary_locked"
+        }
+      ]
+    },
+    {
+      "shot_id": 2,
+      "start_ms": 133,
+      "end_ms": 5800,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.594,
+        "fg_motion_energy": 38.37,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.time.speed_ramp",
+        "fx.ui.finale_brand_lock"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    }
+  ],
+  "reusable_effects_catalog": [
+    {
+      "canonical_effect_id": "fx.hook.pre_hook_micro_cut",
+      "category": "HOOK",
+      "execution_path": "CODE_READY",
+      "is_hero_effect": false,
+      "observed_in_shots": [
+        1
+      ],
+      "generic_recreation_recipe": "0.3-0.7s teaser peak-outcome frame before the main sequence."
+    },
+    {
+      "canonical_effect_id": "fx.transition.hard_cut_beat",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "is_hero_effect": false,
+      "observed_in_shots": [
+        1,
+        2
+      ],
+      "generic_recreation_recipe": "Clean frame-accurate cut locked directly onto audio beat/transient."
+    },
+    {
+      "canonical_effect_id": "fx.camera.breath_push",
+      "category": "CAMERA",
+      "execution_path": "CODE_READY",
+      "is_hero_effect": false,
+      "observed_in_shots": [
+        2
+      ],
+      "generic_recreation_recipe": "Smooth continuous slow digital scale push-in (1.00 -> 1.08) simulating motorized slider."
+    },
+    {
+      "canonical_effect_id": "fx.time.speed_ramp",
+      "category": "SPEED_VFX",
+      "execution_path": "CODE_READY",
+      "is_hero_effect": true,
+      "observed_in_shots": [
+        2
+      ],
+      "generic_recreation_recipe": "Variable time-remap curve (e.g. fast 2.4x -> slow 0.5x) with motion blur."
+    },
+    {
+      "canonical_effect_id": "fx.ui.finale_brand_lock",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "is_hero_effect": false,
+      "observed_in_shots": [
+        2
+      ],
+      "generic_recreation_recipe": "Clean darkened outro lockup with logo, hairline rule, CTA, and contact details."
+    },
+    {
+      "canonical_effect_id": "fx.audio.beat_locked_mix",
+      "category": "SOUND_DESIGN",
+      "execution_path": "CODE_READY",
+      "is_hero_effect": false,
+      "observed_in_shots": [
+        1
+      ],
+      "generic_recreation_recipe": "3-layer normalized mix (-15 LUFS, <=-1.5 dBTP) with cuts locked to beat drops."
+    }
+  ],
+  "production_requirements": {
+    "code_ready_effects": [
+      "fx.hook.pre_hook_micro_cut",
+      "fx.transition.hard_cut_beat",
+      "fx.camera.breath_push",
+      "fx.time.speed_ramp",
+      "fx.ui.finale_brand_lock",
+      "fx.audio.beat_locked_mix"
+    ],
+    "cv_models_needed": [],
+    "physical_shoot_requirements": []
+  },
+  "schema_validation": {
+    "valid": true,
+    "timestamps_locked": true,
+    "rejected_unknown_ids": [],
+    "validated_catalog_count": 6,
+    "hero_effects_count": 1
+  }
+}

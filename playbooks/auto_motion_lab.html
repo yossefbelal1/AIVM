@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auto Style & Motion Lab (2026 Apple-Grade Interactive Workbench)</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Lalezar"; src: url("../00_Brand/fonts/Lalezar-Regular.ttf") format("truetype"); }
+      @font-face { font-family: "Alexandria"; src: url("../00_Brand/fonts/Alexandria.ttf") format("truetype"); font-weight: 100 900; }
+      @font-face { font-family: "PlexBold"; src: url("../00_Brand/fonts/IBMPlexSansArabic-Bold.ttf") format("truetype"); }
+      @font-face { font-family: "PlexSemi"; src: url("../00_Brand/fonts/IBMPlexSansArabic-SemiBold.ttf") format("truetype"); }
+
+      :root {
+        --bg: #121417;
+        --panel: #1c1f24;
+        --burg: #2b2e33;
+        --accent: #e83e1e;
+        --rose: #f59e0b;
+        --cream: #e5e7eb;
+        --white: #ffffff;
+        --border: rgba(255, 255, 255, 0.14);
+      }
+
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        background: var(--bg);
+        color: var(--white);
+        font-family: "Alexandria", system-ui, sans-serif;
+        min-height: 100vh;
+        padding: 24px 28px 60px;
+      }
+
+      .grain-layer {
+        position: fixed; inset: 0; pointer-events: none; z-index: 90; opacity: 0.05;
+        background-image: radial-gradient(rgba(255,255,255,0.45) 1px, transparent 0);
+        background-size: 3px 3px;
+      }
+
+      header {
+        display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+        gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 18px; margin-bottom: 22px;
+      }
+      .brand-head { display: flex; align-items: center; gap: 14px; }
+      .brand-head img { height: 42px; }
+      .brand-head h1 { font-size: 22px; font-weight: 800; }
+      .brand-head p { font-size: 13px; color: var(--cream); opacity: 0.8; margin-top: 2px; }
+
+      .btn {
+        background: var(--accent); color: var(--white); border: none; border-radius: 10px;
+        padding: 10px 18px; font-family: "Alexandria", sans-serif; font-weight: 700; font-size: 13px;
+        cursor: pointer; transition: transform 0.16s ease, background 0.16s ease;
+      }
+      .btn:hover { background: var(--rose); transform: translateY(-1px); }
+      .btn.secondary { background: rgba(255,255,255,0.08); border: 1px solid var(--border); }
+
+      .controls-grid {
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px; margin-bottom: 26px;
+      }
+      .ctrl-box {
+        background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 14px;
+      }
+      .ctrl-box h3 { font-size: 12px; color: var(--rose); margin-bottom: 10px; letter-spacing: 0.4px; }
+      .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+      .pill {
+        background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: var(--cream);
+        padding: 6px 12px; border-radius: 999px; font-size: 12px; cursor: pointer;
+        font-family: "PlexSemi", sans-serif;
+      }
+      .pill.active { background: var(--accent); border-color: var(--rose); color: var(--white); font-weight: 700; }
+
+      .stage-grid {
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px; margin-bottom: 34px;
+      }
+      .card-lab {
+        background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 16px;
+        display: flex; flex-direction: column; gap: 12px;
+      }
+      .card-top { display: flex; justify-content: space-between; align-items: center; }
+      .card-top h2 { font-size: 15px; font-weight: 800; }
+      .tag { font-size: 11px; color: var(--cream); background: rgba(180,52,67,0.22); border: 1px solid rgba(239,91,108,0.4); padding: 3px 9px; border-radius: 999px; }
+
+      .phone-stage {
+        position: relative; width: 100%; aspect-ratio: 9 / 16; max-height: 440px;
+        margin: 0 auto; border-radius: 16px; overflow: hidden;
+        background: #11090b; border: 1px solid rgba(255,255,255,0.12);
+      }
+      .stage-bg-glow {
+        position: absolute; inset: 0; pointer-events: none; transition: opacity 0.25s;
+        background: radial-gradient(circle at 50% 42%, rgba(80,28,32,0.85) 0%, rgba(17,9,11,0.96) 76%);
+      }
+      .stage-media {
+        position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      }
+      .stage-overlay-text {
+        position: absolute; left: 16px; right: 16px; text-align: center; pointer-events: none; z-index: 10;
+      }
+
+      /* Demo 1: Pre-hook Noir -> Crimson */
+      .demo-1-title { top: 44%; font-size: 46px; font-family: "Lalezar", sans-serif; color: var(--white); text-shadow: 0 10px 26px rgba(0,0,0,0.9); }
+
+      /* Demo 2: Liquid Glass Card */
+      .glass-panel {
+        position: absolute; left: 22px; right: 22px; bottom: 52px; padding: 14px 16px; z-index: 12;
+        border-radius: 18px; transition: all 0.25s ease;
+      }
+      .style-glass .glass-panel {
+        background: linear-gradient(135deg, rgba(80,28,32,0.58), rgba(17,9,11,0.72));
+        backdrop-filter: blur(18px) saturate(140%);
+        border: 1.5px solid rgba(255,255,255,0.28);
+        box-shadow: 0 18px 40px rgba(0,0,0,0.55);
+      }
+      .style-litedge .glass-panel {
+        background: rgba(17,9,11,0.86);
+        border: 1px solid rgba(239,91,108,0.65);
+        box-shadow: 0 0 24px rgba(180,52,67,0.35);
+      }
+      .style-bare .glass-panel {
+        background: transparent; border: none; box-shadow: none;
+        text-shadow: 0 8px 20px rgba(0,0,0,0.95);
+      }
+
+      /* Demo 3: 3-Col Bento (Sub-480p safe!) */
+      .bento-3 { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3px; background: rgba(255,255,255,0.18); }
+      .bento-col { position: relative; overflow: hidden; background: #160d0f; }
+      .bento-col img, .bento-col video { width: 100%; height: 100%; object-fit: cover; }
+
+      /* Demo 4: Photo Beat-Burst Stack */
+      .polaroid-stack img {
+        position: absolute; width: 74%; left: 13%; top: 18%; aspect-ratio: 3/4; object-fit: cover;
+        border-radius: 14px; border: 2px solid rgba(255,255,255,0.24); box-shadow: 0 24px 48px rgba(0,0,0,0.75);
+      }
+
+      .inventory-section {
+        background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 20px;
+      }
+      .inventory-section h2 { font-size: 18px; margin-bottom: 12px; }
+      .tier-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 12px; }
+      .tier-card {
+        background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+      }
+      .tier-card h4 { color: var(--rose); font-size: 14px; margin-bottom: 6px; }
+      .tier-card p { font-size: 12px; line-height: 1.65; color: var(--cream); opacity: 0.9; }
+      code { background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 5px; font-size: 11px; direction: ltr; display: inline-block; }
+    </style>
+  </head>
+  <body class="style-glass">
+    <div id="grain" class="grain-layer"></div>
+    <header>
+      <div class="brand-head">
+        <img src="../03_Production/hyperframes/reel_03_afro_house/assets/logo/logo_white_transparent.png" alt="RP." />
+        <div>
+          <h1>RP. Style & Motion Lab — 2026 Workbench</h1>
+          <p id="active-summary">Palette: Crimson Rose · Surface: Grain Matte · Frame: Liquid Glass · Font: Lalezar + Alexandria</p>
+        </div>
+      </div>
+      <div style="display:flex; gap:10px;">
+        <button class="btn secondary" onclick="replayAll()">إعادة تشغيل الحركات ↻</button>
+        <button class="btn" onclick="copySpec()">نسخ إعدادات الذوق 📋</button>
+      </div>
+    </header>
+
+    <section class="controls-grid">
+      <div class="ctrl-box">
+        <h3>1. باليت الإضاءة (RP Strict 2-Color)</h3>
+        <div class="pills" id="palette-pills">
+          <button class="pill active" onclick="setAccent('#b43443','#ef5b6c','Crimson Rose', this)">Crimson Rose</button>
+          <button class="pill" onclick="setAccent('#501c20','#b43443','Deep Burgundy', this)">Deep Burgundy</button>
+          <button class="pill" onclick="setAccent('#9e2a38','#f5ede4','Warm Espresso', this)">Warm Espresso</button>
+        </div>
+      </div>
+      <div class="ctrl-box">
+        <h3>2. خامة الخلفية (2026 Tactile Surface)</h3>
+        <div class="pills">
+          <button class="pill active" onclick="setSurface('grain', this)">Film Grain Matte</button>
+          <button class="pill" onclick="setSurface('glow', this)">Center Radial Glow</button>
+          <button class="pill" onclick="setSurface('flat', this)">Clean Flat Noir</button>
+        </div>
+      </div>
+      <div class="ctrl-box">
+        <h3>3. أسلوب البطاقات (Card / Glass)</h3>
+        <div class="pills">
+          <button class="pill active" onclick="setCard('style-glass', 'Liquid Glass', this)">Liquid Glass (2026)</button>
+          <button class="pill" onclick="setCard('style-litedge', 'Lit Crimson Edge', this)">Lit Crimson Edge</button>
+          <button class="pill" onclick="setCard('style-bare', 'Bare Sculpted Type', this)">Bare Sculpted Type</button>
+        </div>
+      </div>
+      <div class="ctrl-box">
+        <h3>4. الخط العربي (Arabic Typography)</h3>
+        <div class="pills">
+          <button class="pill active" onclick="setFont('Alexandria', 'Lalezar + Alexandria', this)">Lalezar + Alexandria</button>
+          <button class="pill" onclick="setFont('PlexBold', 'IBM Plex Sans Arabic', this)">IBM Plex Arabic</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="stage-grid">
+      <!-- Lab 1: 0.5s Noir->Crimson Pre-Hook + 3D Depth -->
+      <div class="card-lab">
+        <div class="card-top">
+          <h2>1. Pre-Hook + عمق ثلاثي الأبعاد</h2>
+          <span class="tag">Tier 1 HD + RVM</span>
+        </div>
+        <div class="phone-stage" id="lab-1">
+          <div class="stage-bg-glow"></div>
+          <img class="stage-media" src="../02_Raw_Footage/photo_12_2026-12-02_00-26-12.jpg" id="l1-img" alt="Portal" />
+          <div class="stage-overlay-text demo-1-title" id="l1-txt">RP.</div>
+        </div>
+      </div>
+
+      <!-- Lab 2: 2026 Liquid Glass & Material Truth Card -->
+      <div class="card-lab">
+        <div class="card-top">
+          <h2>2. كارت Liquid Glass (أصول متكاملة)</h2>
+          <span class="tag">2026 Tactile UI</span>
+        </div>
+        <div class="phone-stage" id="lab-2">
+          <div class="stage-bg-glow"></div>
+          <img class="stage-media" src="../02_Raw_Footage/photo_80_2026-12-02_00-25-54.jpg" id="l2-img" alt="Takeaway Cup" />
+          <div class="glass-panel" id="l2-card">
+            <div style="font-size:18px; font-weight:900; color:var(--white);" class="dyn-font">قهوتك في مشوارك</div>
+            <div style="font-size:12px; color:var(--cream); margin-top:4px;">أكواب RP المثلجة · دمياط الجديدة</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lab 3: Sub-480p Bento Shutters Safe Slots -->
+      <div class="card-lab">
+        <div class="card-top">
+          <h2>3. أعمدة Bento (تفعيل الـ 464×848)</h2>
+          <span class="tag">360px Safe Width</span>
+        </div>
+        <div class="phone-stage" id="lab-3">
+          <div class="bento-3">
+            <div class="bento-col" id="b-c1"><img src="../02_Raw_Footage/photo_1_2026-12-02_00-25-53.jpg" alt="Xbox" /></div>
+            <div class="bento-col" id="b-c2"><img src="../02_Raw_Footage/photo_33_2026-12-02_00-25-54.jpg" alt="Birthday VIP" /></div>
+            <div class="bento-col" id="b-c3"><img src="../02_Raw_Footage/photo_22_2026-12-02_00-26-13.jpg" alt="Drift" /></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lab 4: 960x1280 Photo Beat-Burst Stack -->
+      <div class="card-lab">
+        <div class="card-top">
+          <h2>4. ستاك صور سريع بالإيقاع</h2>
+          <span class="tag">117 Raw Photos</span>
+        </div>
+        <div class="phone-stage polaroid-stack" id="lab-4">
+          <div class="stage-bg-glow"></div>
+          <img src="../02_Raw_Footage/photo_12_2026-12-02_00-25-53.jpg" id="p-1" alt="Croissant" />
+          <img src="../02_Raw_Footage/photo_41_2026-12-02_00-25-54.jpg" id="p-2" alt="Red Velvet" />
+          <img src="../02_Raw_Footage/photo_42_2026-12-02_00-25-54.jpg" id="p-3" alt="Tiramisu" />
+        </div>
+      </div>
+    </section>
+
+    <section class="inventory-section">
+      <h2>خريطة استغلال الـ 198 أصلًا كاملًا (`clean_segments_index.json`)</h2>
+      <div class="tier-grid">
+        <div class="tier-card">
+          <h4>Tier 1 · مقاطع HD النظيفة + الكنوز المفتوحة</h4>
+          <p>تشمل <code>25</code> مقطعًا بدقة <code>1080×1920</code> جاهزة في <code>_cache_graded/hd_1080x1920/</code>، بينها اللقطات النظيفة المستخلصة من <code>DbTvEakM7mb</code> و<code>Da-00gdsEON</code> و<code>DUdV8APDKFM</code> (الممر الأحمر، بار Our Values، الباريستا، FC26، أونو، واللوجو المضيء).</p>
+        </div>
+        <div class="tier-card">
+          <h4>Tier 2 · 35 مقطعًا 464×848 (قاعدة Bento Safe)</h4>
+          <p>الواجهة من الشارع، السلم، Xbox Series S، المانجو، وعيد الميلاد محكومة بالعرض داخل نوافذ <code>≤ 460px</code> (<code>_cache_graded/bento_360x640/</code>) فتظهر حادة 100% بدون تكبير مشوّه.</p>
+        </div>
+        <div class="tier-card">
+          <h4>Tier 3 · 117 صورة عالية الدقة (960×1280)</h4>
+          <p>مقسمة لـ 8 باقات: <code>takeaway_car</code>، <code>red_velvet</code>، <code>tiramisu_qr</code>، <code>croissant_breakfast</code>، <code>eclair_cappuccino</code>، <code>xbox_gaming</code>، <code>birthday_vip</code>، <code>portal_and_interior</code> جاهزة لـ Photo Beat-Burst.</p>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const state = { palette: "Crimson Rose", surface: "Grain Matte", card: "Liquid Glass", font: "Lalezar + Alexandria" };
+      function syncSummary() {
+        document.getElementById("active-summary").textContent =
+          `Palette: ${state.palette} · Surface: ${state.surface} · Frame: ${state.card} · Font: ${state.font}`;
+      }
+      function markActive(btn) {
+        btn.parentElement.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+      }
+      function setAccent(accent, rose, label, btn) {
+        document.documentElement.style.setProperty("--accent", accent);
+        document.documentElement.style.setProperty("--rose", rose);
+        state.palette = label; markActive(btn); syncSummary();
+      }
+      function setSurface(mode, btn) {
+        document.getElementById("grain").style.opacity = mode === "grain" ? "0.065" : "0.0";
+        document.querySelectorAll(".stage-bg-glow").forEach(g => g.style.opacity = mode === "flat" ? "0.2" : "1.0");
+        state.surface = btn.textContent; markActive(btn); syncSummary();
+      }
+      function setCard(cls, label, btn) {
+        document.body.className = cls;
+        state.card = label; markActive(btn); syncSummary();
+      }
+      function setFont(fam, label, btn) {
+        document.querySelectorAll(".dyn-font").forEach(el => el.style.fontFamily = `"${fam}", sans-serif`);
+        state.font = label; markActive(btn); syncSummary();
+      }
+
+      let master = null;
+      function replayAll() {
+        if (master) master.kill();
+        master = gsap.timeline({ repeat: -1, repeatDelay: 0.7 });
+        master
+          .fromTo("#l1-img", { filter: "grayscale(100%) contrast(1.2)", scale: 1.0 }, { filter: "grayscale(0%) contrast(1.08)", scale: 1.12, duration: 1.6, ease: "expo.out" }, 0)
+          .fromTo("#l1-txt", { opacity: 0, scale: 0.65, filter: "blur(10px)" }, { opacity: 0.95, scale: 1.0, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.5)" }, 0.35)
+          .fromTo("#l2-card", { opacity: 0, y: 40, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 0.15)
+          .fromTo("#b-c1", { clipPath: "inset(0 0 100% 0)", y: -40 }, { clipPath: "inset(0 0 0% 0)", y: 0, duration: 0.45, ease: "expo.out" }, 0.1)
+          .fromTo("#b-c2", { clipPath: "inset(100% 0 0 0)", y: 40 }, { clipPath: "inset(0% 0 0 0)", y: 0, duration: 0.45, ease: "expo.out" }, 0.22)
+          .fromTo("#b-c3", { clipPath: "inset(0 0 100% 0)", y: -40 }, { clipPath: "inset(0 0 0% 0)", y: 0, duration: 0.45, ease: "expo.out" }, 0.34)
+          .fromTo("#p-1", { opacity: 0, scale: 1.2, rotation: -8 }, { opacity: 1, scale: 1.0, rotation: -4, duration: 0.32, ease: "back.out(1.4)" }, 0.1)
+          .fromTo("#p-2", { opacity: 0, scale: 1.2, rotation: 8 }, { opacity: 1, scale: 1.0, rotation: 3, duration: 0.32, ease: "back.out(1.4)" }, 0.65)
+          .fromTo("#p-3", { opacity: 0, scale: 1.2, rotation: -6 }, { opacity: 1, scale: 1.0, rotation: -1, duration: 0.32, ease: "back.out(1.4)" }, 1.2);
+      }
+      function copySpec() {
+        const text = `RP Motion Lab Pick -> ${document.getElementById("active-summary").textContent}`;
+        navigator.clipboard?.writeText(text);
+        alert("تم نسخ المواصفات:\n" + text);
+      }
+      replayAll();
+    </script>
+  </body>
+</html>

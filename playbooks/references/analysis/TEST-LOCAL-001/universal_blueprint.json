@@ -1,0 +1,682 @@
+{
+  "schema_version": "2.0",
+  "project_agnostic": true,
+  "meta": {
+    "source_video": "04_Rendered\\reels\\AUTO_ComingSoon_15s.mp4",
+    "duration_sec": 15.0,
+    "aspect_ratio": "9:16",
+    "detected_bpm": 161.5,
+    "avg_shot_duration_sec": 1.154,
+    "overall_genre_archetype": "High-Energy Commercial Teaser / Beat-Synced Match-Cut Montage",
+    "timing_confidence": "telemetry_locked",
+    "recreation_difficulty": "MEDIUM"
+  },
+  "global_style_dna": {
+    "hook_blueprint": {
+      "first_shot_duration_ms": 1567,
+      "pattern_interrupt_every_sec": 1.154,
+      "seamless_loop_used": false
+    },
+    "color_and_texture": {
+      "dominant_hex_palette": [
+        "#0E0D0C",
+        "#454440",
+        "#928573",
+        "#CDC8B6",
+        "#DAC024"
+      ],
+      "monochrome_opening": false,
+      "grading_style": "full_color_high_contrast_neutral_warm_highlights",
+      "lighting_signature": "natural_daylight_front_to_controlled_dark_outro",
+      "overlays_and_textures": [
+        "film_grain",
+        "vignette"
+      ]
+    },
+    "audio_engineering": {
+      "loudness_lufs": -14.9,
+      "beat_drops_ms": [
+        116,
+        1718,
+        3297,
+        4876,
+        6455,
+        8057,
+        9636,
+        11238,
+        12934,
+        14512
+      ],
+      "silence_drops_ms": [],
+      "music_energy_arc": "high_energy_electronic_beat_with_smooth_tail_fade",
+      "sync_discipline": "strict_on_beat",
+      "j_l_cuts_used": false,
+      "eq_filter_tricks": [],
+      "foley_amplification_targets": [
+        "whoosh_transitions",
+        "beat_impacts"
+      ],
+      "sfx_palette_required": [
+        "whoosh_fast",
+        "sub_bass_hit",
+        "ui_tick"
+      ]
+    },
+    "typography_system": {
+      "has_text": true,
+      "caption_style": "box_free_drop_shadow_rtl_with_keyword_highlight",
+      "animation_curve": "ease-out-back",
+      "hud_or_ui_elements": [
+        "translucent_glass_card",
+        "horizontal_3_row_dividers",
+        "corner_circular_badge"
+      ],
+      "screen_zone_usage": "lower_third"
+    }
+  },
+  "shot_by_shot_timeline": [
+    {
+      "shot_id": 1,
+      "start_ms": 0,
+      "end_ms": 1567,
+      "camera": {
+        "shot_size": "WS",
+        "angle": "low_angle",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.925,
+        "fg_motion_energy": 2.8,
+        "subject_and_action": "Exterior building facade push-in toward main storefront sign"
+      },
+      "canonical_effects": [
+        "fx.camera.physical_dolly",
+        "fx.text.word_sync_captions",
+        "fx.color.film_grain",
+        "fx.color.vignette_grade"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.hook.flash_reveal",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Exposure flash into closer exterior bay framing on first beat"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 2,
+      "start_ms": 1567,
+      "end_ms": 2733,
+      "camera": {
+        "shot_size": "WS",
+        "angle": "eye_level",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.922,
+        "fg_motion_energy": 6.3,
+        "subject_and_action": "Storefront sign framing vehicle parked inside service bay"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.time.speed_ramp",
+        "fx.hook.flash_reveal",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.iris_match",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Center circular iris wipe expanding into interior bay entry"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 3,
+      "start_ms": 2733,
+      "end_ms": 4000,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.936,
+        "fg_motion_energy": 7.93,
+        "subject_and_action": "Vehicle driving forward inside glossy service bay toward camera"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.time.speed_ramp",
+        "fx.transition.iris_match",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.match_cut_shape",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Matches front grille silhouette entering Shot 4 on hydraulic lift"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 4,
+      "start_ms": 4000,
+      "end_ms": 5100,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "low_angle",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.966,
+        "fg_motion_energy": 4.27,
+        "subject_and_action": "Same vehicle front raised on dual-post hydraulic lift"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.time.speed_ramp",
+        "fx.transition.match_cut_shape",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.whip_pan_blur",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Lateral whip-pan blur slide into product shelf wall"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 5,
+      "start_ms": 5100,
+      "end_ms": 6000,
+      "camera": {
+        "shot_size": "MCU",
+        "angle": "eye_level",
+        "homography_motion_class": "pan_right",
+        "homography_inlier_ratio": 0.837,
+        "fg_motion_energy": 11.03,
+        "subject_and_action": "Panning across stocked product bottles on wall shelves"
+      },
+      "canonical_effects": [
+        "fx.transition.whip_pan_blur",
+        "fx.time.speed_ramp",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Beat cut into macro liquid pour"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 6,
+      "start_ms": 6000,
+      "end_ms": 7067,
+      "camera": {
+        "shot_size": "CU",
+        "angle": "eye_level",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.912,
+        "fg_motion_energy": 10.73,
+        "subject_and_action": "Pouring golden liquid through funnel with translucent glass spec badge"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.time.speed_ramp",
+        "fx.color.halation_glow",
+        "fx.ui.glass_card",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.iris_match",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Circular iris + downward liquid flow match into transparent extractor"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 7,
+      "start_ms": 7067,
+      "end_ms": 7833,
+      "camera": {
+        "shot_size": "CU",
+        "angle": "eye_level",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.58,
+        "fg_motion_energy": 13.06,
+        "subject_and_action": "Transparent glass fluid extractor chamber filling"
+      },
+      "canonical_effects": [
+        "fx.camera.physical_dolly",
+        "fx.transition.iris_match",
+        "fx.transition.match_cut_action",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Hard beat cut into 3-row horizontal split"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 8,
+      "start_ms": 7833,
+      "end_ms": 9433,
+      "camera": {
+        "shot_size": "ECU",
+        "angle": "eye_level",
+        "homography_motion_class": "static",
+        "homography_inlier_ratio": 0.818,
+        "fg_motion_energy": 10.16,
+        "subject_and_action": "3 horizontal full-width strips showing diagnostic tools & digital gauge"
+      },
+      "canonical_effects": [
+        "fx.time.speed_ramp",
+        "fx.ui.split_horizontal",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.whip_pan_blur",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Whip-pan glitch hit on drop #2 into engine spray"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 9,
+      "start_ms": 9433,
+      "end_ms": 10667,
+      "camera": {
+        "shot_size": "MCU",
+        "angle": "high_angle",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.868,
+        "fg_motion_energy": 21.22,
+        "subject_and_action": "Technician spraying chemical cleaner over engine bay"
+      },
+      "canonical_effects": [
+        "fx.camera.physical_dolly",
+        "fx.time.speed_ramp",
+        "fx.transition.whip_pan_blur",
+        "fx.color.beat_glitch",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.iris_match",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Circular iris matching exact engine bay geometry"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 10,
+      "start_ms": 10667,
+      "end_ms": 11700,
+      "camera": {
+        "shot_size": "CU",
+        "angle": "high_angle",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.93,
+        "fg_motion_energy": 2.82,
+        "subject_and_action": "Same engine bay spotless and clean after service"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.transition.iris_match",
+        "fx.transition.match_cut_shape",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Hard cut into rhythmic photo card stack"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 11,
+      "start_ms": 11700,
+      "end_ms": 12133,
+      "camera": {
+        "shot_size": "CU",
+        "angle": "eye_level",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.723,
+        "fg_motion_energy": 39.25,
+        "subject_and_action": "Elevated tilted product photo card #1 over darkened blurred backdrop"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.time.speed_ramp",
+        "fx.ui.photo_beat_burst",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Beat-synced card stack"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 12,
+      "start_ms": 12133,
+      "end_ms": 12800,
+      "camera": {
+        "shot_size": "CU",
+        "angle": "eye_level",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.836,
+        "fg_motion_energy": 6.64,
+        "subject_and_action": "Elevated tilted product photo cards #2-#3 popping on beats"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.time.speed_ramp",
+        "fx.ui.photo_beat_burst",
+        "fx.text.word_sync_captions"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Drop #3 cut into dark finale brand lock"
+      },
+      "audio_events_in_shot": [
+        {
+          "timestamp_ms": 12800,
+          "layer": "MUSIC_BEAT",
+          "sound_type": "beat_drop_impact",
+          "mixing_note": "shot_boundary_locked"
+        }
+      ]
+    },
+    {
+      "shot_id": 13,
+      "start_ms": 12800,
+      "end_ms": 15000,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.919,
+        "fg_motion_energy": 21.95,
+        "subject_and_action": "Darkened workshop backdrop with centered brand logo, accent hairline, CTA, address & phone"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.time.speed_ramp",
+        "fx.color.halation_glow",
+        "fx.ui.finale_brand_lock",
+        "fx.text.kinetic_blur_rise"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "End of clip with smooth audio tail fade"
+      },
+      "audio_events_in_shot": []
+    }
+  ],
+  "reusable_effects_catalog": [
+    {
+      "canonical_effect_id": "fx.camera.physical_dolly",
+      "category": "CAMERA",
+      "execution_path": "SHOOT_REQUIRED",
+      "observed_in_shots": [
+        1
+      ],
+      "generic_recreation_recipe": "Walk/gimbal push-in approaching exterior subject.",
+      "is_hero_effect": false
+    },
+    {
+      "canonical_effect_id": "fx.transition.hard_cut_beat",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "is_hero_effect": false,
+      "observed_in_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "generic_recreation_recipe": "Clean frame-accurate cut locked directly onto audio beat/transient."
+    },
+    {
+      "canonical_effect_id": "fx.camera.breath_push",
+      "category": "CAMERA",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        2,
+        3,
+        4,
+        13
+      ],
+      "generic_recreation_recipe": "Smooth 100% -> 108% continuous scale drift over shot duration.",
+      "is_hero_effect": false
+    },
+    {
+      "canonical_effect_id": "fx.time.speed_ramp",
+      "category": "SPEED_VFX",
+      "execution_path": "CODE_READY",
+      "is_hero_effect": true,
+      "observed_in_shots": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        13
+      ],
+      "generic_recreation_recipe": "Variable time-remap curve (e.g. fast 2.4x -> slow 0.5x) with motion blur."
+    },
+    {
+      "canonical_effect_id": "fx.hook.flash_reveal",
+      "category": "HOOK",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1,
+        2
+      ],
+      "generic_recreation_recipe": "5-6 frame +1.4 EV exposure flash synced to first musical downbeat.",
+      "is_hero_effect": true
+    },
+    {
+      "canonical_effect_id": "fx.transition.whip_pan_blur",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        4,
+        5,
+        8,
+        9
+      ],
+      "generic_recreation_recipe": "220ms rapid horizontal slide with 95px directional blur and cubic ease-out.",
+      "is_hero_effect": true
+    },
+    {
+      "canonical_effect_id": "fx.color.halation_glow",
+      "category": "COLOR_TEXTURE",
+      "execution_path": "CODE_READY",
+      "is_hero_effect": true,
+      "observed_in_shots": [
+        6,
+        13
+      ],
+      "generic_recreation_recipe": "Warm highlight bloom/glow around bright specular edges."
+    },
+    {
+      "canonical_effect_id": "fx.ui.finale_brand_lock",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        13
+      ],
+      "generic_recreation_recipe": "2.2s+ darkened outro wash with centered transparent logo, accent rule, CTA, and contact lines.",
+      "is_hero_effect": false
+    },
+    {
+      "canonical_effect_id": "fx.audio.beat_locked_mix",
+      "category": "SOUND_DESIGN",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1
+      ],
+      "generic_recreation_recipe": "Normalized -15 LUFS beat-aligned music + 21 cut-synced SFX cues + 0.68s qsin tail fade.",
+      "is_hero_effect": false
+    },
+    {
+      "canonical_effect_id": "fx.transition.iris_match",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        2,
+        6,
+        9
+      ],
+      "generic_recreation_recipe": "Center-out expanding vector ellipse alpha matte with +0.34s underlying clip overlap.",
+      "is_hero_effect": true
+    },
+    {
+      "canonical_effect_id": "fx.transition.match_cut_shape",
+      "category": "MATCH_CUT",
+      "execution_path": "SHOOT_REQUIRED",
+      "observed_in_shots": [
+        3,
+        4,
+        10
+      ],
+      "generic_recreation_recipe": "Align identical subject silhouette (e.g. front grille or engine cover) across consecutive cuts.",
+      "is_hero_effect": false
+    },
+    {
+      "canonical_effect_id": "fx.ui.glass_card",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        6
+      ],
+      "generic_recreation_recipe": "Rounded Gaussian-blurred frosted badge with specular border and light sweep.",
+      "is_hero_effect": false
+    },
+    {
+      "canonical_effect_id": "fx.transition.match_cut_action",
+      "category": "MATCH_CUT",
+      "execution_path": "SHOOT_REQUIRED",
+      "observed_in_shots": [
+        6,
+        7
+      ],
+      "generic_recreation_recipe": "Match downward vertical fluid flow into circular receptacle across two setups.",
+      "is_hero_effect": false
+    },
+    {
+      "canonical_effect_id": "fx.ui.split_horizontal",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        8
+      ],
+      "generic_recreation_recipe": "3 full-width horizontal strips (1080x636) wiping alternately with 4px hairline dividers.",
+      "is_hero_effect": false
+    },
+    {
+      "canonical_effect_id": "fx.color.beat_glitch",
+      "category": "COLOR_TEXTURE",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        9
+      ],
+      "generic_recreation_recipe": "3-frame digital glitch + +/-18px RGB chromatic aberration hit on major beat drop.",
+      "is_hero_effect": false
+    },
+    {
+      "canonical_effect_id": "fx.ui.photo_beat_burst",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        11,
+        12
+      ],
+      "generic_recreation_recipe": "Bright (+0.42 EV) tilted rounded photo cards stacking on beats over -1.6 EV blurred 78% dark wash.",
+      "is_hero_effect": true
+    },
+    {
+      "canonical_effect_id": "fx.text.word_sync_captions",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "generic_recreation_recipe": "Box-free RTL PNG dynamic captions with keyword color highlight, zero background pills.",
+      "is_hero_effect": false
+    },
+    {
+      "canonical_effect_id": "fx.text.kinetic_blur_rise",
+      "category": "TYPOGRAPHY_HUD",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        13
+      ],
+      "generic_recreation_recipe": "Word/line glide upward with opacity + ease-out settle.",
+      "is_hero_effect": false
+    },
+    {
+      "canonical_effect_id": "fx.color.film_grain",
+      "category": "COLOR_TEXTURE",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1
+      ],
+      "generic_recreation_recipe": "Global 2.5% monochromatic noise adjustment layer preventing H.264 banding.",
+      "is_hero_effect": false
+    }
+  ],
+  "production_requirements": {
+    "code_ready_effects": [
+      "fx.transition.hard_cut_beat",
+      "fx.camera.breath_push",
+      "fx.time.speed_ramp",
+      "fx.hook.flash_reveal",
+      "fx.transition.whip_pan_blur",
+      "fx.color.halation_glow",
+      "fx.ui.finale_brand_lock",
+      "fx.audio.beat_locked_mix",
+      "fx.transition.iris_match",
+      "fx.ui.glass_card",
+      "fx.ui.split_horizontal",
+      "fx.color.beat_glitch",
+      "fx.ui.photo_beat_burst",
+      "fx.text.word_sync_captions",
+      "fx.text.kinetic_blur_rise",
+      "fx.color.film_grain"
+    ],
+    "cv_models_needed": [],
+    "physical_shoot_requirements": [
+      "fx.camera.physical_dolly",
+      "fx.transition.match_cut_shape",
+      "fx.transition.match_cut_action"
+    ]
+  },
+  "schema_validation": {
+    "valid": true,
+    "timestamps_locked": true,
+    "rejected_unknown_ids": [],
+    "validated_catalog_count": 19,
+    "hero_effects_count": 6
+  }
+}

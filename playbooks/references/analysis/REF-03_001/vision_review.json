@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "overall_genre_archetype": "Editorial Automotive Presenter Walkthrough with Masked Portals & Kinetic Captions",
+    "recreation_difficulty": "HIGH"
+  },
+  "global_style_dna": {
+    "hook_blueprint": {
+      "first_second_mechanism": "Red giant 'CAR' headline masked behind standing presenter + Range Rover (Text-Behind-Subject) -> pull-out to studio bay",
+      "pattern_interrupt_every_sec": 1.76,
+      "seamless_loop_used": false,
+      "loop_technique": null
+    },
+    "color_and_texture": {
+      "grading_style": "Clean glossy showroom charcoal & neutral concrete with red-accent hero typography + bright halation flares",
+      "lighting_signature": "Overhead showroom softboxes + specular bodywork rim lights + intentional light-bloom flashes",
+      "overlays_and_textures": ["halation_bloom", "motion_blur_whips", "portal_text_matte"]
+    },
+    "typography_system": {
+      "has_text": true,
+      "caption_style": "Clean italic sans-serif word-by-word lower-third captions (Zero Boxes) + oversized serif red stat numbers",
+      "animation_curve": "ease-out-back",
+      "hud_or_ui_elements": ["text_behind_subject_hero", "video_filled_numeral_matte", "spec_editorial_duo"],
+      "screen_zone_usage": "behind_subject"
+    },
+    "audio_engineering": {
+      "sync_discipline": "anticipatory_2frames",
+      "j_l_cuts_used": true,
+      "eq_filter_tricks": ["pre_reveal_silence_drop"],
+      "foley_amplification_targets": ["exhaust_note", "hood_latch", "whip_whoosh"]
+    }
+  },
+  "shot_overrides": [
+    {
+      "shot_id": 1,
+      "camera": {"shot_size": "WS", "angle": "eye_level", "real_camera_move": "static", "subject_and_action": "Presenter next to open-hood Range Rover with massive red 'CAR' masked cleanly behind foreground"},
+      "canonical_effects": ["fx.cv.text_behind_subject", "fx.hook.flash_reveal"],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_exact_explanation": "Snap cut to closer presenter talk frame"}
+    },
+    {
+      "shot_id": 9,
+      "camera": {"shot_size": "WS", "angle": "eye_level", "real_camera_move": "static", "subject_and_action": "Giant numeral '3' filled via alpha-matte portal with secondary engine video clip while presenter speaks ('3 liter')"},
+      "canonical_effects": ["fx.transition.object_mask_wipe", "fx.audio.silence_drop", "fx.text.word_sync_captions"],
+      "transition_out": {"canonical_effect_id": "fx.transition.hard_cut_beat", "mechanics_exact_explanation": "Cut straight from portal numeral into engine-bay pan"}
+    },
+    {
+      "shot_id": 11,
+      "camera": {"shot_size": "ECU", "angle": "high_angle", "real_camera_move": "pan_left", "subject_and_action": "Red serif '400' + italic 'horsepower' composite over engine cover badge ending in bright halation bloom"},
+      "canonical_effects": ["fx.text.kinetic_blur_rise", "fx.color.halation_glow", "fx.color.beat_glitch"],
+      "transition_out": {"canonical_effect_id": "fx.hook.flash_reveal", "mechanics_exact_explanation": "Overexposed light-leak flash into presenter bay"}
+    },
+    {
+      "shot_id": 12,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "real_camera_move": "whip_pan", "subject_and_action": "Presenter speaking beside engine bay interrupted by intense horizontal directional whip-pan blur"},
+      "canonical_effects": ["fx.transition.whip_pan_blur", "fx.audio.foley_amplified"],
+      "transition_out": {"canonical_effect_id": "fx.transition.whip_pan_blur", "mechanics_exact_explanation": "Whip motion continuity into exhaust pipe ECU"}
+    },
+    {
+      "shot_id": 23,
+      "camera": {"shot_size": "MS", "angle": "eye_level", "real_camera_move": "push_in", "subject_and_action": "Fast speed-ramped motion sweep bridging interior console and exterior bay"},
+      "canonical_effects": ["fx.time.speed_ramp", "fx.transition.zoom_through"],
+      "transition_out": {"canonical_effect_id": "fx.transition.whip_pan_blur", "mechanics_exact_explanation": "Directional blur into steering-wheel ECU"}
+    },
+    {
+      "shot_id": 25,
+      "camera": {"shot_size": "ECU", "angle": "eye_level", "real_camera_move": "pull_out", "subject_and_action": "Front grille emblem ECU ramping up brightness into white halation bloom wipe"},
+      "canonical_effects": ["fx.color.halation_glow", "fx.color.light_leak", "fx.audio.silence_drop"],
+      "transition_out": {"canonical_effect_id": "fx.hook.flash_reveal", "mechanics_exact_explanation": "White-out bloom resolves into wide presenter finale"}
+    }
+  ],
+  "reusable_effects_catalog": [
+    {
+      "canonical_effect_id": "fx.cv.text_behind_subject",
+      "execution_path": "AI_CV_REQUIRED",
+      "observed_count": 2,
+      "generic_recreation_recipe": "High-contrast headline masked behind presenter/product via RVM ONNX depth sandwich at 0-1s hook.",
+      "source_video_id": "REF-03_001"
+    },
+    {
+      "canonical_effect_id": "fx.transition.object_mask_wipe",
+      "execution_path": "AI_CV_REQUIRED",
+      "observed_count": 1,
+      "generic_recreation_recipe": "Oversized bold numeral ('3') used as TrackMatte Alpha portal showing secondary footage inside the glyph.",
+      "source_video_id": "REF-03_001"
+    },
+    {
+      "canonical_effect_id": "fx.color.halation_glow",
+      "execution_path": "CODE_READY",
+      "observed_count": 3,
+      "generic_recreation_recipe": "Overexposed white highlight bloom + soft radial glow bridging macro emblem shots into presenter wide frames.",
+      "source_video_id": "REF-03_001"
+    },
+    {
+      "canonical_effect_id": "fx.color.light_leak",
+      "execution_path": "CODE_READY",
+      "observed_count": 2,
+      "generic_recreation_recipe": "Warm/white optical flare sweep across lens edge on beat cut.",
+      "source_video_id": "REF-03_001"
+    },
+    {
+      "canonical_effect_id": "fx.audio.silence_drop",
+      "execution_path": "CODE_READY",
+      "observed_count": 7,
+      "generic_recreation_recipe": "200ms audio mute pockets right before hero spec numbers & portal reveals.",
+      "source_video_id": "REF-03_001"
+    },
+    {
+      "canonical_effect_id": "fx.text.word_sync_captions",
+      "execution_path": "CODE_READY",
+      "observed_count": 20,
+      "generic_recreation_recipe": "Clean italic floating single-word captions in lower-third with zero background box.",
+      "source_video_id": "REF-03_001"
+    },
+    {
+      "canonical_effect_id": "fx.transition.zoom_through",
+      "execution_path": "CODE_READY",
+      "observed_count": 2,
+      "generic_recreation_recipe": "Scale-up optical punch zoom through interior details on beat drops.",
+      "source_video_id": "REF-03_001"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "video": "D:\\Dev WORK\\المهندس اكسبريس\\04_Rendered\\reels\\AUTO_ComingSoon_15s.mp4",
+  "every": 0.25,
+  "track_format": "t cx cy spread cover",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "shot": 13,
+      "start": 12.8,
+      "end": 15.0,
+      "frames": {
+        "start": "frames/scene_01_start.jpg",
+        "mid": "frames/scene_01_mid.jpg",
+        "end": "frames/scene_01_end.jpg",
+        "layer": "frames/scene_01_layer.png"
+      },
+      "measure": {
+        "ground": "#0a0b0d",
+        "glow": {
+          "colour": "#34292a",
+          "centre": [
+            0.366,
+            0.44
+          ],
+          "radius": 0.19
+        },
+        "cover": 0.0286,
+        "colours": [
+          {
+            "hex": "#cd2a1e",
+            "share": 0.41
+          },
+          {
+            "hex": "#e5e2e3",
+            "share": 0.32
+          },
+          {
+            "hex": "#644039",
+            "share": 0.28
+          }
+        ],
+        "box": [
+          0.178,
+          0.329,
+          0.812,
+          0.6
+        ],
+        "centre": [
+          0.471,
+          0.442
+        ],
+        "pieces": 77,
+        "piece_area": 0.000234
+      },
+      "points": "frames/points/scene_01.json",
+      "track": [
+        [
+          12.8,
+          0.471,
+          0.559,
+          0.309,
+          0.241
+        ],
+        [
+          13.05,
+          0.472,
+          0.44,
+          0.184,
+          0.0286
+        ],
+        [
+          13.3,
+          0.472,
+          0.44,
+          0.184,
+          0.0285
+        ],
+        [
+          13.55,
+          0.472,
+          0.44,
+          0.184,
+          0.0285
+        ],
+        [
+          13.8,
+          0.472,
+          0.44,
+          0.185,
+          0.0285
+        ],
+        [
+          14.05,
+          0.471,
+          0.44,
+          0.184,
+          0.0285
+        ],
+        [
+          14.3,
+          0.471,
+          0.44,
+          0.184,
+          0.0286
+        ],
+        [
+          14.55,
+          0.471,
+          0.44,
+          0.184,
+          0.0285
+        ],
+        [
+          14.8,
+          0.471,
+          0.44,
+          0.184,
+          0.0285
+        ]
+      ],
+      "motion": {
+        "zoom": -0.0,
+        "rotate": -0.001,
+        "pan": [
+          0.0,
+          -0.0
+        ],
+        "drift": 0.0
+      },
+      "enter": "cut"
+    }
+  ]
+}

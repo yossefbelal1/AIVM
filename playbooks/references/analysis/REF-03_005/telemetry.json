@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.0",
+  "video_path": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_005_22a410c9.mp4",
+  "timing_source_of_truth": "rea_video",
+  "timing_confidence": "telemetry_locked",
+  "meta": {
+    "duration_sec": 8.987,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "aspect_ratio": "9:16",
+    "has_audio": true,
+    "shot_count": 1,
+    "avg_shot_duration_sec": 8.987,
+    "detected_bpm": 143.6,
+    "loudness_lufs": -15.0
+  },
+  "dominant_hex_palette": [
+    "#000000",
+    "#1A1918",
+    "#F1F1F0",
+    "#81817D",
+    "#4F5148"
+  ],
+  "audio_telemetry": {
+    "detected_bpm": 143.6,
+    "loudness_lufs": -15.0,
+    "beat_times_ms": [
+      1765,
+      2206,
+      2624,
+      3065,
+      3483,
+      3901,
+      4342,
+      4760,
+      5201,
+      5619,
+      6060,
+      6478,
+      6920,
+      7361,
+      7779,
+      8197,
+      8615
+    ],
+    "drop_times_ms": [
+      1347,
+      2949,
+      4760,
+      6269,
+      8197
+    ],
+    "silence_drops_ms": [
+      4830
+    ],
+    "per_shot_energy": {
+      "1": 0.253
+    }
+  },
+  "rea_info": {
+    "rea_exe": "C:\\Users\\NV LAP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\rea-video.EXE",
+    "status": "ok",
+    "returncode": 0,
+    "rea_audio_bpm": null
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "start_ms": 0,
+      "end_ms": 8967,
+      "rea_label": null,
+      "rea_transition": null,
+      "source": "rea_video",
+      "camera_telemetry": {
+        "homography_motion_class": "push_in",
+        "bg_dx_norm": -0.4579,
+        "bg_dy_norm": -0.6619,
+        "bg_scale_delta": 0.9957,
+        "homography_inlier_ratio": 0.643,
+        "fg_motion_energy": 57.18,
+        "mean_luma": 15.1,
+        "mean_saturation": 10.7,
+        "is_monochrome": true
+      }
+    }
+  ],
+  "dense_shots_sheet": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\analysis\\REF-03_005\\dense_shots_sheet.jpg"
+}

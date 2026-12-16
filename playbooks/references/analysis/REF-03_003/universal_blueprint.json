@@ -1,0 +1,691 @@
+{
+  "schema_version": "2.0",
+  "project_agnostic": true,
+  "meta": {
+    "source_video": "D:\\Dev WORK\\المهندس اكسبريس\\09_AI_Editor\\references\\03_Reels\\pinterest\\pin_003_50e198c6.mp4",
+    "duration_sec": 36.166,
+    "aspect_ratio": "9:16",
+    "detected_bpm": 136.0,
+    "avg_shot_duration_sec": 1.808,
+    "overall_genre_archetype": "Mixed-Media Tactile UI + 3D Collage Motion Graphics Showcase",
+    "timing_confidence": "telemetry_locked",
+    "recreation_difficulty": "HIGH"
+  },
+  "global_style_dna": {
+    "hook_blueprint": {
+      "first_shot_duration_ms": 767,
+      "pattern_interrupt_every_sec": 1.81,
+      "seamless_loop_used": false,
+      "first_second_mechanism": "Floating orange collage cards with bold hazard-tape wipe transition + 1207ms pre-drop silence mute",
+      "loop_technique": null
+    },
+    "color_and_texture": {
+      "dominant_hex_palette": [
+        "#0C1111",
+        "#F2F0EE",
+        "#4F3A2D",
+        "#E2BA8D",
+        "#9D7350"
+      ],
+      "monochrome_opening": false,
+      "grading_style": "High-contrast obsidian dark UI contrasted with bright paper white & tactical neon-green/hazard-orange signals",
+      "lighting_signature": "Studio dark vignette UI + warm sunlit tabletop shadows in physical B-roll shots",
+      "overlays_and_textures": [
+        "paper_collage_cutouts",
+        "3d_ui_card_tilt",
+        "sunlight_tabletop_shadows",
+        "film_grain"
+      ]
+    },
+    "audio_engineering": {
+      "loudness_lufs": -14.4,
+      "beat_drops_ms": [
+        116,
+        1625,
+        3135,
+        4760,
+        6293,
+        7848,
+        9451,
+        11355,
+        12957,
+        14489,
+        16324,
+        17903
+      ],
+      "silence_drops_ms": [
+        1207
+      ]
+    },
+    "typography_system": {
+      "has_text": true,
+      "caption_style": "Bold kinetic sans-serif typography walls + Apple Notes UI typewriter + tilted 3D UI cards",
+      "animation_curve": "spring",
+      "hud_or_ui_elements": [
+        "tactile_pill_buttons",
+        "social_post_mockup",
+        "notes_ui_popup",
+        "flip_clock_counter"
+      ],
+      "screen_zone_usage": "center"
+    }
+  },
+  "shot_by_shot_timeline": [
+    {
+      "shot_id": 1,
+      "start_ms": 0,
+      "end_ms": 767,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.923,
+        "fg_motion_energy": 2.58,
+        "subject_and_action": "Layered orange collage cards rising in dark depth space",
+        "real_camera_move": "push_in"
+      },
+      "canonical_effects": [
+        "fx.hook.pre_hook_micro_cut",
+        "fx.camera.physical_dolly",
+        "fx.audio.silence_drop"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.object_mask_wipe",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Diagonal yellow/black hazard-tape bar wipes across screen into UI reveal"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 2,
+      "start_ms": 767,
+      "end_ms": 1600,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.597,
+        "fg_motion_energy": 39.55,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push",
+        "fx.audio.silence_drop"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary aligned with beat drop"
+      },
+      "audio_events_in_shot": [
+        {
+          "timestamp_ms": 1600,
+          "layer": "MUSIC_BEAT",
+          "sound_type": "beat_drop_impact",
+          "mixing_note": "shot_boundary_locked"
+        },
+        {
+          "timestamp_ms": 1207,
+          "layer": "SILENCE",
+          "sound_type": "pre_reveal_silence_drop",
+          "mixing_note": "mute_gap"
+        }
+      ]
+    },
+    {
+      "shot_id": 3,
+      "start_ms": 1600,
+      "end_ms": 2167,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "dutch",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.273,
+        "fg_motion_energy": 109.22,
+        "subject_and_action": "Tilted 2.5D UI music/track interface popping forward on beat",
+        "real_camera_move": "static"
+      },
+      "canonical_effects": [
+        "fx.ui.glass_card",
+        "fx.text.kinetic_blur_rise",
+        "fx.transition.zoom_through"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Snap transition into staggered icon/pill board"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 4,
+      "start_ms": 2167,
+      "end_ms": 3333,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.465,
+        "fg_motion_energy": 50.31,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.whip_pan_blur",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 5,
+      "start_ms": 3333,
+      "end_ms": 4933,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.405,
+        "fg_motion_energy": 82.03,
+        "subject_and_action": "Neon green/orange/white pill buttons and directional arrows snapping sequentially into grid",
+        "real_camera_move": "static"
+      },
+      "canonical_effects": [
+        "fx.ui.photo_beat_burst"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.camera.punch_in_zoom",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Pull-back/framing into social post UI card"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 6,
+      "start_ms": 4933,
+      "end_ms": 5300,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.511,
+        "fg_motion_energy": 55.35,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 7,
+      "start_ms": 5300,
+      "end_ms": 6300,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.51,
+        "fg_motion_energy": 44.49,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.whip_pan_blur",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary aligned with beat drop"
+      },
+      "audio_events_in_shot": [
+        {
+          "timestamp_ms": 6300,
+          "layer": "MUSIC_BEAT",
+          "sound_type": "beat_drop_impact",
+          "mixing_note": "shot_boundary_locked"
+        }
+      ]
+    },
+    {
+      "shot_id": 8,
+      "start_ms": 6300,
+      "end_ms": 7333,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.639,
+        "fg_motion_energy": 19.91,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.physical_dolly"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.whip_pan_blur",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 9,
+      "start_ms": 7333,
+      "end_ms": 8967,
+      "camera": {
+        "shot_size": "CU",
+        "angle": "high_angle",
+        "homography_motion_class": "pan_left",
+        "homography_inlier_ratio": 0.559,
+        "fg_motion_energy": 219.57,
+        "subject_and_action": "Real smartphone on sunlit desk with animated speech-bubble/notification popups pinned to phone screen",
+        "real_camera_move": "pan_left"
+      },
+      "canonical_effects": [
+        "fx.cv.object_callout_track"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Hard beat cut to dark retro clock horizon"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 10,
+      "start_ms": 8967,
+      "end_ms": 9833,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.893,
+        "fg_motion_energy": 9.0,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.zoom_through",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 11,
+      "start_ms": 9833,
+      "end_ms": 11267,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.689,
+        "fg_motion_energy": 33.15,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.physical_dolly"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.whip_pan_blur",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary aligned with beat drop"
+      },
+      "audio_events_in_shot": [
+        {
+          "timestamp_ms": 11267,
+          "layer": "MUSIC_BEAT",
+          "sound_type": "beat_drop_impact",
+          "mixing_note": "shot_boundary_locked"
+        }
+      ]
+    },
+    {
+      "shot_id": 12,
+      "start_ms": 11267,
+      "end_ms": 13200,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pan_left",
+        "homography_inlier_ratio": 0.651,
+        "fg_motion_energy": 38.45,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 13,
+      "start_ms": 13200,
+      "end_ms": 15267,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.547,
+        "fg_motion_energy": 36.51,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 14,
+      "start_ms": 15267,
+      "end_ms": 22767,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.223,
+        "fg_motion_energy": 153.22,
+        "subject_and_action": "Notes app prompt expanding into full-screen repeated typographic echo matrix with green color accent highlight",
+        "real_camera_move": "push_in"
+      },
+      "canonical_effects": [
+        "fx.ui.hud_spec_overlay"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.hook.flash_reveal",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Sharp brightness invert flash into hanging cutout objects"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 15,
+      "start_ms": 22767,
+      "end_ms": 23733,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "push_in",
+        "homography_inlier_ratio": 0.83,
+        "fg_motion_energy": 15.81,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.physical_dolly"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 16,
+      "start_ms": 23733,
+      "end_ms": 25933,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.357,
+        "fg_motion_energy": 86.23,
+        "subject_and_action": "Cutout props dangling on dark backdrop interrupted by single-frame white kinetic word strobe",
+        "real_camera_move": "static"
+      },
+      "canonical_effects": [
+        "fx.hook.flash_reveal",
+        "fx.time.posterize_chop"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.hook.flash_reveal",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Strobe impact into white minimalist type screen"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 17,
+      "start_ms": 25933,
+      "end_ms": 26933,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "pull_out",
+        "homography_inlier_ratio": 0.69,
+        "fg_motion_energy": 19.72,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [
+        "fx.camera.breath_push"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 18,
+      "start_ms": 26933,
+      "end_ms": 30667,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.392,
+        "fg_motion_energy": 280.66,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 19,
+      "start_ms": 30667,
+      "end_ms": 34600,
+      "camera": {
+        "shot_size": "MS",
+        "angle": "eye_level",
+        "homography_motion_class": "static_active_subject",
+        "homography_inlier_ratio": 0.232,
+        "fg_motion_energy": 139.55,
+        "subject_and_action": "Cinema clapperboard + browser window framing rapid Picture-in-Picture footage montage",
+        "real_camera_move": "static"
+      },
+      "canonical_effects": [
+        "fx.ui.photo_beat_burst",
+        "fx.ui.finale_brand_lock"
+      ],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.hard_cut_beat",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary",
+        "mechanics_exact_explanation": "Locks onto final CTA URL frame"
+      },
+      "audio_events_in_shot": []
+    },
+    {
+      "shot_id": 20,
+      "start_ms": 34600,
+      "end_ms": 36166,
+      "camera": {
+        "shot_size": "UNKNOWN_NEEDS_VISION",
+        "angle": "UNKNOWN_NEEDS_VISION",
+        "homography_motion_class": "static",
+        "homography_inlier_ratio": 0.755,
+        "fg_motion_energy": 20.6,
+        "subject_and_action": "inspect_dense_shots_sheet"
+      },
+      "canonical_effects": [],
+      "transition_out": {
+        "canonical_effect_id": "fx.transition.zoom_through",
+        "execution_path": "CODE_READY",
+        "mechanics_explanation": "Telemetry-detected cut boundary"
+      },
+      "audio_events_in_shot": []
+    }
+  ],
+  "reusable_effects_catalog": [
+    {
+      "canonical_effect_id": "fx.hook.pre_hook_micro_cut",
+      "category": "HOOK",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1
+      ],
+      "generic_recreation_recipe": "0.3-0.7s teaser peak-outcome frame before the main sequence."
+    },
+    {
+      "canonical_effect_id": "fx.camera.physical_dolly",
+      "category": "CAMERA",
+      "execution_path": "SHOOT_REQUIRED",
+      "observed_in_shots": [
+        1,
+        8,
+        11,
+        15
+      ],
+      "generic_recreation_recipe": "Real 3D camera push-in or pull-out recorded on set."
+    },
+    {
+      "canonical_effect_id": "fx.transition.hard_cut_beat",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "generic_recreation_recipe": "Clean frame-accurate cut locked directly onto audio beat/transient."
+    },
+    {
+      "canonical_effect_id": "fx.camera.breath_push",
+      "category": "CAMERA",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        2,
+        10,
+        17
+      ],
+      "generic_recreation_recipe": "Smooth continuous slow digital scale push-in (1.00 -> 1.08) simulating motorized slider."
+    },
+    {
+      "canonical_effect_id": "fx.audio.silence_drop",
+      "category": "SOUND_DESIGN",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        2
+      ],
+      "generic_recreation_recipe": "150-400ms pre-reveal audio mute creating tension before impact."
+    },
+    {
+      "canonical_effect_id": "fx.transition.whip_pan_blur",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        4,
+        7,
+        8,
+        9,
+        11
+      ],
+      "generic_recreation_recipe": "Directional motion-blur lateral slide bridging two shots."
+    },
+    {
+      "canonical_effect_id": "fx.transition.zoom_through",
+      "category": "MATCH_CUT",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        10,
+        20
+      ],
+      "generic_recreation_recipe": "Aggressive scale-in on Shot N matching scale-out on Shot N+1."
+    },
+    {
+      "canonical_effect_id": "fx.audio.beat_locked_mix",
+      "category": "SOUND_DESIGN",
+      "execution_path": "CODE_READY",
+      "observed_in_shots": [
+        1
+      ],
+      "generic_recreation_recipe": "3-layer normalized mix (-15 LUFS, <=-1.5 dBTP) with cuts locked to beat drops."
+    },
+    {
+      "canonical_effect_id": "fx.time.posterize_chop",
+      "execution_path": "CODE_READY",
+      "observed_count": 2,
+      "generic_recreation_recipe": "Low-fps posterize-time / rapid white-frame strobe chop giving handmade stop-motion tension.",
+      "source_video_id": "REF-03_003"
+    },
+    {
+      "canonical_effect_id": "fx.transition.object_mask_wipe",
+      "execution_path": "AI_CV_REQUIRED",
+      "observed_count": 1,
+      "generic_recreation_recipe": "Diagonal physical hazard-tape / graphic bar sweeping diagonally across frame as reveal wipe.",
+      "source_video_id": "REF-03_003"
+    },
+    {
+      "canonical_effect_id": "fx.cv.object_callout_track",
+      "execution_path": "AI_CV_REQUIRED",
+      "observed_count": 2,
+      "generic_recreation_recipe": "Floating UI bubbles/notifications tracked dynamically to moving smartphone screen.",
+      "source_video_id": "REF-03_003"
+    }
+  ],
+  "production_requirements": {
+    "code_ready_effects": [
+      "fx.hook.pre_hook_micro_cut",
+      "fx.transition.hard_cut_beat",
+      "fx.camera.breath_push",
+      "fx.audio.silence_drop",
+      "fx.transition.whip_pan_blur",
+      "fx.transition.zoom_through",
+      "fx.audio.beat_locked_mix",
+      "fx.time.posterize_chop"
+    ],
+    "cv_models_needed": [
+      "fx.transition.object_mask_wipe",
+      "fx.cv.object_callout_track"
+    ],
+    "physical_shoot_requirements": [
+      "fx.camera.physical_dolly"
+    ]
+  },
+  "schema_validation": {
+    "valid": true,
+    "timestamps_locked": true,
+    "rejected_unknown_ids": [],
+    "validated_catalog_count": 11
+  }
+}
