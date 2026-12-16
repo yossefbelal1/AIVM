@@ -1,0 +1,20 @@
+{
+  "engine_name": "FFmpegPure",
+  "version": "3.0",
+  "easing_reference": "scriptituk/xfade-easing",
+  "effect_map": {
+    "fx.camera.breath_push": {"module": "ffmpeg.zoompan", "path": "CODE_READY", "support": "ffmpeg"},
+    "fx.transition.hard_cut_beat": {"module": "ffmpeg.concat", "path": "CODE_READY", "support": "ffmpeg"},
+    "fx.transition.whip_pan_blur": {"module": "ffmpeg.xfade_smoothleft", "path": "CODE_READY", "support": "ffmpeg_xfade_easing"},
+    "fx.transition.zoom_through": {"module": "ffmpeg.xfade_fadeblack", "path": "CODE_READY", "support": "ffmpeg_xfade_easing"},
+    "fx.transition.luma_fade": {"module": "ffmpeg.xfade_hblur", "path": "CODE_READY", "support": "ffmpeg_xfade_easing"},
+    "fx.time.speed_ramp": {"module": "ffmpeg.setpts", "path": "CODE_READY", "support": "ffmpeg"},
+    "fx.text.word_sync_captions": {"module": "ass_captions.render_rtl_cards_and_burn", "path": "CODE_READY", "support": "chromium_rtl"},
+    "fx.color.film_grain": {"module": "ffmpeg.noise", "path": "CODE_READY", "support": "ffmpeg"},
+    "fx.audio.beat_locked_mix": {"module": "mix_auto_video.mix", "path": "CODE_READY", "support": "ffmpeg"},
+    "fx.audio.lowpass_riser_drop": {"module": "mix_auto_video.pre_drop_lowpass", "path": "CODE_READY", "support": "ffmpeg"},
+    "fx.audio.pre_drop_lowpass": {"module": "mix_auto_video.pre_drop_lowpass", "path": "CODE_READY", "support": "ffmpeg"},
+    "fx.audio.silence_drop": {"module": "mix_auto_video.silence_drop", "path": "CODE_READY", "support": "ffmpeg"}
+  },
+  "fallback_module": "ffmpeg.concat"
+}

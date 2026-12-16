@@ -1,0 +1,271 @@
+{
+  "engine": "EffectCraft",
+  "version": "0.26.0",
+  "verified_effects_count": 308,
+  "verified_cli_commands_count": 766,
+  "built_in_presets": {
+    "transitions": [
+      "Fade In",
+      "Fade Out",
+      "Wipe In from Left",
+      "Wipe In from Right",
+      "Wipe In from Top",
+      "Wipe In from Bottom",
+      "Diagonal Sweep In",
+      "Wipe Out to Right",
+      "Clock Reveal",
+      "Fan Open",
+      "Clock Wipe Out",
+      "Blinds Open",
+      "Slats Down",
+      "Blinds Close",
+      "Pixel Dissolve In",
+      "Mosaic Fade In",
+      "Pixel Dissolve Out",
+      "Card Flip In",
+      "Card Flip Out",
+      "Grid Doors In",
+      "Lens Pop In",
+      "Line Sweep In",
+      "Jaws Close In"
+    ],
+    "behaviors": [
+      "Soft Wiggle",
+      "Shake",
+      "Float",
+      "Sway",
+      "Orbit",
+      "Figure Eight",
+      "Bouncing Ball",
+      "Drift Right",
+      "Drift Diagonal",
+      "Pendulum",
+      "Wobble",
+      "Spin Slow",
+      "Spin Fast",
+      "Pulse",
+      "Heartbeat",
+      "Breathe",
+      "Rubber Band",
+      "Jitter Scale",
+      "Blink",
+      "Strobe",
+      "Flicker",
+      "Fade Pulse"
+    ],
+    "text_animators": [
+      "Typewriter",
+      "Fade Up Characters",
+      "Bounce In Words",
+      "Tracking In",
+      "Scramble",
+      "Blur In",
+      "Jitter",
+      "Drop In Lines"
+    ]
+  },
+  "high_value_effects": [
+    {
+      "match_name": "ec.3d.depthoffield",
+      "display_name": "Depth of Field"
+    },
+    {
+      "match_name": "ec.3d.fog3d",
+      "display_name": "Fog 3D"
+    },
+    {
+      "match_name": "ec.audio.flangechorus",
+      "display_name": "Flange & Chorus"
+    },
+    {
+      "match_name": "ADBE Motion Blur",
+      "display_name": "Directional Blur"
+    },
+    {
+      "match_name": "ec.blur.ccradialfast",
+      "display_name": "Fast Radial Blur"
+    },
+    {
+      "match_name": "ADBE Lumetri",
+      "display_name": "Color Grading"
+    },
+    {
+      "match_name": "ADBE Exposure2",
+      "display_name": "Exposure"
+    },
+    {
+      "match_name": "ec.color.ociocdl",
+      "display_name": "OCIO CDL Transform"
+    },
+    {
+      "match_name": "ec.color.ociocolorspace",
+      "display_name": "OCIO Color Space Transform"
+    },
+    {
+      "match_name": "ec.color.ociodisplay",
+      "display_name": "OCIO Display Transform"
+    },
+    {
+      "match_name": "ec.color.ociofile",
+      "display_name": "OCIO File Transform"
+    },
+    {
+      "match_name": "ec.color.ociolook",
+      "display_name": "OCIO Look Transform"
+    },
+    {
+      "match_name": "ADBE Tint",
+      "display_name": "Tint"
+    },
+    {
+      "match_name": "ec.distort.ccsmear",
+      "display_name": "Directional Smear"
+    },
+    {
+      "match_name": "ADBE Displacement Map",
+      "display_name": "Displacement Map"
+    },
+    {
+      "match_name": "ec.distort.ccsplit2",
+      "display_name": "Dual Split Warp"
+    },
+    {
+      "match_name": "ec.distort.cclens",
+      "display_name": "Lens Distortion"
+    },
+    {
+      "match_name": "ADBE Mirror",
+      "display_name": "Mirror"
+    },
+    {
+      "match_name": "ADBE Optics Compensation",
+      "display_name": "Optics Compensation"
+    },
+    {
+      "match_name": "ec.distort.ccsplit",
+      "display_name": "Split Warp"
+    },
+    {
+      "match_name": "ADBE Geometry2",
+      "display_name": "Transform"
+    },
+    {
+      "match_name": "ec.vr.glow",
+      "display_name": "VR Glow"
+    },
+    {
+      "match_name": "ec.stylize.ccrepetile",
+      "display_name": "Edge Tile Repeat"
+    },
+    {
+      "match_name": "ec.stylize.ccburnfilm",
+      "display_name": "Film Burn"
+    },
+    {
+      "match_name": "ADBE Glo2",
+      "display_name": "Glow"
+    },
+    {
+      "match_name": "ADBE Tile",
+      "display_name": "Motion Tile"
+    },
+    {
+      "match_name": "ADBE Posterize",
+      "display_name": "Posterize"
+    },
+    {
+      "match_name": "ADBE Echo",
+      "display_name": "Echo"
+    },
+    {
+      "match_name": "ADBE Posterize Time",
+      "display_name": "Posterize Time"
+    },
+    {
+      "match_name": "ADBE Time Displacement",
+      "display_name": "Time Displacement"
+    },
+    {
+      "match_name": "ec.transition.cclightwipe",
+      "display_name": "Light Wipe"
+    },
+    {
+      "match_name": "ec.transition.ccwarpomatic",
+      "display_name": "Warp Dissolve"
+    }
+  ],
+  "key_3d_camera_and_null_commands": [
+    "layer.setParent",
+    "camera.fromView",
+    "camera.orbit",
+    "camera.pan",
+    "camera.dolly",
+    "camera.stereoRig",
+    "camera.orbitNull",
+    "camera.fromModel",
+    "shape.newPath",
+    "shape.fillStroke",
+    "shape.dashes.add",
+    "shape.dashes.remove",
+    "shape.stroke.taper",
+    "shape.stroke.wave",
+    "shape.newShape",
+    "shape.toolOptions",
+    "camera.linkFocusToPoi",
+    "camera.linkFocusToLayer",
+    "camera.setFocusToLayer",
+    "camera.analyze",
+    "camera.cancel",
+    "camera.solveStatus",
+    "camera.points",
+    "camera.selectPoints",
+    "camera.createFromSolve",
+    "camera.create",
+    "camera.exportBlender",
+    "camera.setGroundPlane",
+    "camera.deletePoints",
+    "objectMatte.apply",
+    "objectMatte.propagate",
+    "objectMatte.freeze",
+    "objectMatte.unfreeze",
+    "objectMatte.status",
+    "essential.setPrimary",
+    "essential.setName",
+    "essential.addProperty",
+    "essential.addMirror",
+    "essential.linkProperty",
+    "essential.unlinkProperty",
+    "essential.addMedia",
+    "essential.addGroup",
+    "essential.addComment",
+    "essential.rename",
+    "essential.remove",
+    "essential.move",
+    "essential.soloSupported",
+    "essential.exportTemplate",
+    "essential.importTemplate",
+    "essential.set",
+    "essential.pushToComp",
+    "essential.revert",
+    "essential.list",
+    "essential.canAdd",
+    "essential.instance",
+    "essential.templateInfo"
+  ],
+  "oss_patterns_mined": {
+    "storytold/effectcraft": "308 native effects + built-in behaviors/transitions schemas (IN/OUT/LOOP concepts)",
+    "onlykshitij/effectcraft-extensions (MotionKit)": [
+      "velocityAtTime damped sine elastic overshoot formula",
+      "bouncing ball hop decay expression pattern",
+      "easeKeys speed-cap formula (cap <= 100 / influence to avoid overshoot)",
+      "3D parentNull world-space rig pattern"
+    ],
+    "scriptituk/xfade-easing": "Cubic-bezier and exponential FFmpeg xfade expression fallback",
+    "gl-transitions (MIT)": "482 GLSL transition shaders available for moderngl RTX 2050 rendering"
+  },
+  "hard_banned_fx": [
+    "ec.time.ccforcemotionblur (causes GPU->CPU 0.19fps stall)",
+    "ADBE IRIS_WIPE / rpIrisMatchCut (circle punch-hole & dated look)",
+    "ccpageturn / BookFlip / InvertedPageCurl / StarWipe / heart / cannabisleaf / BowTie / PolkaDotsCurtain / chessboard / cube / Mosaic / pinwheel / Flower / PuzzleRight / Clock / Box Wipes"
+  ]
+}

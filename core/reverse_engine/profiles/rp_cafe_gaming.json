@@ -1,0 +1,63 @@
+{
+  "project_id": "rp_cafe_gaming",
+  "brand_name": "RP Cafe & Gaming",
+  "handle": "@rpcafe.eg",
+  "subtitle": "RP Cafe & Gaming · دمياط الجديدة",
+  "domain": "Specialty Coffee, Desserts, PlayStation & Xbox VIP Rooms, Drift Racing Simulators",
+  "language": "ar-EG",
+  "direction": "RTL",
+  "preferred_style_pack": "LUXURY_BURST",
+  "accent_hex": "#B43443",
+  "subject_examples": [
+    "إسبريسو",
+    "بلايستيشن 5",
+    "سيميولاتور دريفت",
+    "تيراميسو",
+    "أورنج إسبريسو",
+    "غرفة VIP"
+  ],
+  "object_prompts": [
+    "coffee cup",
+    "cup",
+    "mug",
+    "glass",
+    "espresso machine",
+    "coffee pour",
+    "dessert",
+    "cake",
+    "person",
+    "barista",
+    "playstation controller",
+    "game controller",
+    "steering wheel",
+    "monitor",
+    "tv screen",
+    "gaming chair",
+    "sofa",
+    "neon sign",
+    "table",
+    "headset"
+  ],
+  "brand_constraints_ref": "CONSTRAINTS.md",
+  "clean_index_path": "01_Assets/Media_Catalog/00_Index/clean_segments_index.json",
+  "logo_full_path": "00_Brand/logo/logo_white_transparent.png",
+  "logo_dark_path": "00_Brand/logo/logo_burgundy_transparent.png",
+  "palette": {
+    "dark": "#11090B",
+    "burgundy": "#501C20",
+    "primary": "#B43443",
+    "rose": "#EF5B6C",
+    "cream": "#F5EDE4",
+    "text": "#FFFFFF"
+  },
+  "layout_rules": {
+    "aspect_ratio": "9:16",
+    "grid_style": "Apple Bento Liquid Glass",
+    "disallow_effects": ["fx.ui.split_vertical"],
+    "replacement_map": {
+      "fx.ui.split_vertical": "fx.ui.split_horizontal"
+    },
+    "text_renderer": "Chromium RTL PNG",
+    "card_contrast": "bright_cards_on_dark_bg"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "project_id": "almohandes_express",
+  "brand_name": "مركز المهندس إكسبريس",
+  "handle": "@almohandes.express",
+  "subtitle": "دمياط الجديدة · شارع القدس · 24 ساعة",
+  "phone": "01010659865",
+  "domain": "Automotive Maintenance, Certified Engine Oils, Filters & Suspension",
+  "language": "ar-EG",
+  "direction": "RTL",
+  "preferred_style_pack": "KINETIC_AUTO",
+  "subject_examples": ["زجاجة زيت", "موتور", "عفشة", "جهاز فحص الفتيس", "قلم زيت الفرامل", "رافعة السيارة"],
+  "object_prompts": [
+    "car",
+    "car wheel",
+    "tire",
+    "oil bottle",
+    "bottle",
+    "engine",
+    "engine bay",
+    "car lift",
+    "funnel",
+    "mechanic hand",
+    "person",
+    "digital gauge",
+    "tool cabinet",
+    "car headlight",
+    "storefront sign"
+  ],
+  "brand_constraints_ref": "CONSTRAINTS.md",
+  "clean_index_path": "01_Assets/Media_Catalog/00_Index/clean_segments_index.json",
+  "logo_full_path": "00_Brand/logo/logo_white_transparent.png",
+  "logo_icon_path": "00_Brand/logo/icon_transparent.png",
+  "palette": {
+    "dark": "#121417",
+    "gunmetal": "#2B2E33",
+    "primary": "#E83E1E",
+    "amber": "#F59E0B",
+    "text": "#FFFFFF"
+  },
+  "layout_rules": {
+    "aspect_ratio": "9:16",
+    "grid_style": "3-Row Horizontal Split",
+    "disallow_effects": ["fx.ui.split_vertical", "fx.hook.noir_to_color"],
+    "replacement_map": {
+      "fx.ui.split_vertical": "fx.ui.split_horizontal",
+      "fx.hook.noir_to_color": "fx.hook.flash_reveal"
+    },
+    "text_renderer": "Chromium RTL PNG",
+    "card_contrast": "bright_cards_on_dark_bg"
+  }
+}

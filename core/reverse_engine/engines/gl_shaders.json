@@ -1,0 +1,184 @@
+{
+  "engine_name": "GLShaders",
+  "version": "3.0",
+  "renderer": "moderngl_standalone_gpu",
+  "easing": "cubic_bezier(0.22, 1.0, 0.36, 1.0)",
+  "effect_map": {
+    "fx.transition.glsl.CrossWarp": {
+      "module": "gl_shader_transitions.CrossWarp",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.CrossZoom": {
+      "module": "gl_shader_transitions.CrossZoom",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.DefocusBlur": {
+      "module": "gl_shader_transitions.DefocusBlur",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.Directional": {
+      "module": "gl_shader_transitions.Directional",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.DirectionalEased": {
+      "module": "gl_shader_transitions.DirectionalEased",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.DirectionalWarp": {
+      "module": "gl_shader_transitions.DirectionalWarp",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.DisplacementMap": {
+      "module": "gl_shader_transitions.DisplacementMap",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.Dreamy": {
+      "module": "gl_shader_transitions.Dreamy",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.EchoSlide": {
+      "module": "gl_shader_transitions.EchoSlide",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.FadeColor": {
+      "module": "gl_shader_transitions.FadeColor",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.FilmBurn": {
+      "module": "gl_shader_transitions.FilmBurn",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.FilmDissolve": {
+      "module": "gl_shader_transitions.FilmDissolve",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.GlitchMemories": {
+      "module": "gl_shader_transitions.GlitchMemories",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.LensPush": {
+      "module": "gl_shader_transitions.LensPush",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.LightRays": {
+      "module": "gl_shader_transitions.LightRays",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.LightStreaks": {
+      "module": "gl_shader_transitions.LightStreaks",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.LightWipe": {
+      "module": "gl_shader_transitions.LightWipe",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.LumaWipe": {
+      "module": "gl_shader_transitions.LumaWipe",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.Morph": {
+      "module": "gl_shader_transitions.Morph",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.Overexposure": {
+      "module": "gl_shader_transitions.Overexposure",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.PerlinDissolve": {
+      "module": "gl_shader_transitions.PerlinDissolve",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.PixelStretch": {
+      "module": "gl_shader_transitions.PixelStretch",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.SimpleZoom": {
+      "module": "gl_shader_transitions.SimpleZoom",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.SimpleZoomOut": {
+      "module": "gl_shader_transitions.SimpleZoomOut",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.SlashSplit": {
+      "module": "gl_shader_transitions.SlashSplit",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.SplitDiopter": {
+      "module": "gl_shader_transitions.SplitDiopter",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.SplitSlideInHorizontal": {
+      "module": "gl_shader_transitions.SplitSlideInHorizontal",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.SplitSlideInOutHorizontal": {
+      "module": "gl_shader_transitions.SplitSlideInOutHorizontal",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.SplitSlideOutHorizontal": {
+      "module": "gl_shader_transitions.SplitSlideOutHorizontal",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.Squeeze": {
+      "module": "gl_shader_transitions.Squeeze",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.StretchSlide": {
+      "module": "gl_shader_transitions.StretchSlide",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.TangentMotionBlur": {
+      "module": "gl_shader_transitions.TangentMotionBlur",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.WhipSpin": {
+      "module": "gl_shader_transitions.WhipSpin",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.glsl.Wind": {
+      "module": "gl_shader_transitions.Wind",
+      "path": "CODE_READY",
+      "support": "gpu_moderngl"
+    },
+    "fx.transition.hard_cut_beat": {
+      "module": "rpHardCutClean",
+      "path": "CODE_READY",
+      "support": "native"
+    }
+  },
+  "fallback_module": "rpHardCutClean"
+}
